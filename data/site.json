@@ -1,8 +1,8 @@
 {
-  "archive_count": 272069,
+  "archive_count": 272075,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-11-28T18:39:21.134297+00:00",
+  "generated_at": "2026-11-28T18:50:13.961426+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-11-28T17:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -24,10 +24,13 @@
     "Radio Kampus",
     "Radio Katowice",
     "Radio Koszalin",
-    "Radio UWM FM"
+    "Radio Kraków",
+    "Radio Lublin",
+    "Radio UWM FM",
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-11-28T18:39:21.134297+00:00",
+  "published_at": "2026-11-28T18:50:13.961426+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
