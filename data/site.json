@@ -1,8 +1,8 @@
 {
-  "archive_count": 272922,
+  "archive_count": 272931,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-11-29T19:38:00.586282+00:00",
+  "generated_at": "2026-11-29T19:47:30.621647+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-11-29T18:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -20,10 +20,17 @@
     "Radio Gdańsk Regiony",
     "Radio Gorzów",
     "Radio Index",
-    "Radio Kampus"
+    "Radio Kampus",
+    "Radio Katowice",
+    "Radio Kielce",
+    "Radio Koszalin",
+    "Radio Lublin",
+    "Radio Luz",
+    "Radio Maryja",
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-11-29T19:38:00.586282+00:00",
+  "published_at": "2026-11-29T19:47:30.621647+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
