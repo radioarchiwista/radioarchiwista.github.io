@@ -1,16 +1,18 @@
 {
-  "archive_count": 273175,
+  "archive_count": 273177,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-11-30T22:27:59.958961+00:00",
+  "generated_at": "2026-11-30T22:43:34.254030+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-11-30T21:00:00+00:00",
   "latest_archive_hour_stations": [
+    "Program 1",
+    "Program 2",
     "Polskie Radio Dzieciom",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-11-30T22:27:59.958961+00:00",
+  "published_at": "2026-11-30T22:43:34.254030+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
