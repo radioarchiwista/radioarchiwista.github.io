@@ -1,8 +1,8 @@
 {
-  "archive_count": 273049,
+  "archive_count": 273053,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-11-30T08:38:51.929720+00:00",
+  "generated_at": "2026-11-30T08:49:26.759088+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-11-30T07:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -18,10 +18,12 @@
     "Radio Gdańsk",
     "Radio Gdańsk Regiony",
     "Radio Gorzów",
+    "Radio Index",
+    "Radio Kampus",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-11-30T08:38:51.929720+00:00",
+  "published_at": "2026-11-30T08:49:26.759088+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
