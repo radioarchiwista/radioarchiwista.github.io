@@ -1,8 +1,8 @@
 {
-  "archive_count": 273503,
+  "archive_count": 273504,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-01T14:54:46.143490+00:00",
+  "generated_at": "2026-12-01T14:58:05.375482+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-01T13:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -24,10 +24,11 @@
     "Radio Kielce",
     "Radio Koszalin",
     "Radio Kraków",
-    "Radio UWM FM"
+    "Radio UWM FM",
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-01T14:54:46.143490+00:00",
+  "published_at": "2026-12-01T14:58:05.375482+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
