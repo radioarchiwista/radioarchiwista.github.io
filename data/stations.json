@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-01T19:47:01.208758+00:00",
+  "generated_at": "2026-12-01T19:58:05.579937+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-01T18:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -14,10 +14,18 @@
     "Radio Afera",
     "Radio Akadera",
     "Radio Białystok",
+    "Radio Centrum Lublin",
+    "Radio Gdańsk",
+    "Radio Gdańsk Regiony",
+    "Radio Gorzów",
+    "Radio Index",
+    "Radio Kampus",
+    "Radio Katowice",
+    "Radio Koszalin",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-01T19:47:01.208758+00:00",
+  "published_at": "2026-12-01T19:58:05.579937+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -113,7 +121,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5663,
+      "archive_count": 5664,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
@@ -134,28 +142,28 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5654,
+      "archive_count": 5655,
       "display_name": "Radio Gdańsk",
       "public_name": "Radio Gdańsk",
       "slug": "radiogdansk",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3133,
+      "archive_count": 3134,
       "display_name": "Radio Gdańsk Regiony",
       "public_name": "Radio Gdańsk Regiony",
       "slug": "radiogdanskregiony",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5659,
+      "archive_count": 5660,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5581,
+      "archive_count": 5582,
       "display_name": "Radio Index",
       "public_name": "Radio Index",
       "slug": "radioindex",
