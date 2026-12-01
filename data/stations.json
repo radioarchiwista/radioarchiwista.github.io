@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-01T14:38:57.665274+00:00",
+  "generated_at": "2026-12-01T14:49:26.339739+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-01T13:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -16,10 +16,13 @@
     "Radio Białystok",
     "Radio Centrum Lublin",
     "Radio Gdańsk",
-    "Radio Gdańsk Regiony"
+    "Radio Gdańsk Regiony",
+    "Radio Gorzów",
+    "Radio Kampus",
+    "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-01T14:38:57.665274+00:00",
+  "published_at": "2026-12-01T14:49:26.339739+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -136,21 +139,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5649,
+      "archive_count": 5650,
       "display_name": "Radio Gdańsk",
       "public_name": "Radio Gdańsk",
       "slug": "radiogdansk",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3128,
+      "archive_count": 3129,
       "display_name": "Radio Gdańsk Regiony",
       "public_name": "Radio Gdańsk Regiony",
       "slug": "radiogdanskregiony",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5654,
+      "archive_count": 5655,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
@@ -269,7 +272,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5652,
+      "archive_count": 5653,
       "display_name": "Radio UWM FM",
       "public_name": "Radio UWM FM",
       "slug": "radiouwmfm",
