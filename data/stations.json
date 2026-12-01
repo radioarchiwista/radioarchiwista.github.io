@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-01T10:57:24.695292+00:00",
+  "generated_at": "2026-12-01T11:01:36.612321+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-01T09:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -20,13 +20,12 @@
     "Radio Gorzów",
     "Radio Index",
     "Radio Kampus",
-    "Radio Katowice",
-    "Radio Koszalin",
+    "Radio Lublin",
     "Radio UWM FM",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-01T10:57:24.695292+00:00",
+  "published_at": "2026-12-01T11:01:36.612321+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -178,7 +177,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5628,
+      "archive_count": 5627,
       "display_name": "Radio Katowice",
       "public_name": "Radio Katowice",
       "slug": "radiokatowice",
@@ -192,7 +191,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5510,
+      "archive_count": 5509,
       "display_name": "Radio Koszalin",
       "public_name": "Radio Koszalin",
       "slug": "radiokoszalin",
@@ -206,7 +205,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5626,
+      "archive_count": 5627,
       "display_name": "Radio Lublin",
       "public_name": "Radio Lublin",
       "slug": "radiolublin",
