@@ -215,6 +215,30 @@
       "utc_label": "2026-12-01 11:00 UTC",
       "utc_started_at": "2026-12-01T11:00:00+00:00",
       "year": 2026
+    },
+    {
+      "archive_item_identifier": "radiokatowice-2026-12-01",
+      "audio_url": "https://archive.org/download/radiokatowice-2026-12-01/radiokatowice_2026-12-01T13-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 1,
+      "download_url": "https://archive.org/download/radiokatowice-2026-12-01/radiokatowice_2026-12-01T13-00-00Z.mp3",
+      "duration_seconds": 3600.144,
+      "hour": 14,
+      "hourly_archive_id": 276262,
+      "local_date_label": "01.12.2026",
+      "local_hour_label": "14:00",
+      "local_label": "2026-12-01 14:00 czasu polskiego",
+      "local_started_at": "2026-12-01T14:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-01T14:49:55.625242+00:00",
+      "published_local_label": "2026-12-01 15:49 czasu polskiego",
+      "remote_filename": "radiokatowice_2026-12-01T13-00-00Z.mp3",
+      "station_slug": "radiokatowice",
+      "status": "published",
+      "utc_label": "2026-12-01 13:00 UTC",
+      "utc_started_at": "2026-12-01T13:00:00+00:00",
+      "year": 2026
     }
   ],
   "day": 1,
@@ -486,7 +510,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 1,
       "hour": 14,
@@ -497,9 +521,9 @@
       "local_started_at": "2026-12-01T14:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-01 13:00 UTC",
       "utc_started_at": "2026-12-01T13:00:00+00:00",
       "year": 2026
