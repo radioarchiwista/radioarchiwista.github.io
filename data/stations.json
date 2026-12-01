@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-01T20:49:52.429683+00:00",
+  "generated_at": "2026-12-01T21:04:13.629286+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-01T19:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -24,11 +24,12 @@
     "Radio Kielce",
     "Radio Kraków",
     "Radio Lublin",
+    "Radio Luz",
     "Radio UWM FM",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-01T20:49:52.429683+00:00",
+  "published_at": "2026-12-01T21:04:13.629286+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -215,7 +216,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5543,
+      "archive_count": 5544,
       "display_name": "Radio Luz",
       "public_name": "Radio Luz",
       "slug": "radioluz",
