@@ -2,6 +2,30 @@
   "archives": [
     {
       "archive_item_identifier": "radioolsztyn-2026-12-02",
+      "audio_url": "https://archive.org/download/radioolsztyn-2026-12-02/radioolsztyn_2026-12-02T00-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 2,
+      "download_url": "https://archive.org/download/radioolsztyn-2026-12-02/radioolsztyn_2026-12-02T00-00-00Z.mp3",
+      "duration_seconds": 3599.935,
+      "hour": 1,
+      "hourly_archive_id": 276732,
+      "local_date_label": "02.12.2026",
+      "local_hour_label": "01:00",
+      "local_label": "2026-12-02 01:00 czasu polskiego",
+      "local_started_at": "2026-12-02T01:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-02T04:47:26.145339+00:00",
+      "published_local_label": "2026-12-02 05:47 czasu polskiego",
+      "remote_filename": "radioolsztyn_2026-12-02T00-00-00Z.mp3",
+      "station_slug": "radioolsztyn",
+      "status": "published",
+      "utc_label": "2026-12-02 00:00 UTC",
+      "utc_started_at": "2026-12-02T00:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_item_identifier": "radioolsztyn-2026-12-02",
       "audio_url": "https://archive.org/download/radioolsztyn-2026-12-02/radioolsztyn_2026-12-02T01-00-00Z.mp3",
       "completeness_ratio": 1.0,
       "day": 2,
@@ -95,7 +119,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 2,
       "hour": 1,
@@ -106,9 +130,9 @@
       "local_started_at": "2026-12-02T01:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-02 00:00 UTC",
       "utc_started_at": "2026-12-02T00:00:00+00:00",
       "year": 2026
