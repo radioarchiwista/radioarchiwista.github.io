@@ -2,6 +2,30 @@
   "archives": [
     {
       "archive_item_identifier": "rns-2026-12-01",
+      "audio_url": "https://archive.org/download/rns-2026-12-01/rns_2026-12-01T18-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 1,
+      "download_url": "https://archive.org/download/rns-2026-12-01/rns_2026-12-01T18-00-00Z.mp3",
+      "duration_seconds": 3600.013,
+      "hour": 19,
+      "hourly_archive_id": 276496,
+      "local_date_label": "01.12.2026",
+      "local_hour_label": "19:00",
+      "local_label": "2026-12-01 19:00 czasu polskiego",
+      "local_started_at": "2026-12-01T19:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-02T09:32:46.217837+00:00",
+      "published_local_label": "2026-12-02 10:32 czasu polskiego",
+      "remote_filename": "rns_2026-12-01T18-00-00Z.mp3",
+      "station_slug": "rns",
+      "status": "published",
+      "utc_label": "2026-12-01 18:00 UTC",
+      "utc_started_at": "2026-12-01T18:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_item_identifier": "rns-2026-12-01",
       "audio_url": "https://archive.org/download/rns-2026-12-01/rns_2026-12-01T19-00-00Z.mp3",
       "completeness_ratio": 1.0,
       "day": 1,
@@ -461,7 +485,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 1,
       "hour": 19,
@@ -472,9 +496,9 @@
       "local_started_at": "2026-12-01T19:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-01 18:00 UTC",
       "utc_started_at": "2026-12-01T18:00:00+00:00",
       "year": 2026
