@@ -1,15 +1,18 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-02T23:13:35.696787+00:00",
+  "generated_at": "2026-12-02T23:22:51.746075+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-02T22:00:00+00:00",
   "latest_archive_hour_stations": [
     "Program 1",
-    "Polskie Radio Dzieciom"
+    "Program 2",
+    "Polskie Radio 24",
+    "Polskie Radio Dzieciom",
+    "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-02T23:13:35.696787+00:00",
+  "published_at": "2026-12-02T23:22:51.746075+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -21,7 +24,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5714,
+      "archive_count": 5715,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
@@ -35,7 +38,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5731,
+      "archive_count": 5732,
       "display_name": "Polskie Radio 24",
       "public_name": "Polskie Radio 24",
       "slug": "pr24",
@@ -98,7 +101,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5682,
+      "archive_count": 5683,
       "display_name": "Radio Białystok",
       "public_name": "Radio Białystok",
       "slug": "radiobialystok",
@@ -259,7 +262,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5687,
+      "archive_count": 5688,
       "display_name": "Radio UWM FM",
       "public_name": "Radio UWM FM",
       "slug": "radiouwmfm",
