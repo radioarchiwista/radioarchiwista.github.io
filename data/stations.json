@@ -1,25 +1,20 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-02T04:59:57.829552+00:00",
+  "generated_at": "2026-12-02T05:16:49.016460+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-02T03:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-02T04:00:00+00:00",
   "latest_archive_hour_stations": [
     "Program 1",
     "Program 2",
     "Program 3",
     "Polskie Radio 24",
     "Radio 357",
-    "Radio Nowy Świat",
-    "TOK FM",
-    "Radio Wnet",
-    "Radio Republika",
     "Polskie Radio Dzieciom",
     "Radio Afera",
     "Radio Akadera",
     "Radio Białystok",
     "Radio Centrum Lublin",
-    "Radio Dla Ciebie",
     "Radio Gdańsk",
     "Radio Gdańsk Regiony",
     "Radio Gorzów",
@@ -29,38 +24,22 @@
     "Radio Kielce",
     "Radio Koszalin",
     "Radio Kraków",
-    "Radio Lublin",
-    "Radio Luz",
-    "Radio Maryja",
-    "Radio Olsztyn",
-    "Radio Opole",
-    "Radio PiK",
-    "Radio Poznań",
-    "Radio Rzeszów",
-    "Radio Szczecin",
-    "Radio Słupsk",
-    "Radio UWM FM",
-    "Radio Wrocław",
-    "Radio Zachód",
-    "Radio Łódź",
-    "Radio Żak",
-    "RMF Classic",
-    "RMF24"
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-02T04:59:57.829552+00:00",
+  "published_at": "2026-12-02T05:16:49.016460+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 5695,
+      "archive_count": 5696,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5696,
+      "archive_count": 5697,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
@@ -88,7 +67,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5611,
+      "archive_count": 5612,
       "display_name": "Radio Nowy Świat",
       "public_name": "Radio Nowy Świat",
       "slug": "rns",
@@ -109,14 +88,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5616,
+      "archive_count": 5617,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3172,
+      "archive_count": 3173,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
@@ -158,7 +137,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5601,
+      "archive_count": 5602,
       "display_name": "Radio Dla Ciebie",
       "public_name": "Radio Dla Ciebie",
       "slug": "rdc",
@@ -242,7 +221,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5469,
+      "archive_count": 5468,
       "display_name": "Radio Maryja",
       "public_name": "Radio Maryja",
       "slug": "radiomaryja",
@@ -270,7 +249,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5616,
+      "archive_count": 5617,
       "display_name": "Radio Poznań",
       "public_name": "Radio Poznań",
       "slug": "radiopoznan",
@@ -291,7 +270,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5502,
+      "archive_count": 5503,
       "display_name": "Radio Słupsk",
       "public_name": "Radio Słupsk",
       "slug": "radioslupsk",
@@ -319,7 +298,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5602,
+      "archive_count": 5603,
       "display_name": "Radio Zielona Góra",
       "public_name": "Radio Zielona Góra",
       "slug": "radiozielonagora",
@@ -333,21 +312,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5586,
+      "archive_count": 5587,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4129,
+      "archive_count": 4130,
       "display_name": "RMF Classic",
       "public_name": "RMF Classic",
       "slug": "rmfclassic",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4129,
+      "archive_count": 4131,
       "display_name": "RMF24",
       "public_name": "RMF24",
       "slug": "rmf24",
