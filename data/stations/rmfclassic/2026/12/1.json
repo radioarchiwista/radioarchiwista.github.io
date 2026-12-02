@@ -2,6 +2,30 @@
   "archives": [
     {
       "archive_item_identifier": "rmfclassic-2026-12-01",
+      "audio_url": "https://archive.org/download/rmfclassic-2026-12-01/rmfclassic_2026-12-01T09-00-00Z.mp3",
+      "completeness_ratio": 0.9999,
+      "day": 1,
+      "download_url": "https://archive.org/download/rmfclassic-2026-12-01/rmfclassic_2026-12-01T09-00-00Z.mp3",
+      "duration_seconds": 3599.621,
+      "hour": 10,
+      "hourly_archive_id": 276117,
+      "local_date_label": "01.12.2026",
+      "local_hour_label": "10:00",
+      "local_label": "2026-12-01 10:00 czasu polskiego",
+      "local_started_at": "2026-12-01T10:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-02T12:42:37.725772+00:00",
+      "published_local_label": "2026-12-02 13:42 czasu polskiego",
+      "remote_filename": "rmfclassic_2026-12-01T09-00-00Z.mp3",
+      "station_slug": "rmfclassic",
+      "status": "published",
+      "utc_label": "2026-12-01 09:00 UTC",
+      "utc_started_at": "2026-12-01T09:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_item_identifier": "rmfclassic-2026-12-01",
       "audio_url": "https://archive.org/download/rmfclassic-2026-12-01/rmfclassic_2026-12-01T10-00-00Z.mp3",
       "completeness_ratio": 0.9983,
       "day": 1,
@@ -506,7 +530,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 0.9999,
       "day": 1,
       "hour": 10,
@@ -517,9 +541,9 @@
       "local_started_at": "2026-12-01T10:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-01 09:00 UTC",
       "utc_started_at": "2026-12-01T09:00:00+00:00",
       "year": 2026
