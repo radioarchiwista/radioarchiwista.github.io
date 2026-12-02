@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-02T21:44:16.668794+00:00",
+  "generated_at": "2026-12-02T22:00:48.945477+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-02T20:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -10,11 +10,13 @@
     "Program 3",
     "Polskie Radio 24",
     "Radio 357",
+    "Radio Republika",
     "Polskie Radio Dzieciom",
     "Radio Afera",
     "Radio Akadera",
     "Radio Centrum Lublin",
     "Radio Centrum Rzeszów",
+    "Radio Dla Ciebie",
     "Radio Gdańsk",
     "Radio Gdańsk Regiony",
     "Radio Gorzów",
@@ -27,11 +29,14 @@
     "Radio UWM FM",
     "Radio Wrocław",
     "Radio Zachód",
+    "Radio Zielona Góra",
     "Radio Łódź",
-    "Radio Żak"
+    "Radio Żak",
+    "RMF Classic",
+    "RMF24"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-02T21:44:16.668794+00:00",
+  "published_at": "2026-12-02T22:00:48.945477+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -50,7 +55,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46153,
+      "archive_count": 46151,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
@@ -78,14 +83,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5657,
+      "archive_count": 5658,
       "display_name": "TOK FM",
       "public_name": "TOK FM",
       "slug": "tokfm",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5654,
+      "archive_count": 5655,
       "display_name": "Radio Wnet",
       "public_name": "Radio Wnet",
       "slug": "wnet",
@@ -183,7 +188,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5678,
+      "archive_count": 5679,
       "display_name": "Radio Katowice",
       "public_name": "Radio Katowice",
       "slug": "radiokatowice",
@@ -204,7 +209,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5664,
+      "archive_count": 5665,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
@@ -288,21 +293,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5659,
+      "archive_count": 5660,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5660,
+      "archive_count": 5661,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5658,
+      "archive_count": 5659,
       "display_name": "Radio Zielona Góra",
       "public_name": "Radio Zielona Góra",
       "slug": "radiozielonagora",
@@ -316,7 +321,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5640,
+      "archive_count": 5641,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
