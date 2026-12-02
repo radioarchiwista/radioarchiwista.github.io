@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-02T02:38:26.122158+00:00",
+  "generated_at": "2026-12-02T02:46:11.617076+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-02T01:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -22,10 +22,16 @@
     "Radio Katowice",
     "Radio Kielce",
     "Radio Koszalin",
-    "Radio UWM FM"
+    "Radio Kraków",
+    "Radio Lublin",
+    "Radio Luz",
+    "Radio Maryja",
+    "Radio Olsztyn",
+    "Radio UWM FM",
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-02T02:38:26.122158+00:00",
+  "published_at": "2026-12-02T02:46:11.617076+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -107,7 +113,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5671,
+      "archive_count": 5672,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
@@ -156,56 +162,56 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5665,
+      "archive_count": 5666,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5587,
+      "archive_count": 5588,
       "display_name": "Radio Index",
       "public_name": "Radio Index",
       "slug": "radioindex",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5357,
+      "archive_count": 5358,
       "display_name": "Radio Kampus",
       "public_name": "Radio Kampus",
       "slug": "radiokampus",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5640,
+      "archive_count": 5641,
       "display_name": "Radio Katowice",
       "public_name": "Radio Katowice",
       "slug": "radiokatowice",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5587,
+      "archive_count": 5588,
       "display_name": "Radio Kielce",
       "public_name": "Radio Kielce",
       "slug": "radiokielce",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5518,
+      "archive_count": 5519,
       "display_name": "Radio Koszalin",
       "public_name": "Radio Koszalin",
       "slug": "radiokoszalin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5620,
+      "archive_count": 5621,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5635,
+      "archive_count": 5636,
       "display_name": "Radio Lublin",
       "public_name": "Radio Lublin",
       "slug": "radiolublin",
@@ -275,7 +281,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5664,
+      "archive_count": 5665,
       "display_name": "Radio UWM FM",
       "public_name": "Radio UWM FM",
       "slug": "radiouwmfm",
@@ -303,7 +309,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5634,
+      "archive_count": 5635,
       "display_name": "Radio Łódź",
       "public_name": "Radio Łódź",
       "slug": "radiolodz",
