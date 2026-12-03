@@ -1,11 +1,10 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-03T04:36:43.717210+00:00",
+  "generated_at": "2026-12-03T04:45:54.579526+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-03T03:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Program 1",
     "Program 2",
     "Program 3",
     "Polskie Radio 24",
@@ -13,15 +12,17 @@
     "Polskie Radio Dzieciom",
     "Radio Afera",
     "Radio Akadera",
+    "Radio Centrum Lublin",
+    "Radio Centrum Rzeszów",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-03T04:36:43.717210+00:00",
+  "published_at": "2026-12-03T04:45:54.579526+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 5719,
+      "archive_count": 5718,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
@@ -49,7 +50,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5705,
+      "archive_count": 5707,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
@@ -84,21 +85,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3196,
+      "archive_count": 3195,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5712,
+      "archive_count": 5713,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5704,
+      "archive_count": 5705,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
@@ -112,7 +113,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5705,
+      "archive_count": 5706,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
