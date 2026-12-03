@@ -2,6 +2,30 @@
   "archives": [
     {
       "archive_item_identifier": "rdc-2026-12-03",
+      "audio_url": "https://archive.org/download/rdc-2026-12-03/rdc_2026-12-03T07-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 3,
+      "download_url": "https://archive.org/download/rdc-2026-12-03/rdc_2026-12-03T07-00-00Z.mp3",
+      "duration_seconds": 3598.237,
+      "hour": 8,
+      "hourly_archive_id": 278066,
+      "local_date_label": "03.12.2026",
+      "local_hour_label": "08:00",
+      "local_label": "2026-12-03 08:00 czasu polskiego",
+      "local_started_at": "2026-12-03T08:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-03T13:45:25.178310+00:00",
+      "published_local_label": "2026-12-03 14:45 czasu polskiego",
+      "remote_filename": "rdc_2026-12-03T07-00-00Z.mp3",
+      "station_slug": "rdc",
+      "status": "published",
+      "utc_label": "2026-12-03 07:00 UTC",
+      "utc_started_at": "2026-12-03T07:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_item_identifier": "rdc-2026-12-03",
       "audio_url": "https://archive.org/download/rdc-2026-12-03/rdc_2026-12-03T08-00-00Z.mp3",
       "completeness_ratio": 1.0,
       "day": 3,
@@ -276,7 +300,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 3,
       "hour": 8,
@@ -287,9 +311,9 @@
       "local_started_at": "2026-12-03T08:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-03 07:00 UTC",
       "utc_started_at": "2026-12-03T07:00:00+00:00",
       "year": 2026
