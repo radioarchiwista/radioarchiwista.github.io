@@ -2,6 +2,30 @@
   "archives": [
     {
       "archive_item_identifier": "radiopik-2026-11-30",
+      "audio_url": "https://archive.org/download/radiopik-2026-11-30/radiopik_2026-11-30T03-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 30,
+      "download_url": "https://archive.org/download/radiopik-2026-11-30/radiopik_2026-11-30T03-00-00Z.mp3",
+      "duration_seconds": 3600.013,
+      "hour": 4,
+      "hourly_archive_id": 274844,
+      "local_date_label": "30.11.2026",
+      "local_hour_label": "04:00",
+      "local_label": "2026-11-30 04:00 czasu polskiego",
+      "local_started_at": "2026-11-30T04:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 11,
+      "published_at": "2026-12-03T20:32:02.441587+00:00",
+      "published_local_label": "2026-12-03 21:32 czasu polskiego",
+      "remote_filename": "radiopik_2026-11-30T03-00-00Z.mp3",
+      "station_slug": "radiopik",
+      "status": "published",
+      "utc_label": "2026-11-30 03:00 UTC",
+      "utc_started_at": "2026-11-30T03:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_item_identifier": "radiopik-2026-11-30",
       "audio_url": "https://archive.org/download/radiopik-2026-11-30/radiopik_2026-11-30T04-00-00Z.mp3",
       "completeness_ratio": 1.0,
       "day": 30,
@@ -536,7 +560,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 30,
       "hour": 4,
@@ -547,9 +571,9 @@
       "local_started_at": "2026-11-30T04:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 11,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-11-30 03:00 UTC",
       "utc_started_at": "2026-11-30T03:00:00+00:00",
       "year": 2026
