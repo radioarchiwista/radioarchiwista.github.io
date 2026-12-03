@@ -1,6 +1,30 @@
 {
   "archives": [
     {
+      "archive_item_identifier": "radiozak-2026-12-02",
+      "audio_url": "https://archive.org/download/radiozak-2026-12-02/radiozak_2026-12-02T23-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 3,
+      "download_url": "https://archive.org/download/radiozak-2026-12-02/radiozak_2026-12-02T23-00-00Z.mp3",
+      "duration_seconds": 3599.961,
+      "hour": 0,
+      "hourly_archive_id": 277720,
+      "local_date_label": "03.12.2026",
+      "local_hour_label": "00:00",
+      "local_label": "2026-12-03 00:00 czasu polskiego",
+      "local_started_at": "2026-12-03T00:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-03T17:39:22.124344+00:00",
+      "published_local_label": "2026-12-03 18:39 czasu polskiego",
+      "remote_filename": "radiozak_2026-12-02T23-00-00Z.mp3",
+      "station_slug": "radiozak",
+      "status": "published",
+      "utc_label": "2026-12-02 23:00 UTC",
+      "utc_started_at": "2026-12-02T23:00:00+00:00",
+      "year": 2026
+    },
+    {
       "archive_item_identifier": "radiozak-2026-12-03",
       "audio_url": "https://archive.org/download/radiozak-2026-12-03/radiozak_2026-12-03T00-00-00Z.mp3",
       "completeness_ratio": 1.0,
@@ -412,7 +436,7 @@
   "day": 3,
   "hour_slots": [
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 3,
       "hour": 0,
@@ -423,9 +447,9 @@
       "local_started_at": "2026-12-03T00:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-02 23:00 UTC",
       "utc_started_at": "2026-12-02T23:00:00+00:00",
       "year": 2026
