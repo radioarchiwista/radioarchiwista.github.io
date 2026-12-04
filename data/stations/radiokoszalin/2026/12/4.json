@@ -383,30 +383,6 @@
       "utc_label": "2026-12-04 14:00 UTC",
       "utc_started_at": "2026-12-04T14:00:00+00:00",
       "year": 2026
-    },
-    {
-      "archive_item_identifier": "radiokoszalin-2026-12-04",
-      "audio_url": "https://archive.org/download/radiokoszalin-2026-12-04/radiokoszalin_2026-12-04T15-00-00Z.mp3",
-      "completeness_ratio": 1.0,
-      "day": 4,
-      "download_url": "https://archive.org/download/radiokoszalin-2026-12-04/radiokoszalin_2026-12-04T15-00-00Z.mp3",
-      "duration_seconds": 3599.726,
-      "hour": 16,
-      "hourly_archive_id": 279424,
-      "local_date_label": "04.12.2026",
-      "local_hour_label": "16:00",
-      "local_label": "2026-12-04 16:00 czasu polskiego",
-      "local_started_at": "2026-12-04T16:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 12,
-      "published_at": "2026-12-04T16:56:26.953029+00:00",
-      "published_local_label": "2026-12-04 17:56 czasu polskiego",
-      "remote_filename": "radiokoszalin_2026-12-04T15-00-00Z.mp3",
-      "station_slug": "radiokoszalin",
-      "status": "published",
-      "utc_label": "2026-12-04 15:00 UTC",
-      "utc_started_at": "2026-12-04T15:00:00+00:00",
-      "year": 2026
     }
   ],
   "day": 4,
@@ -716,7 +692,7 @@
       "year": 2026
     },
     {
-      "archive_status": "published",
+      "archive_status": "ready",
       "completeness_ratio": 1.0,
       "day": 4,
       "hour": 16,
@@ -727,9 +703,9 @@
       "local_started_at": "2026-12-04T16:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-04 15:00 UTC",
       "utc_started_at": "2026-12-04T15:00:00+00:00",
       "year": 2026
