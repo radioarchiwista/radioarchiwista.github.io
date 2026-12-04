@@ -1,6 +1,30 @@
 {
   "archives": [
     {
+      "archive_item_identifier": "radiokielce-2026-11-26",
+      "audio_url": "https://archive.org/download/radiokielce-2026-11-26/radiokielce_2026-11-26T23-00-00Z.mp3",
+      "completeness_ratio": 0.9994,
+      "day": 27,
+      "download_url": "https://archive.org/download/radiokielce-2026-11-26/radiokielce_2026-11-26T23-00-00Z.mp3",
+      "duration_seconds": 3597.84,
+      "hour": 0,
+      "hourly_archive_id": 271580,
+      "local_date_label": "27.11.2026",
+      "local_hour_label": "00:00",
+      "local_label": "2026-11-27 00:00 czasu polskiego",
+      "local_started_at": "2026-11-27T00:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 11,
+      "published_at": "2026-11-27T00:35:11.795339+00:00",
+      "published_local_label": "2026-11-27 01:35 czasu polskiego",
+      "remote_filename": "radiokielce_2026-11-26T23-00-00Z.mp3",
+      "station_slug": "radiokielce",
+      "status": "published",
+      "utc_label": "2026-11-26 23:00 UTC",
+      "utc_started_at": "2026-11-26T23:00:00+00:00",
+      "year": 2026
+    },
+    {
       "archive_item_identifier": "radiokielce-2026-11-27",
       "audio_url": "https://archive.org/download/radiokielce-2026-11-27/radiokielce_2026-11-27T00-00-00Z.mp3",
       "completeness_ratio": 0.9988,
@@ -118,6 +142,30 @@
       "status": "published",
       "utc_label": "2026-11-27 04:00 UTC",
       "utc_started_at": "2026-11-27T04:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_item_identifier": "radiokielce-2026-11-27",
+      "audio_url": "https://archive.org/download/radiokielce-2026-11-27/radiokielce_2026-11-27T05-00-00Z.mp3",
+      "completeness_ratio": 0.9996,
+      "day": 27,
+      "download_url": "https://archive.org/download/radiokielce-2026-11-27/radiokielce_2026-11-27T05-00-00Z.mp3",
+      "duration_seconds": 3596.928,
+      "hour": 6,
+      "hourly_archive_id": 271838,
+      "local_date_label": "27.11.2026",
+      "local_hour_label": "06:00",
+      "local_label": "2026-11-27 06:00 czasu polskiego",
+      "local_started_at": "2026-11-27T06:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 11,
+      "published_at": "2026-11-27T08:02:21.162657+00:00",
+      "published_local_label": "2026-11-27 09:02 czasu polskiego",
+      "remote_filename": "radiokielce_2026-11-27T05-00-00Z.mp3",
+      "station_slug": "radiokielce",
+      "status": "published",
+      "utc_label": "2026-11-27 05:00 UTC",
+      "utc_started_at": "2026-11-27T05:00:00+00:00",
       "year": 2026
     },
     {
@@ -436,7 +484,7 @@
   "day": 27,
   "hour_slots": [
     {
-      "archive_status": "error",
+      "archive_status": "published",
       "completeness_ratio": 0.9994,
       "day": 27,
       "hour": 0,
@@ -447,9 +495,9 @@
       "local_started_at": "2026-11-27T00:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 11,
-      "playable": false,
-      "state": "failed",
-      "status_label": "Nie udało się przygotować nagrania",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-11-26 23:00 UTC",
       "utc_started_at": "2026-11-26T23:00:00+00:00",
       "year": 2026
@@ -550,7 +598,7 @@
       "year": 2026
     },
     {
-      "archive_status": "error",
+      "archive_status": "published",
       "completeness_ratio": 0.9996,
       "day": 27,
       "hour": 6,
@@ -561,9 +609,9 @@
       "local_started_at": "2026-11-27T06:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 11,
-      "playable": false,
-      "state": "failed",
-      "status_label": "Nie udało się przygotować nagrania",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-11-27 05:00 UTC",
       "utc_started_at": "2026-11-27T05:00:00+00:00",
       "year": 2026
