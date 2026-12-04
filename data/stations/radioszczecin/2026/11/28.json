@@ -74,6 +74,30 @@
     },
     {
       "archive_item_identifier": "radioszczecin-2026-11-28",
+      "audio_url": "https://archive.org/download/radioszczecin-2026-11-28/radioszczecin_2026-11-28T20-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 28,
+      "download_url": "https://archive.org/download/radioszczecin-2026-11-28/radioszczecin_2026-11-28T20-00-00Z.mp3",
+      "duration_seconds": 3600.065,
+      "hour": 21,
+      "hourly_archive_id": 273528,
+      "local_date_label": "28.11.2026",
+      "local_hour_label": "21:00",
+      "local_label": "2026-11-28 21:00 czasu polskiego",
+      "local_started_at": "2026-11-28T21:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 11,
+      "published_at": "2026-12-04T00:55:18.793323+00:00",
+      "published_local_label": "2026-12-04 01:55 czasu polskiego",
+      "remote_filename": "radioszczecin_2026-11-28T20-00-00Z.mp3",
+      "station_slug": "radioszczecin",
+      "status": "published",
+      "utc_label": "2026-11-28 20:00 UTC",
+      "utc_started_at": "2026-11-28T20:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_item_identifier": "radioszczecin-2026-11-28",
       "audio_url": "https://archive.org/download/radioszczecin-2026-11-28/radioszczecin_2026-11-28T21-00-00Z.mp3",
       "completeness_ratio": 1.0,
       "day": 28,
@@ -276,7 +300,7 @@
       "year": 2026
     },
     {
-      "archive_status": "error",
+      "archive_status": "ready",
       "completeness_ratio": 0.9997,
       "day": 28,
       "hour": 8,
@@ -288,8 +312,8 @@
       "local_timezone_label": "czasu polskiego",
       "month": 11,
       "playable": false,
-      "state": "failed",
-      "status_label": "Nie udało się przygotować nagrania",
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-11-28 07:00 UTC",
       "utc_started_at": "2026-11-28T07:00:00+00:00",
       "year": 2026
@@ -523,7 +547,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 28,
       "hour": 21,
@@ -534,9 +558,9 @@
       "local_started_at": "2026-11-28T21:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 11,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-11-28 20:00 UTC",
       "utc_started_at": "2026-11-28T20:00:00+00:00",
       "year": 2026
