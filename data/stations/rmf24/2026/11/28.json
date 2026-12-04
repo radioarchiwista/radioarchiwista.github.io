@@ -2,6 +2,30 @@
   "archives": [
     {
       "archive_item_identifier": "rmf24-2026-11-28",
+      "audio_url": "https://archive.org/download/rmf24-2026-11-28/rmf24_2026-11-28T00-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 28,
+      "download_url": "https://archive.org/download/rmf24-2026-11-28/rmf24_2026-11-28T00-00-00Z.mp3",
+      "duration_seconds": 3600.065,
+      "hour": 1,
+      "hourly_archive_id": 272676,
+      "local_date_label": "28.11.2026",
+      "local_hour_label": "01:00",
+      "local_label": "2026-11-28 01:00 czasu polskiego",
+      "local_started_at": "2026-11-28T01:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 11,
+      "published_at": "2026-12-04T09:38:40.926163+00:00",
+      "published_local_label": "2026-12-04 10:38 czasu polskiego",
+      "remote_filename": "rmf24_2026-11-28T00-00-00Z.mp3",
+      "station_slug": "rmf24",
+      "status": "published",
+      "utc_label": "2026-11-28 00:00 UTC",
+      "utc_started_at": "2026-11-28T00:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_item_identifier": "rmf24-2026-11-28",
       "audio_url": "https://archive.org/download/rmf24-2026-11-28/rmf24_2026-11-28T01-00-00Z.mp3",
       "completeness_ratio": 1.0,
       "day": 28,
@@ -551,7 +575,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 28,
       "hour": 1,
@@ -562,9 +586,9 @@
       "local_started_at": "2026-11-28T01:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 11,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-11-28 00:00 UTC",
       "utc_started_at": "2026-11-28T00:00:00+00:00",
       "year": 2026
