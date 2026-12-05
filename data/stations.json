@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-05T13:52:36.943799+00:00",
+  "generated_at": "2026-12-05T14:02:39.987664+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-05T12:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -50,12 +50,12 @@
     "RMF24"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-05T13:52:36.943799+00:00",
+  "published_at": "2026-12-05T14:02:39.987664+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 5776,
+      "archive_count": 5775,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
@@ -83,14 +83,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5775,
+      "archive_count": 5774,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5795,
+      "archive_count": 5796,
       "display_name": "Radio Nowy Świat",
       "public_name": "Radio Nowy Świat",
       "slug": "rns",
@@ -104,14 +104,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5797,
+      "archive_count": 5798,
       "display_name": "Radio Wnet",
       "public_name": "Radio Wnet",
       "slug": "wnet",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5796,
+      "archive_count": 5797,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
@@ -139,7 +139,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5777,
+      "archive_count": 5776,
       "display_name": "Radio Białystok",
       "public_name": "Radio Białystok",
       "slug": "radiobialystok",
@@ -160,7 +160,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5779,
+      "archive_count": 5780,
       "display_name": "Radio Dla Ciebie",
       "public_name": "Radio Dla Ciebie",
       "slug": "rdc",
@@ -321,7 +321,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5780,
+      "archive_count": 5781,
       "display_name": "Radio Zielona Góra",
       "public_name": "Radio Zielona Góra",
       "slug": "radiozielonagora",
@@ -342,14 +342,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4309,
+      "archive_count": 4310,
       "display_name": "RMF Classic",
       "public_name": "RMF Classic",
       "slug": "rmfclassic",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4309,
+      "archive_count": 4310,
       "display_name": "RMF24",
       "public_name": "RMF24",
       "slug": "rmf24",
