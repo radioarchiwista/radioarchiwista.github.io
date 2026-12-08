@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-08T22:56:24.572922+00:00",
+  "generated_at": "2026-12-08T22:57:35.589750+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-08T21:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -29,6 +29,7 @@
     "Radio Katowice",
     "Radio Kielce",
     "Radio Koszalin",
+    "Radio Kraków",
     "Radio Lublin",
     "Radio Luz",
     "Radio Maryja",
@@ -48,7 +49,7 @@
     "RMF Classic"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-08T22:56:24.572922+00:00",
+  "published_at": "2026-12-08T22:57:35.589750+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -221,7 +222,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5850,
+      "archive_count": 5851,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
