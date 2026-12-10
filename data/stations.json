@@ -1,19 +1,21 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-10T02:45:25.093356+00:00",
+  "generated_at": "2026-12-10T02:51:56.130901+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-10T01:00:00+00:00",
   "latest_archive_hour_stations": [
     "Program 1",
     "Program 3",
     "Polskie Radio 24",
+    "Radio Republika",
     "Polskie Radio Dzieciom",
     "Radio Afera",
     "Radio Akadera",
     "Radio Białystok",
     "Radio Centrum Lublin",
     "Radio Centrum Rzeszów",
+    "Radio Dla Ciebie",
     "Radio Gdańsk",
     "Radio Gorzów",
     "Radio Index",
@@ -26,6 +28,7 @@
     "Radio Luz",
     "Radio Maryja",
     "Radio Olsztyn",
+    "Radio PiK",
     "Radio Poznań",
     "Radio Rzeszów",
     "Radio Szczecin",
@@ -34,10 +37,11 @@
     "Radio Zachód",
     "Radio Zielona Góra",
     "Radio Łódź",
-    "Radio Żak"
+    "Radio Żak",
+    "RMF Classic"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-10T02:45:25.093356+00:00",
+  "published_at": "2026-12-10T02:51:56.130901+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -98,7 +102,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5904,
+      "archive_count": 5905,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
@@ -147,7 +151,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5887,
+      "archive_count": 5888,
       "display_name": "Radio Dla Ciebie",
       "public_name": "Radio Dla Ciebie",
       "slug": "rdc",
@@ -252,7 +256,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5840,
+      "archive_count": 5841,
       "display_name": "Radio PiK",
       "public_name": "Radio PiK",
       "slug": "radiopik",
@@ -308,7 +312,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5888,
+      "archive_count": 5889,
       "display_name": "Radio Zielona Góra",
       "public_name": "Radio Zielona Góra",
       "slug": "radiozielonagora",
