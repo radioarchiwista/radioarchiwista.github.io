@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-10T01:35:33.016157+00:00",
+  "generated_at": "2026-12-10T01:41:40.640472+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-10T00:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -12,10 +12,13 @@
     "Polskie Radio Dzieciom",
     "Radio Afera",
     "Radio Białystok",
+    "Radio Centrum Lublin",
+    "Radio Centrum Rzeszów",
+    "Radio Gdańsk",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-10T01:35:33.016157+00:00",
+  "published_at": "2026-12-10T01:41:40.640472+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -90,7 +93,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5885,
+      "archive_count": 5886,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
@@ -104,21 +107,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5884,
+      "archive_count": 5885,
       "display_name": "Radio Białystok",
       "public_name": "Radio Białystok",
       "slug": "radiobialystok",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5885,
+      "archive_count": 5886,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5775,
+      "archive_count": 5776,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
