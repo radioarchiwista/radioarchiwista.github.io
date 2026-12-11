@@ -1,10 +1,10 @@
 {
-  "archive_count": 285446,
+  "archive_count": 285448,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-11T01:47:36.114697+00:00",
+  "generated_at": "2026-12-11T02:10:28.776936+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-11T00:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-11T01:00:00+00:00",
   "latest_archive_hour_stations": [
     "Program 1",
     "Program 2",
@@ -12,17 +12,10 @@
     "Polskie Radio 24",
     "Radio 357",
     "Polskie Radio Dzieciom",
-    "Radio Afera",
-    "Radio Akadera",
-    "Radio Centrum Lublin",
-    "Radio Centrum Rzeszów",
-    "Radio Gdańsk",
-    "Radio Gdańsk Regiony",
-    "Radio Gorzów",
-    "Radio Index"
+    "Radio Afera"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-11T01:47:36.114697+00:00",
+  "published_at": "2026-12-11T02:10:28.776936+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
