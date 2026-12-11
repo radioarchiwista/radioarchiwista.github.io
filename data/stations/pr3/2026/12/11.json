@@ -167,30 +167,6 @@
       "utc_label": "2026-12-11 06:00 UTC",
       "utc_started_at": "2026-12-11T06:00:00+00:00",
       "year": 2026
-    },
-    {
-      "archive_item_identifier": "pr3-2026-12-11",
-      "audio_url": "https://archive.org/download/pr3-2026-12-11/pr3_2026-12-11T07-00-00Z.mp3",
-      "completeness_ratio": 1.0,
-      "day": 11,
-      "download_url": "https://archive.org/download/pr3-2026-12-11/pr3_2026-12-11T07-00-00Z.mp3",
-      "duration_seconds": 3598.488,
-      "hour": 8,
-      "hourly_archive_id": 286290,
-      "local_date_label": "11.12.2026",
-      "local_hour_label": "08:00",
-      "local_label": "2026-12-11 08:00 czasu polskiego",
-      "local_started_at": "2026-12-11T08:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 12,
-      "published_at": "2026-12-11T08:08:44.010509+00:00",
-      "published_local_label": "2026-12-11 09:08 czasu polskiego",
-      "remote_filename": "pr3_2026-12-11T07-00-00Z.mp3",
-      "station_slug": "pr3",
-      "status": "published",
-      "utc_label": "2026-12-11 07:00 UTC",
-      "utc_started_at": "2026-12-11T07:00:00+00:00",
-      "year": 2026
     }
   ],
   "day": 11,
@@ -348,7 +324,7 @@
       "year": 2026
     },
     {
-      "archive_status": "published",
+      "archive_status": "ready",
       "completeness_ratio": 1.0,
       "day": 11,
       "hour": 8,
@@ -359,9 +335,9 @@
       "local_started_at": "2026-12-11T08:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-11 07:00 UTC",
       "utc_started_at": "2026-12-11T07:00:00+00:00",
       "year": 2026
