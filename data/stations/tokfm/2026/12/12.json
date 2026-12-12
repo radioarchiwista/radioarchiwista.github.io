@@ -551,6 +551,30 @@
       "utc_label": "2026-12-12 21:00 UTC",
       "utc_started_at": "2026-12-12T21:00:00+00:00",
       "year": 2026
+    },
+    {
+      "archive_item_identifier": "tokfm-2026-12-12",
+      "audio_url": "https://archive.org/download/tokfm-2026-12-12/tokfm_2026-12-12T22-00-00Z.mp3",
+      "completeness_ratio": 0.999,
+      "day": 12,
+      "download_url": "https://archive.org/download/tokfm-2026-12-12/tokfm_2026-12-12T22-00-00Z.mp3",
+      "duration_seconds": 3591.36,
+      "hour": 23,
+      "hourly_archive_id": 288004,
+      "local_date_label": "12.12.2026",
+      "local_hour_label": "23:00",
+      "local_label": "2026-12-12 23:00 czasu polskiego",
+      "local_started_at": "2026-12-12T23:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-12T23:55:06.784263+00:00",
+      "published_local_label": "2026-12-13 00:55 czasu polskiego",
+      "remote_filename": "tokfm_2026-12-12T22-00-00Z.mp3",
+      "station_slug": "tokfm",
+      "status": "published",
+      "utc_label": "2026-12-12 22:00 UTC",
+      "utc_started_at": "2026-12-12T22:00:00+00:00",
+      "year": 2026
     }
   ],
   "day": 12,
@@ -993,7 +1017,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 0.999,
       "day": 12,
       "hour": 23,
@@ -1004,9 +1028,9 @@
       "local_started_at": "2026-12-12T23:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-12 22:00 UTC",
       "utc_started_at": "2026-12-12T22:00:00+00:00",
       "year": 2026
