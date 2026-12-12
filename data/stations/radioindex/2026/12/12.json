@@ -23,6 +23,30 @@
       "utc_label": "2026-12-11 23:00 UTC",
       "utc_started_at": "2026-12-11T23:00:00+00:00",
       "year": 2026
+    },
+    {
+      "archive_item_identifier": "radioindex-2026-12-12",
+      "audio_url": "https://archive.org/download/radioindex-2026-12-12/radioindex_2026-12-12T00-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 12,
+      "download_url": "https://archive.org/download/radioindex-2026-12-12/radioindex_2026-12-12T00-00-00Z.mp3",
+      "duration_seconds": 3599.83,
+      "hour": 1,
+      "hourly_archive_id": 287031,
+      "local_date_label": "12.12.2026",
+      "local_hour_label": "01:00",
+      "local_label": "2026-12-12 01:00 czasu polskiego",
+      "local_started_at": "2026-12-12T01:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-12T01:41:27.195818+00:00",
+      "published_local_label": "2026-12-12 02:41 czasu polskiego",
+      "remote_filename": "radioindex_2026-12-12T00-00-00Z.mp3",
+      "station_slug": "radioindex",
+      "status": "published",
+      "utc_label": "2026-12-12 00:00 UTC",
+      "utc_started_at": "2026-12-12T00:00:00+00:00",
+      "year": 2026
     }
   ],
   "day": 12,
@@ -47,7 +71,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 12,
       "hour": 1,
@@ -58,9 +82,9 @@
       "local_started_at": "2026-12-12T01:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-12 00:00 UTC",
       "utc_started_at": "2026-12-12T00:00:00+00:00",
       "year": 2026
