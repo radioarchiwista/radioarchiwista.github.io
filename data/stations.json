@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-12T03:48:36.955539+00:00",
+  "generated_at": "2026-12-12T04:01:25.569983+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-12T02:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -37,10 +37,12 @@
     "Radio Słupsk",
     "Radio UWM FM",
     "Radio Wrocław",
-    "Radio Łódź"
+    "Radio Zachód",
+    "Radio Łódź",
+    "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-12T03:48:36.955539+00:00",
+  "published_at": "2026-12-12T04:01:25.569983+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -206,7 +208,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5811,
+      "archive_count": 5812,
       "display_name": "Radio Koszalin",
       "public_name": "Radio Koszalin",
       "slug": "radiokoszalin",
@@ -220,14 +222,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5937,
+      "archive_count": 5938,
       "display_name": "Radio Lublin",
       "public_name": "Radio Lublin",
       "slug": "radiolublin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5856,
+      "archive_count": 5857,
       "display_name": "Radio Luz",
       "public_name": "Radio Luz",
       "slug": "radioluz",
@@ -262,28 +264,28 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5936,
+      "archive_count": 5937,
       "display_name": "Radio Poznań",
       "public_name": "Radio Poznań",
       "slug": "radiopoznan",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5931,
+      "archive_count": 5932,
       "display_name": "Radio Rzeszów",
       "public_name": "Radio Rzeszów",
       "slug": "radiorzeszow",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5930,
+      "archive_count": 5931,
       "display_name": "Radio Szczecin",
       "public_name": "Radio Szczecin",
       "slug": "radioszczecin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5827,
+      "archive_count": 5828,
       "display_name": "Radio Słupsk",
       "public_name": "Radio Słupsk",
       "slug": "radioslupsk",
@@ -297,14 +299,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5935,
+      "archive_count": 5936,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5936,
+      "archive_count": 5937,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
