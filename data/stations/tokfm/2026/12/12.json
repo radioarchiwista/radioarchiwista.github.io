@@ -1,0 +1,77 @@
+{
+  "archives": [
+    {
+      "archive_item_identifier": "tokfm-2026-12-11",
+      "audio_url": "https://archive.org/download/tokfm-2026-12-11/tokfm_2026-12-11T23-00-00Z.mp3",
+      "completeness_ratio": 0.9978,
+      "day": 12,
+      "download_url": "https://archive.org/download/tokfm-2026-12-11/tokfm_2026-12-11T23-00-00Z.mp3",
+      "duration_seconds": 3590.52,
+      "hour": 0,
+      "hourly_archive_id": 287015,
+      "local_date_label": "12.12.2026",
+      "local_hour_label": "00:00",
+      "local_label": "2026-12-12 00:00 czasu polskiego",
+      "local_started_at": "2026-12-12T00:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-12T00:59:31.231280+00:00",
+      "published_local_label": "2026-12-12 01:59 czasu polskiego",
+      "remote_filename": "tokfm_2026-12-11T23-00-00Z.mp3",
+      "station_slug": "tokfm",
+      "status": "published",
+      "utc_label": "2026-12-11 23:00 UTC",
+      "utc_started_at": "2026-12-11T23:00:00+00:00",
+      "year": 2026
+    }
+  ],
+  "day": 12,
+  "hour_slots": [
+    {
+      "archive_status": "published",
+      "completeness_ratio": 0.9978,
+      "day": 12,
+      "hour": 0,
+      "hourly_archive_id": 287015,
+      "local_date_label": "12.12.2026",
+      "local_hour_label": "00:00",
+      "local_label": "2026-12-12 00:00 czasu polskiego",
+      "local_started_at": "2026-12-12T00:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "playable": true,
+      "state": "available",
+      "status_label": null,
+      "utc_label": "2026-12-11 23:00 UTC",
+      "utc_started_at": "2026-12-11T23:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_status": null,
+      "completeness_ratio": null,
+      "day": 12,
+      "hour": 1,
+      "hourly_archive_id": null,
+      "local_date_label": "12.12.2026",
+      "local_hour_label": "01:00",
+      "local_label": "2026-12-12 01:00 czasu polskiego",
+      "local_started_at": "2026-12-12T01:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "playable": false,
+      "state": "recorded",
+      "status_label": "Nagranie czeka na złożenie",
+      "utc_label": "2026-12-12 00:00 UTC",
+      "utc_started_at": "2026-12-12T00:00:00+00:00",
+      "year": 2026
+    }
+  ],
+  "month": 12,
+  "station": {
+    "display_name": "TOK FM",
+    "public_name": "TOK FM",
+    "slug": "tokfm",
+    "timezone": "Europe/Warsaw"
+  },
+  "year": 2026
+}
