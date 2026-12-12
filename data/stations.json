@@ -1,13 +1,15 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-11T23:46:16.378707+00:00",
+  "generated_at": "2026-12-12T00:03:25.263128+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-11T22:00:00+00:00",
   "latest_archive_hour_stations": [
     "Program 1",
     "Polskie Radio 24",
     "Radio 357",
+    "TOK FM",
+    "Radio Wnet",
     "Radio Republika",
     "Polskie Radio Dzieciom",
     "Radio Afera",
@@ -43,7 +45,7 @@
     "RMF24"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-11T23:46:16.378707+00:00",
+  "published_at": "2026-12-12T00:03:25.263128+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -90,14 +92,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5938,
+      "archive_count": 5939,
       "display_name": "TOK FM",
       "public_name": "TOK FM",
       "slug": "tokfm",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5948,
+      "archive_count": 5949,
       "display_name": "Radio Wnet",
       "public_name": "Radio Wnet",
       "slug": "wnet",
@@ -181,7 +183,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5871,
+      "archive_count": 5870,
       "display_name": "Radio Index",
       "public_name": "Radio Index",
       "slug": "radioindex",
