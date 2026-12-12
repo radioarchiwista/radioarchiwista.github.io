@@ -1,8 +1,8 @@
 {
-  "archive_count": 286406,
+  "archive_count": 286410,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-12T00:30:47.166814+00:00",
+  "generated_at": "2026-12-12T00:40:08.561418+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-11T23:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -19,10 +19,16 @@
     "Radio Gorzów",
     "Radio Index",
     "Radio Kampus",
-    "Radio Katowice"
+    "Radio Katowice",
+    "Radio Kielce",
+    "Radio Koszalin",
+    "Radio Kraków",
+    "Radio Lublin",
+    "Radio Luz",
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-12T00:30:47.166814+00:00",
+  "published_at": "2026-12-12T00:40:08.561418+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
