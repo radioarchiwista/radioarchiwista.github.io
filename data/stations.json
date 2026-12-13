@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-13T11:54:59.198886+00:00",
+  "generated_at": "2026-12-13T12:01:28.995880+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-13T10:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -16,6 +16,7 @@
     "Radio Białystok",
     "Radio Centrum Lublin",
     "Radio Centrum Rzeszów",
+    "Radio Dla Ciebie",
     "Radio Gdańsk Regiony",
     "Radio Gorzów",
     "Radio Index",
@@ -36,11 +37,12 @@
     "Radio Słupsk",
     "Radio Wrocław",
     "Radio Zachód",
+    "Radio Zielona Góra",
     "Radio Łódź",
     "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-13T11:54:59.198886+00:00",
+  "published_at": "2026-12-13T12:01:28.995880+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -150,7 +152,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5960,
+      "archive_count": 5961,
       "display_name": "Radio Dla Ciebie",
       "public_name": "Radio Dla Ciebie",
       "slug": "rdc",
@@ -311,7 +313,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5962,
+      "archive_count": 5963,
       "display_name": "Radio Zielona Góra",
       "public_name": "Radio Zielona Góra",
       "slug": "radiozielonagora",
