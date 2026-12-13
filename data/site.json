@@ -1,8 +1,8 @@
 {
-  "archive_count": 287792,
+  "archive_count": 287804,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-13T11:23:59.724509+00:00",
+  "generated_at": "2026-12-13T11:34:31.721104+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-13T10:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -16,12 +16,18 @@
     "Radio Akadera",
     "Radio Białystok",
     "Radio Centrum Lublin",
-    "Radio Gdańsk",
+    "Radio Centrum Rzeszów",
     "Radio Gdańsk Regiony",
-    "Radio Gorzów"
+    "Radio Gorzów",
+    "Radio Index",
+    "Radio Kampus",
+    "Radio Katowice",
+    "Radio Kielce",
+    "Radio Koszalin",
+    "Radio Kraków"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-13T11:23:59.724509+00:00",
+  "published_at": "2026-12-13T11:34:31.721104+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
