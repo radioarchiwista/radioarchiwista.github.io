@@ -1,8 +1,8 @@
 {
-  "archive_count": 287811,
+  "archive_count": 287814,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-13T11:41:18.999320+00:00",
+  "generated_at": "2026-12-13T11:49:49.204580+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-13T10:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -29,10 +29,15 @@
     "Radio Luz",
     "Radio Maryja",
     "Radio Olsztyn",
+    "Radio Opole",
+    "Radio PiK",
+    "Radio Poznań",
+    "Radio Rzeszów",
+    "Radio Słupsk",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-13T11:41:18.999320+00:00",
+  "published_at": "2026-12-13T11:49:49.204580+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
