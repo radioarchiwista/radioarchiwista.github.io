@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-13T01:32:54.433793+00:00",
+  "generated_at": "2026-12-13T01:37:10.014193+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-13T00:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -12,10 +12,14 @@
     "Polskie Radio Dzieciom",
     "Radio Afera",
     "Radio Akadera",
+    "Radio Centrum Lublin",
+    "Radio Centrum Rzeszów",
+    "Radio Gdańsk",
+    "Radio Gdańsk Regiony",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-13T01:32:54.433793+00:00",
+  "published_at": "2026-12-13T01:37:10.014193+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -90,14 +94,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5957,
+      "archive_count": 5958,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5957,
+      "archive_count": 5958,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
@@ -111,14 +115,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5957,
+      "archive_count": 5958,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5847,
+      "archive_count": 5848,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
@@ -132,14 +136,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5960,
+      "archive_count": 5961,
       "display_name": "Radio Gdańsk",
       "public_name": "Radio Gdańsk",
       "slug": "radiogdansk",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3431,
+      "archive_count": 3432,
       "display_name": "Radio Gdańsk Regiony",
       "public_name": "Radio Gdańsk Regiony",
       "slug": "radiogdanskregiony",
@@ -265,7 +269,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5924,
+      "archive_count": 5925,
       "display_name": "Radio UWM FM",
       "public_name": "Radio UWM FM",
       "slug": "radiouwmfm",
