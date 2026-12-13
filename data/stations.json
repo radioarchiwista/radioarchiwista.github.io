@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-13T23:32:21.796247+00:00",
+  "generated_at": "2026-12-13T23:39:02.601286+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-13T22:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -24,10 +24,11 @@
     "Radio Katowice",
     "Radio Kielce",
     "Radio Koszalin",
+    "Radio Kraków",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-13T23:32:21.796247+00:00",
+  "published_at": "2026-12-13T23:39:02.601286+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -165,42 +166,42 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5914,
+      "archive_count": 5916,
       "display_name": "Radio Index",
       "public_name": "Radio Index",
       "slug": "radioindex",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5682,
+      "archive_count": 5684,
       "display_name": "Radio Kampus",
       "public_name": "Radio Kampus",
       "slug": "radiokampus",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5972,
+      "archive_count": 5973,
       "display_name": "Radio Katowice",
       "public_name": "Radio Katowice",
       "slug": "radiokatowice",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5927,
+      "archive_count": 5928,
       "display_name": "Radio Kielce",
       "public_name": "Radio Kielce",
       "slug": "radiokielce",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5852,
+      "archive_count": 5853,
       "display_name": "Radio Koszalin",
       "public_name": "Radio Koszalin",
       "slug": "radiokoszalin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5966,
+      "archive_count": 5967,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
@@ -284,7 +285,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5967,
+      "archive_count": 5968,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
@@ -312,7 +313,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5950,
+      "archive_count": 5951,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
