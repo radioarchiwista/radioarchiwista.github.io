@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-13T09:43:44.633038+00:00",
+  "generated_at": "2026-12-13T09:48:12.771036+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-13T08:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -30,11 +30,14 @@
     "Radio Olsztyn",
     "Radio Opole",
     "Radio Poznań",
+    "Radio Rzeszów",
+    "Radio Szczecin",
+    "Radio Słupsk",
     "Radio UWM FM",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-13T09:43:44.633038+00:00",
+  "published_at": "2026-12-13T09:48:12.771036+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -242,7 +245,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5867,
+      "archive_count": 5868,
       "display_name": "Radio Opole",
       "public_name": "Radio Opole",
       "slug": "radioopole",
@@ -256,28 +259,28 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5966,
+      "archive_count": 5967,
       "display_name": "Radio Poznań",
       "public_name": "Radio Poznań",
       "slug": "radiopoznan",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5961,
+      "archive_count": 5962,
       "display_name": "Radio Rzeszów",
       "public_name": "Radio Rzeszów",
       "slug": "radiorzeszow",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5960,
+      "archive_count": 5961,
       "display_name": "Radio Szczecin",
       "public_name": "Radio Szczecin",
       "slug": "radioszczecin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5857,
+      "archive_count": 5858,
       "display_name": "Radio Słupsk",
       "public_name": "Radio Słupsk",
       "slug": "radioslupsk",
