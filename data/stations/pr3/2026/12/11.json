@@ -797,8 +797,8 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
-      "completeness_ratio": 1.0,
+      "archive_status": "error",
+      "completeness_ratio": 0.0028,
       "day": 11,
       "hour": 19,
       "hourly_archive_id": 286763,
@@ -809,15 +809,15 @@
       "local_timezone_label": "czasu polskiego",
       "month": 12,
       "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "state": "failed",
+      "status_label": "Nie udało się przygotować nagrania",
       "utc_label": "2026-12-11 18:00 UTC",
       "utc_started_at": "2026-12-11T18:00:00+00:00",
       "year": 2026
     },
     {
-      "archive_status": "error",
-      "completeness_ratio": 1.0,
+      "archive_status": "ready",
+      "completeness_ratio": 0.0028,
       "day": 11,
       "hour": 20,
       "hourly_archive_id": 286806,
@@ -828,8 +828,8 @@
       "local_timezone_label": "czasu polskiego",
       "month": 12,
       "playable": false,
-      "state": "failed",
-      "status_label": "Nie udało się przygotować nagrania",
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-11 19:00 UTC",
       "utc_started_at": "2026-12-11T19:00:00+00:00",
       "year": 2026
