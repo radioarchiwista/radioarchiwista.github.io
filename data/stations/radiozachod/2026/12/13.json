@@ -242,6 +242,30 @@
     },
     {
       "archive_item_identifier": "radiozachod-2026-12-13",
+      "audio_url": "https://archive.org/download/radiozachod-2026-12-13/radiozachod_2026-12-13T19-00-00Z.mp3",
+      "completeness_ratio": 0.9963,
+      "day": 13,
+      "download_url": "https://archive.org/download/radiozachod-2026-12-13/radiozachod_2026-12-13T19-00-00Z.mp3",
+      "duration_seconds": 3596.88,
+      "hour": 20,
+      "hourly_archive_id": 288899,
+      "local_date_label": "13.12.2026",
+      "local_hour_label": "20:00",
+      "local_label": "2026-12-13 20:00 czasu polskiego",
+      "local_started_at": "2026-12-13T20:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-14T08:59:54.952631+00:00",
+      "published_local_label": "2026-12-14 09:59 czasu polskiego",
+      "remote_filename": "radiozachod_2026-12-13T19-00-00Z.mp3",
+      "station_slug": "radiozachod",
+      "status": "published",
+      "utc_label": "2026-12-13 19:00 UTC",
+      "utc_started_at": "2026-12-13T19:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_item_identifier": "radiozachod-2026-12-13",
       "audio_url": "https://archive.org/download/radiozachod-2026-12-13/radiozachod_2026-12-13T20-00-00Z.mp3",
       "completeness_ratio": 0.9988,
       "day": 13,
@@ -316,7 +340,7 @@
   "day": 13,
   "hour_slots": [
     {
-      "archive_status": "error",
+      "archive_status": "ready",
       "completeness_ratio": 0.9998,
       "day": 13,
       "hour": 0,
@@ -328,8 +352,8 @@
       "local_timezone_label": "czasu polskiego",
       "month": 12,
       "playable": false,
-      "state": "failed",
-      "status_label": "Nie udało się przygotować nagrania",
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-12 23:00 UTC",
       "utc_started_at": "2026-12-12T23:00:00+00:00",
       "year": 2026
@@ -696,7 +720,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 0.9963,
       "day": 13,
       "hour": 20,
@@ -707,9 +731,9 @@
       "local_started_at": "2026-12-13T20:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-13 19:00 UTC",
       "utc_started_at": "2026-12-13T19:00:00+00:00",
       "year": 2026
