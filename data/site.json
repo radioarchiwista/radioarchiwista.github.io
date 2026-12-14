@@ -1,8 +1,8 @@
 {
-  "archive_count": 288135,
+  "archive_count": 288143,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-14T00:30:53.941887+00:00",
+  "generated_at": "2026-12-14T00:41:04.685218+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-13T23:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -20,10 +20,12 @@
     "Radio Gorzów",
     "Radio Index",
     "Radio Kampus",
-    "Radio UWM FM"
+    "Radio Koszalin",
+    "Radio UWM FM",
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-14T00:30:53.941887+00:00",
+  "published_at": "2026-12-14T00:41:04.685218+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
