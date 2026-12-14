@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-14T05:44:43.910493+00:00",
+  "generated_at": "2026-12-14T05:54:00.845795+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-14T04:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -10,11 +10,16 @@
     "Program 3",
     "Polskie Radio 24",
     "Radio 357",
+    "Radio Nowy Świat",
+    "TOK FM",
+    "Radio Wnet",
+    "Radio Republika",
     "Polskie Radio Dzieciom",
     "Radio Akadera",
     "Radio Białystok",
     "Radio Centrum Lublin",
     "Radio Centrum Rzeszów",
+    "Radio Dla Ciebie",
     "Radio Gdańsk",
     "Radio Gdańsk Regiony",
     "Radio Gorzów",
@@ -32,6 +37,7 @@
     "Radio PiK",
     "Radio Poznań",
     "Radio Rzeszów",
+    "Radio Szczecin",
     "Radio Słupsk",
     "Radio UWM FM",
     "Radio Wrocław",
@@ -43,7 +49,7 @@
     "RMF24"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-14T05:44:43.910493+00:00",
+  "published_at": "2026-12-14T05:54:00.845795+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -83,28 +89,28 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5974,
+      "archive_count": 5975,
       "display_name": "Radio Nowy Świat",
       "public_name": "Radio Nowy Świat",
       "slug": "rns",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5968,
+      "archive_count": 5969,
       "display_name": "TOK FM",
       "public_name": "TOK FM",
       "slug": "tokfm",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5977,
+      "archive_count": 5978,
       "display_name": "Radio Wnet",
       "public_name": "Radio Wnet",
       "slug": "wnet",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5984,
+      "archive_count": 5985,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
@@ -132,7 +138,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5978,
+      "archive_count": 5979,
       "display_name": "Radio Białystok",
       "public_name": "Radio Białystok",
       "slug": "radiobialystok",
@@ -153,7 +159,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5969,
+      "archive_count": 5970,
       "display_name": "Radio Dla Ciebie",
       "public_name": "Radio Dla Ciebie",
       "slug": "rdc",
@@ -202,7 +208,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5932,
+      "archive_count": 5933,
       "display_name": "Radio Kielce",
       "public_name": "Radio Kielce",
       "slug": "radiokielce",
@@ -237,28 +243,28 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5821,
+      "archive_count": 5822,
       "display_name": "Radio Maryja",
       "public_name": "Radio Maryja",
       "slug": "radiomaryja",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5963,
+      "archive_count": 5964,
       "display_name": "Radio Olsztyn",
       "public_name": "Radio Olsztyn",
       "slug": "radioolsztyn",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5880,
+      "archive_count": 5881,
       "display_name": "Radio Opole",
       "public_name": "Radio Opole",
       "slug": "radioopole",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5930,
+      "archive_count": 5931,
       "display_name": "Radio PiK",
       "public_name": "Radio PiK",
       "slug": "radiopik",
@@ -293,7 +299,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5946,
+      "archive_count": 5949,
       "display_name": "Radio UWM FM",
       "public_name": "Radio UWM FM",
       "slug": "radiouwmfm",
@@ -335,14 +341,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4495,
+      "archive_count": 4496,
       "display_name": "RMF Classic",
       "public_name": "RMF Classic",
       "slug": "rmfclassic",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4497,
+      "archive_count": 4498,
       "display_name": "RMF24",
       "public_name": "RMF24",
       "slug": "rmf24",
