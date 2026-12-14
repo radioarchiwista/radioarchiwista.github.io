@@ -1,19 +1,26 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-14T21:15:07.530640+00:00",
+  "generated_at": "2026-12-14T21:35:32.652434+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-14T20:00:00+00:00",
   "latest_archive_hour_stations": [
     "Program 1",
     "Program 2",
+    "Program 3",
     "Polskie Radio 24",
+    "Radio 357",
     "Polskie Radio Dzieciom",
+    "Radio Afera",
     "Radio Białystok",
-    "Radio Centrum Lublin"
+    "Radio Centrum Lublin",
+    "Radio Centrum Rzeszów",
+    "Radio Gdańsk Regiony",
+    "Radio Gorzów",
+    "Radio Index"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-14T21:15:07.530640+00:00",
+  "published_at": "2026-12-14T21:35:32.652434+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -32,7 +39,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46427,
+      "archive_count": 46428,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
@@ -46,7 +53,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5999,
+      "archive_count": 6000,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
@@ -88,7 +95,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6001,
+      "archive_count": 6002,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
@@ -109,14 +116,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6001,
+      "archive_count": 6002,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5891,
+      "archive_count": 5892,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
