@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-14T01:33:37.541577+00:00",
+  "generated_at": "2026-12-14T01:40:38.826506+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-14T00:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -10,6 +10,7 @@
     "Program 3",
     "Polskie Radio 24",
     "Radio 357",
+    "Polskie Radio Dzieciom",
     "Radio Akadera",
     "Radio Centrum Lublin",
     "Radio Centrum Rzeszów",
@@ -19,7 +20,7 @@
     "Radio Index"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-14T01:33:37.541577+00:00",
+  "published_at": "2026-12-14T01:40:38.826506+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -87,7 +88,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3456,
+      "archive_count": 3457,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
