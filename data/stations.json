@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-15T12:56:11.930460+00:00",
+  "generated_at": "2026-12-15T13:00:35.652945+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-15T11:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -10,6 +10,7 @@
     "Program 3",
     "Polskie Radio 24",
     "Radio 357",
+    "Radio Republika",
     "Polskie Radio Dzieciom",
     "Radio Afera",
     "Radio Akadera",
@@ -41,10 +42,12 @@
     "Radio Zachód",
     "Radio Zielona Góra",
     "Radio Łódź",
-    "Radio Żak"
+    "Radio Żak",
+    "RMF Classic",
+    "RMF24"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-15T12:56:11.930460+00:00",
+  "published_at": "2026-12-15T13:00:35.652945+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -105,7 +108,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6014,
+      "archive_count": 6015,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
@@ -154,7 +157,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6002,
+      "archive_count": 6003,
       "display_name": "Radio Dla Ciebie",
       "public_name": "Radio Dla Ciebie",
       "slug": "rdc",
@@ -336,14 +339,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4531,
+      "archive_count": 4532,
       "display_name": "RMF Classic",
       "public_name": "RMF Classic",
       "slug": "rmfclassic",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4531,
+      "archive_count": 4532,
       "display_name": "RMF24",
       "public_name": "RMF24",
       "slug": "rmf24",
