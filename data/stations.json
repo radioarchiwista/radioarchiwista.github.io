@@ -1,19 +1,20 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-15T14:03:34.134857+00:00",
+  "generated_at": "2026-12-15T14:09:55.100127+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-15T13:00:00+00:00",
   "latest_archive_hour_stations": [
+    "Program 1",
     "Polskie Radio Dzieciom"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-15T14:03:34.134857+00:00",
+  "published_at": "2026-12-15T14:09:55.100127+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6011,
+      "archive_count": 6012,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
@@ -62,21 +63,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6007,
+      "archive_count": 6008,
       "display_name": "Radio Wnet",
       "public_name": "Radio Wnet",
       "slug": "wnet",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6015,
+      "archive_count": 6016,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3493,
+      "archive_count": 3494,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
@@ -181,7 +182,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6001,
+      "archive_count": 6002,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
@@ -286,7 +287,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6012,
+      "archive_count": 6013,
       "display_name": "Radio Łódź",
       "public_name": "Radio Łódź",
       "slug": "radiolodz",
