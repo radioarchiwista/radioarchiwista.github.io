@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-15T11:37:55.226756+00:00",
+  "generated_at": "2026-12-15T11:48:42.372312+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-15T10:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -35,10 +35,12 @@
     "Radio Rzeszów",
     "Radio Szczecin",
     "Radio Słupsk",
+    "Radio Wrocław",
+    "Radio Zachód",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-15T11:37:55.226756+00:00",
+  "published_at": "2026-12-15T11:48:42.372312+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -127,14 +129,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6008,
+      "archive_count": 6009,
       "display_name": "Radio Białystok",
       "public_name": "Radio Białystok",
       "slug": "radiobialystok",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6012,
+      "archive_count": 6013,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
@@ -274,7 +276,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5997,
+      "archive_count": 5998,
       "display_name": "Radio Szczecin",
       "public_name": "Radio Szczecin",
       "slug": "radioszczecin",
@@ -295,14 +297,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5999,
+      "archive_count": 6000,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6001,
+      "archive_count": 6002,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
