@@ -1,16 +1,17 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-15T03:39:57.671797+00:00",
+  "generated_at": "2026-12-15T03:41:58.148109+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-15T02:00:00+00:00",
   "latest_archive_hour_stations": [
     "Polskie Radio 24",
     "Radio Afera",
-    "Radio Kampus"
+    "Radio Kampus",
+    "Radio Koszalin"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-15T03:39:57.671797+00:00",
+  "published_at": "2026-12-15T03:41:58.148109+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -176,7 +177,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5881,
+      "archive_count": 5882,
       "display_name": "Radio Koszalin",
       "public_name": "Radio Koszalin",
       "slug": "radiokoszalin",
