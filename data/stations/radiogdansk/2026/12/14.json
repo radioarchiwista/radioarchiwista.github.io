@@ -527,30 +527,6 @@
       "utc_label": "2026-12-14 21:00 UTC",
       "utc_started_at": "2026-12-14T21:00:00+00:00",
       "year": 2026
-    },
-    {
-      "archive_item_identifier": "radiogdansk-2026-12-14",
-      "audio_url": "https://archive.org/download/radiogdansk-2026-12-14/radiogdansk_2026-12-14T22-00-00Z.mp3",
-      "completeness_ratio": 0.9997,
-      "day": 14,
-      "download_url": "https://archive.org/download/radiogdansk-2026-12-14/radiogdansk_2026-12-14T22-00-00Z.mp3",
-      "duration_seconds": 3599.64,
-      "hour": 23,
-      "hourly_archive_id": 290038,
-      "local_date_label": "14.12.2026",
-      "local_hour_label": "23:00",
-      "local_label": "2026-12-14 23:00 czasu polskiego",
-      "local_started_at": "2026-12-14T23:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 12,
-      "published_at": "2026-12-14T23:49:59.051482+00:00",
-      "published_local_label": "2026-12-15 00:49 czasu polskiego",
-      "remote_filename": "radiogdansk_2026-12-14T22-00-00Z.mp3",
-      "station_slug": "radiogdansk",
-      "status": "published",
-      "utc_label": "2026-12-14 22:00 UTC",
-      "utc_started_at": "2026-12-14T22:00:00+00:00",
-      "year": 2026
     }
   ],
   "day": 14,
@@ -955,7 +931,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "error",
       "completeness_ratio": 0.9997,
       "day": 14,
       "hour": 21,
@@ -967,8 +943,8 @@
       "local_timezone_label": "czasu polskiego",
       "month": 12,
       "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "state": "failed",
+      "status_label": "Nie udało się przygotować nagrania",
       "utc_label": "2026-12-14 20:00 UTC",
       "utc_started_at": "2026-12-14T20:00:00+00:00",
       "year": 2026
@@ -993,7 +969,7 @@
       "year": 2026
     },
     {
-      "archive_status": "published",
+      "archive_status": "error",
       "completeness_ratio": 0.9997,
       "day": 14,
       "hour": 23,
@@ -1004,9 +980,9 @@
       "local_started_at": "2026-12-14T23:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "failed",
+      "status_label": "Nie udało się przygotować nagrania",
       "utc_label": "2026-12-14 22:00 UTC",
       "utc_started_at": "2026-12-14T22:00:00+00:00",
       "year": 2026
