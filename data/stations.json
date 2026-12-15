@@ -1,14 +1,17 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-15T07:17:42.624436+00:00",
+  "generated_at": "2026-12-15T07:30:25.391973+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-15T06:00:00+00:00",
   "latest_archive_hour_stations": [
+    "Program 2",
+    "Program 3",
+    "Polskie Radio 24",
     "Polskie Radio Dzieciom"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-15T07:17:42.624436+00:00",
+  "published_at": "2026-12-15T07:30:25.391973+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -20,7 +23,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6004,
+      "archive_count": 6005,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
@@ -34,7 +37,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6024,
+      "archive_count": 6025,
       "display_name": "Polskie Radio 24",
       "public_name": "Polskie Radio 24",
       "slug": "pr24",
