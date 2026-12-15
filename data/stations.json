@@ -1,20 +1,19 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-15T04:50:32.571238+00:00",
+  "generated_at": "2026-12-15T05:10:26.116414+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-15T03:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-15T04:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Program 3",
-    "Radio Kampus"
+    "Program 1"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-15T04:50:32.571238+00:00",
+  "published_at": "2026-12-15T05:10:26.116414+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6000,
+      "archive_count": 6001,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
