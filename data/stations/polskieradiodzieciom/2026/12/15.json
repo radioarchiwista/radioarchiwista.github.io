@@ -455,6 +455,30 @@
       "utc_label": "2026-12-15 17:00 UTC",
       "utc_started_at": "2026-12-15T17:00:00+00:00",
       "year": 2026
+    },
+    {
+      "archive_item_identifier": "polskieradiodzieciom-2026-12-15",
+      "audio_url": "https://archive.org/download/polskieradiodzieciom-2026-12-15/polskieradiodzieciom_2026-12-15T20-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 15,
+      "download_url": "https://archive.org/download/polskieradiodzieciom-2026-12-15/polskieradiodzieciom_2026-12-15T20-00-00Z.mp3",
+      "duration_seconds": 3602.52,
+      "hour": 21,
+      "hourly_archive_id": 290973,
+      "local_date_label": "15.12.2026",
+      "local_hour_label": "21:00",
+      "local_label": "2026-12-15 21:00 czasu polskiego",
+      "local_started_at": "2026-12-15T21:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-15T21:38:52.450049+00:00",
+      "published_local_label": "2026-12-15 22:38 czasu polskiego",
+      "remote_filename": "polskieradiodzieciom_2026-12-15T20-00-00Z.mp3",
+      "station_slug": "polskieradiodzieciom",
+      "status": "published",
+      "utc_label": "2026-12-15 20:00 UTC",
+      "utc_started_at": "2026-12-15T20:00:00+00:00",
+      "year": 2026
     }
   ],
   "day": 15,
@@ -859,7 +883,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 15,
       "hour": 21,
@@ -870,9 +894,9 @@
       "local_started_at": "2026-12-15T21:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-15 20:00 UTC",
       "utc_started_at": "2026-12-15T20:00:00+00:00",
       "year": 2026
