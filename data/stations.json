@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-15T09:53:11.994134+00:00",
+  "generated_at": "2026-12-15T09:59:48.363316+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-15T08:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -27,11 +27,15 @@
     "Radio Lublin",
     "Radio Luz",
     "Radio Maryja",
+    "Radio Olsztyn",
+    "Radio Opole",
+    "Radio PiK",
+    "Radio Poznań",
     "Radio UWM FM",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-15T09:53:11.994134+00:00",
+  "published_at": "2026-12-15T09:59:48.363316+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -106,7 +110,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6011,
+      "archive_count": 6012,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
@@ -148,7 +152,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6011,
+      "archive_count": 6012,
       "display_name": "Radio Gdańsk",
       "public_name": "Radio Gdańsk",
       "slug": "radiogdansk",
@@ -232,28 +236,28 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5986,
+      "archive_count": 5987,
       "display_name": "Radio Olsztyn",
       "public_name": "Radio Olsztyn",
       "slug": "radioolsztyn",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5903,
+      "archive_count": 5904,
       "display_name": "Radio Opole",
       "public_name": "Radio Opole",
       "slug": "radioopole",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5953,
+      "archive_count": 5954,
       "display_name": "Radio PiK",
       "public_name": "Radio PiK",
       "slug": "radiopik",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6001,
+      "archive_count": 6002,
       "display_name": "Radio Poznań",
       "public_name": "Radio Poznań",
       "slug": "radiopoznan",
@@ -281,7 +285,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5975,
+      "archive_count": 5976,
       "display_name": "Radio UWM FM",
       "public_name": "Radio UWM FM",
       "slug": "radiouwmfm",
