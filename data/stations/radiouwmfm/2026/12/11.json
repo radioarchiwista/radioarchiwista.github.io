@@ -431,6 +431,30 @@
       "utc_label": "2026-12-11 17:00 UTC",
       "utc_started_at": "2026-12-11T17:00:00+00:00",
       "year": 2026
+    },
+    {
+      "archive_item_identifier": "radio-uwm-fm-2026-12-11-2100-cet",
+      "audio_url": "https://archive.org/download/radio-uwm-fm-2026-12-11-2100-cet/radio-uwm-fm-2026-12-11-2100-cet.mp3",
+      "completeness_ratio": 0.9998,
+      "day": 11,
+      "download_url": "https://archive.org/download/radio-uwm-fm-2026-12-11-2100-cet/radio-uwm-fm-2026-12-11-2100-cet.mp3",
+      "duration_seconds": 3598.68,
+      "hour": 21,
+      "hourly_archive_id": 286876,
+      "local_date_label": "11.12.2026",
+      "local_hour_label": "21:00",
+      "local_label": "2026-12-11 21:00 czasu polskiego",
+      "local_started_at": "2026-12-11T21:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-16T16:36:37.736666+00:00",
+      "published_local_label": "2026-12-16 17:36 czasu polskiego",
+      "remote_filename": "radio-uwm-fm-2026-12-11-2100-cet.mp3",
+      "station_slug": "radiouwmfm",
+      "status": "published",
+      "utc_label": "2026-12-11 20:00 UTC",
+      "utc_started_at": "2026-12-11T20:00:00+00:00",
+      "year": 2026
     }
   ],
   "day": 11,
@@ -835,7 +859,7 @@
       "year": 2026
     },
     {
-      "archive_status": "error",
+      "archive_status": "published",
       "completeness_ratio": 0.9998,
       "day": 11,
       "hour": 21,
@@ -846,9 +870,9 @@
       "local_started_at": "2026-12-11T21:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "failed",
-      "status_label": "Nie udało się przygotować nagrania",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-11 20:00 UTC",
       "utc_started_at": "2026-12-11T20:00:00+00:00",
       "year": 2026
