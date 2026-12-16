@@ -1,25 +1,14 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-16T20:58:00.676020+00:00",
+  "generated_at": "2026-12-16T21:07:08.923022+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-16T19:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-16T20:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Program 2",
-    "Program 3",
-    "Polskie Radio 24",
-    "Radio 357",
-    "Radio Afera",
-    "Radio Akadera",
-    "Radio Białystok",
-    "Radio Centrum Lublin",
-    "Radio Gdańsk Regiony",
-    "Radio Luz",
-    "Radio Maryja",
-    "Radio Olsztyn"
+    "Polskie Radio Dzieciom"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-16T20:58:00.676020+00:00",
+  "published_at": "2026-12-16T21:07:08.923022+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -87,7 +76,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3522,
+      "archive_count": 3523,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
@@ -122,7 +111,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5914,
+      "archive_count": 5915,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
@@ -206,14 +195,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5935,
+      "archive_count": 5934,
       "display_name": "Radio Luz",
       "public_name": "Radio Luz",
       "slug": "radioluz",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5859,
+      "archive_count": 5858,
       "display_name": "Radio Maryja",
       "public_name": "Radio Maryja",
       "slug": "radiomaryja",
