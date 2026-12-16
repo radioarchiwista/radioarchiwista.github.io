@@ -215,30 +215,6 @@
       "utc_label": "2026-12-16 19:00 UTC",
       "utc_started_at": "2026-12-16T19:00:00+00:00",
       "year": 2026
-    },
-    {
-      "archive_item_identifier": "radiocentrumrzeszow-2026-12-16",
-      "audio_url": "https://archive.org/download/radiocentrumrzeszow-2026-12-16/radiocentrumrzeszow_2026-12-16T20-00-00Z.mp3",
-      "completeness_ratio": 1.0,
-      "day": 16,
-      "download_url": "https://archive.org/download/radiocentrumrzeszow-2026-12-16/radiocentrumrzeszow_2026-12-16T20-00-00Z.mp3",
-      "duration_seconds": 3599.712,
-      "hour": 21,
-      "hourly_archive_id": 292015,
-      "local_date_label": "16.12.2026",
-      "local_hour_label": "21:00",
-      "local_label": "2026-12-16 21:00 czasu polskiego",
-      "local_started_at": "2026-12-16T21:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 12,
-      "published_at": "2026-12-16T21:19:49.902223+00:00",
-      "published_local_label": "2026-12-16 22:19 czasu polskiego",
-      "remote_filename": "radiocentrumrzeszow_2026-12-16T20-00-00Z.mp3",
-      "station_slug": "radiocentrumrzeszow",
-      "status": "published",
-      "utc_label": "2026-12-16 20:00 UTC",
-      "utc_started_at": "2026-12-16T20:00:00+00:00",
-      "year": 2026
     }
   ],
   "day": 16,
@@ -643,7 +619,7 @@
       "year": 2026
     },
     {
-      "archive_status": "published",
+      "archive_status": "ready",
       "completeness_ratio": 1.0,
       "day": 16,
       "hour": 21,
@@ -654,9 +630,9 @@
       "local_started_at": "2026-12-16T21:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-16 20:00 UTC",
       "utc_started_at": "2026-12-16T20:00:00+00:00",
       "year": 2026
