@@ -1,0 +1,77 @@
+{
+  "archives": [
+    {
+      "archive_item_identifier": "radioakadera-2026-12-15",
+      "audio_url": "https://archive.org/download/radioakadera-2026-12-15/radioakadera_2026-12-15T23-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 16,
+      "download_url": "https://archive.org/download/radioakadera-2026-12-15/radioakadera_2026-12-15T23-00-00Z.mp3",
+      "duration_seconds": 3600.013,
+      "hour": 0,
+      "hourly_archive_id": 291109,
+      "local_date_label": "16.12.2026",
+      "local_hour_label": "00:00",
+      "local_label": "2026-12-16 00:00 czasu polskiego",
+      "local_started_at": "2026-12-16T00:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-16T00:51:12.991246+00:00",
+      "published_local_label": "2026-12-16 01:51 czasu polskiego",
+      "remote_filename": "radioakadera_2026-12-15T23-00-00Z.mp3",
+      "station_slug": "radioakadera",
+      "status": "published",
+      "utc_label": "2026-12-15 23:00 UTC",
+      "utc_started_at": "2026-12-15T23:00:00+00:00",
+      "year": 2026
+    }
+  ],
+  "day": 16,
+  "hour_slots": [
+    {
+      "archive_status": "published",
+      "completeness_ratio": 1.0,
+      "day": 16,
+      "hour": 0,
+      "hourly_archive_id": 291109,
+      "local_date_label": "16.12.2026",
+      "local_hour_label": "00:00",
+      "local_label": "2026-12-16 00:00 czasu polskiego",
+      "local_started_at": "2026-12-16T00:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "playable": true,
+      "state": "available",
+      "status_label": null,
+      "utc_label": "2026-12-15 23:00 UTC",
+      "utc_started_at": "2026-12-15T23:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_status": null,
+      "completeness_ratio": null,
+      "day": 16,
+      "hour": 1,
+      "hourly_archive_id": null,
+      "local_date_label": "16.12.2026",
+      "local_hour_label": "01:00",
+      "local_label": "2026-12-16 01:00 czasu polskiego",
+      "local_started_at": "2026-12-16T01:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "playable": false,
+      "state": "recorded",
+      "status_label": "Nagranie czeka na złożenie",
+      "utc_label": "2026-12-16 00:00 UTC",
+      "utc_started_at": "2026-12-16T00:00:00+00:00",
+      "year": 2026
+    }
+  ],
+  "month": 12,
+  "station": {
+    "display_name": "Radio Akadera",
+    "public_name": "Radio Akadera",
+    "slug": "radioakadera",
+    "timezone": "Europe/Warsaw"
+  },
+  "year": 2026
+}
