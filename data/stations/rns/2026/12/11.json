@@ -433,6 +433,30 @@
       "year": 2026
     },
     {
+      "archive_item_identifier": "radio-nowy-swiat-2026-12-11-1800-cet",
+      "audio_url": "https://archive.org/download/radio-nowy-swiat-2026-12-11-1800-cet/radio-nowy-swiat-2026-12-11-1800-cet.mp3",
+      "completeness_ratio": 1.0,
+      "day": 11,
+      "download_url": "https://archive.org/download/radio-nowy-swiat-2026-12-11-1800-cet/radio-nowy-swiat-2026-12-11-1800-cet.mp3",
+      "duration_seconds": 3600.013,
+      "hour": 18,
+      "hourly_archive_id": 286756,
+      "local_date_label": "11.12.2026",
+      "local_hour_label": "18:00",
+      "local_label": "2026-12-11 18:00 czasu polskiego",
+      "local_started_at": "2026-12-11T18:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-16T17:10:55.203458+00:00",
+      "published_local_label": "2026-12-16 18:10 czasu polskiego",
+      "remote_filename": "radio-nowy-swiat-2026-12-11-1800-cet.mp3",
+      "station_slug": "rns",
+      "status": "published",
+      "utc_label": "2026-12-11 17:00 UTC",
+      "utc_started_at": "2026-12-11T17:00:00+00:00",
+      "year": 2026
+    },
+    {
       "archive_item_identifier": "radio-nowy-swiat-2026-12-11-1900-cet",
       "audio_url": "https://archive.org/download/radio-nowy-swiat-2026-12-11-1900-cet/radio-nowy-swiat-2026-12-11-1900-cet.mp3",
       "completeness_ratio": 1.0,
@@ -874,7 +898,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 11,
       "hour": 18,
@@ -885,9 +909,9 @@
       "local_started_at": "2026-12-11T18:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-11 17:00 UTC",
       "utc_started_at": "2026-12-11T17:00:00+00:00",
       "year": 2026
