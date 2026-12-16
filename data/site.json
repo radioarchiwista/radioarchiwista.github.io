@@ -1,21 +1,16 @@
 {
-  "archive_count": 290164,
+  "archive_count": 290166,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-16T22:58:44.138387+00:00",
+  "generated_at": "2026-12-16T23:11:48.579165+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-16T21:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-16T22:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Gdańsk Regiony",
-    "Radio Gorzów",
-    "Radio Kampus",
-    "Radio Kielce",
-    "Radio Koszalin",
-    "Radio Łódź",
-    "Radio Żak"
+    "Program 1",
+    "Polskie Radio Dzieciom"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-16T22:58:44.138387+00:00",
+  "published_at": "2026-12-16T23:11:48.579165+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
