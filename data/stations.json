@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-16T17:17:41.138220+00:00",
+  "generated_at": "2026-12-16T17:34:33.782540+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-16T16:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -12,10 +12,22 @@
     "Radio 357",
     "Polskie Radio Dzieciom",
     "Radio Afera",
-    "Radio Akadera"
+    "Radio Akadera",
+    "Radio Białystok",
+    "Radio Centrum Lublin",
+    "Radio Centrum Rzeszów",
+    "Radio Gdańsk",
+    "Radio Gdańsk Regiony",
+    "Radio Gorzów",
+    "Radio Index",
+    "Radio Kampus",
+    "Radio Katowice",
+    "Radio Kielce",
+    "Radio Kraków",
+    "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-16T17:17:41.138220+00:00",
+  "published_at": "2026-12-16T17:34:33.782540+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -34,7 +46,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46471,
+      "archive_count": 46472,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
@@ -48,7 +60,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6025,
+      "archive_count": 6026,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
@@ -90,14 +102,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6034,
+      "archive_count": 6036,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6027,
+      "archive_count": 6028,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
@@ -111,14 +123,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6026,
+      "archive_count": 6027,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5912,
+      "archive_count": 5913,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
@@ -132,7 +144,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6025,
+      "archive_count": 6026,
       "display_name": "Radio Gdańsk",
       "public_name": "Radio Gdańsk",
       "slug": "radiogdansk",
@@ -174,7 +186,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5967,
+      "archive_count": 5966,
       "display_name": "Radio Kielce",
       "public_name": "Radio Kielce",
       "slug": "radiokielce",
@@ -188,7 +200,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6008,
+      "archive_count": 6009,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
