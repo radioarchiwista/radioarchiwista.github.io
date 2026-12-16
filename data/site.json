@@ -1,8 +1,8 @@
 {
-  "archive_count": 289928,
+  "archive_count": 289934,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-16T10:30:02.558135+00:00",
+  "generated_at": "2026-12-16T10:37:42.465391+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-16T09:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -15,10 +15,11 @@
     "Radio Afera",
     "Radio Akadera",
     "Radio Białystok",
-    "Radio UWM FM"
+    "Radio Centrum Lublin",
+    "Radio Gdańsk"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-16T10:30:02.558135+00:00",
+  "published_at": "2026-12-16T10:37:42.465391+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
