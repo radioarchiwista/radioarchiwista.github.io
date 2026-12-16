@@ -1,14 +1,17 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-16T22:47:41.140684+00:00",
+  "generated_at": "2026-12-16T22:58:44.138387+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-16T21:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Żak"
+    "Radio Gdańsk Regiony",
+    "Radio Gorzów",
+    "Radio Kampus",
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-16T22:47:41.140684+00:00",
+  "published_at": "2026-12-16T22:58:44.138387+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -132,14 +135,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3502,
+      "archive_count": 3503,
       "display_name": "Radio Gdańsk Regiony",
       "public_name": "Radio Gdańsk Regiony",
       "slug": "radiogdanskregiony",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6028,
+      "archive_count": 6029,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
@@ -153,7 +156,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5734,
+      "archive_count": 5735,
       "display_name": "Radio Kampus",
       "public_name": "Radio Kampus",
       "slug": "radiokampus",
@@ -202,7 +205,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5858,
+      "archive_count": 5859,
       "display_name": "Radio Maryja",
       "public_name": "Radio Maryja",
       "slug": "radiomaryja",
@@ -286,14 +289,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6022,
+      "archive_count": 6023,
       "display_name": "Radio Łódź",
       "public_name": "Radio Łódź",
       "slug": "radiolodz",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5993,
+      "archive_count": 5992,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
