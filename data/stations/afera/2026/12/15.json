@@ -433,6 +433,30 @@
       "year": 2026
     },
     {
+      "archive_item_identifier": "radio-afera-2026-12-15-1900-cet",
+      "audio_url": "https://archive.org/download/radio-afera-2026-12-15-1900-cet/radio-afera-2026-12-15-1900-cet.mp3",
+      "completeness_ratio": 1.0,
+      "day": 15,
+      "download_url": "https://archive.org/download/radio-afera-2026-12-15-1900-cet/radio-afera-2026-12-15-1900-cet.mp3",
+      "duration_seconds": 3596.904,
+      "hour": 19,
+      "hourly_archive_id": 290892,
+      "local_date_label": "15.12.2026",
+      "local_hour_label": "19:00",
+      "local_label": "2026-12-15 19:00 czasu polskiego",
+      "local_started_at": "2026-12-15T19:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-16T14:36:41.422806+00:00",
+      "published_local_label": "2026-12-16 15:36 czasu polskiego",
+      "remote_filename": "radio-afera-2026-12-15-1900-cet.mp3",
+      "station_slug": "afera",
+      "status": "published",
+      "utc_label": "2026-12-15 18:00 UTC",
+      "utc_started_at": "2026-12-15T18:00:00+00:00",
+      "year": 2026
+    },
+    {
       "archive_item_identifier": "radio-afera-2026-12-15-2000-cet",
       "audio_url": "https://archive.org/download/radio-afera-2026-12-15-2000-cet/radio-afera-2026-12-15-2000-cet.mp3",
       "completeness_ratio": 0.9999,
@@ -893,7 +917,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 15,
       "hour": 19,
@@ -904,9 +928,9 @@
       "local_started_at": "2026-12-15T19:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-15 18:00 UTC",
       "utc_started_at": "2026-12-15T18:00:00+00:00",
       "year": 2026
