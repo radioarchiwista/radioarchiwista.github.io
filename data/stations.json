@@ -1,30 +1,32 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-16T23:42:41.268161+00:00",
+  "generated_at": "2026-12-16T23:58:47.987935+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-16T22:00:00+00:00",
   "latest_archive_hour_stations": [
+    "Program 1",
+    "Program 2",
     "Program 3",
     "Polskie Radio 24",
     "Polskie Radio Dzieciom",
-    "Radio Afera",
+    "Radio Akadera",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-16T23:42:41.268161+00:00",
+  "published_at": "2026-12-16T23:58:47.987935+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6045,
+      "archive_count": 6046,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6044,
+      "archive_count": 6045,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
@@ -38,14 +40,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6062,
+      "archive_count": 6063,
       "display_name": "Polskie Radio 24",
       "public_name": "Polskie Radio 24",
       "slug": "pr24",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6028,
+      "archive_count": 6029,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
@@ -80,7 +82,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3524,
+      "archive_count": 3525,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
@@ -262,7 +264,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6012,
+      "archive_count": 6013,
       "display_name": "Radio UWM FM",
       "public_name": "Radio UWM FM",
       "slug": "radiouwmfm",
