@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-17T07:01:43.108868+00:00",
+  "generated_at": "2026-12-17T07:10:27.755446+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-17T05:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -26,10 +26,11 @@
     "Radio Lublin",
     "Radio Luz",
     "Radio Maryja",
+    "Radio Olsztyn",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-17T07:01:43.108868+00:00",
+  "published_at": "2026-12-17T07:10:27.755446+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -230,7 +231,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6002,
+      "archive_count": 6003,
       "display_name": "Radio Olsztyn",
       "public_name": "Radio Olsztyn",
       "slug": "radioolsztyn",
