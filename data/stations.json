@@ -1,21 +1,21 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-17T20:33:14.899502+00:00",
+  "generated_at": "2026-12-17T21:20:53.970786+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-17T19:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-17T20:00:00+00:00",
   "latest_archive_hour_stations": [
     "Program 1",
-    "Polskie Radio 24",
-    "Polskie Radio Dzieciom"
+    "Polskie Radio Dzieciom",
+    "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-17T20:33:14.899502+00:00",
+  "published_at": "2026-12-17T21:20:53.970786+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6068,
+      "archive_count": 6069,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
@@ -29,7 +29,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46499,
+      "archive_count": 46500,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
@@ -78,7 +78,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3547,
+      "archive_count": 3548,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
