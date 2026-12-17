@@ -974,8 +974,8 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
-      "completeness_ratio": 1.0,
+      "archive_status": "error",
+      "completeness_ratio": 0.0002,
       "day": 15,
       "hour": 22,
       "hourly_archive_id": 291017,
@@ -986,8 +986,8 @@
       "local_timezone_label": "czasu polskiego",
       "month": 12,
       "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "state": "failed",
+      "status_label": "Nie udało się przygotować nagrania",
       "utc_label": "2026-12-15 21:00 UTC",
       "utc_started_at": "2026-12-15T21:00:00+00:00",
       "year": 2026
