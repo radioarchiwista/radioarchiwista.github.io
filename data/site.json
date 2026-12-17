@@ -1,8 +1,8 @@
 {
-  "archive_count": 290302,
+  "archive_count": 290309,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-17T06:42:08.371507+00:00",
+  "generated_at": "2026-12-17T06:49:55.899770+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-17T05:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -17,11 +17,13 @@
     "Radio Białystok",
     "Radio Centrum Rzeszów",
     "Radio Gdańsk",
-    "Radio Gdańsk Regiony",
-    "Radio Gorzów"
+    "Radio Gorzów",
+    "Radio Index",
+    "Radio Kampus",
+    "Radio Katowice"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-17T06:42:08.371507+00:00",
+  "published_at": "2026-12-17T06:49:55.899770+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
