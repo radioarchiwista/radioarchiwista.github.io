@@ -263,6 +263,30 @@
       "utc_label": "2026-12-23 14:00 UTC",
       "utc_started_at": "2026-12-23T14:00:00+00:00",
       "year": 2026
+    },
+    {
+      "archive_item_identifier": "radiozielonagora-2026-12-23",
+      "audio_url": "https://archive.org/download/radiozielonagora-2026-12-23/radiozielonagora_2026-12-23T15-00-00Z.mp3",
+      "completeness_ratio": 0.9963,
+      "day": 23,
+      "download_url": "https://archive.org/download/radiozielonagora-2026-12-23/radiozielonagora_2026-12-23T15-00-00Z.mp3",
+      "duration_seconds": 3593.232,
+      "hour": 16,
+      "hourly_archive_id": 299049,
+      "local_date_label": "23.12.2026",
+      "local_hour_label": "16:00",
+      "local_label": "2026-12-23 16:00 czasu polskiego",
+      "local_started_at": "2026-12-23T16:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-23T16:50:33.755670+00:00",
+      "published_local_label": "2026-12-23 17:50 czasu polskiego",
+      "remote_filename": "radiozielonagora_2026-12-23T15-00-00Z.mp3",
+      "station_slug": "radiozielonagora",
+      "status": "published",
+      "utc_label": "2026-12-23 15:00 UTC",
+      "utc_started_at": "2026-12-23T15:00:00+00:00",
+      "year": 2026
     }
   ],
   "day": 23,
@@ -572,7 +596,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 0.9963,
       "day": 23,
       "hour": 16,
@@ -583,9 +607,9 @@
       "local_started_at": "2026-12-23T16:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-23 15:00 UTC",
       "utc_started_at": "2026-12-23T15:00:00+00:00",
       "year": 2026
