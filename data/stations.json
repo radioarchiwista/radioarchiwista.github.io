@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-23T22:51:49.194870+00:00",
+  "generated_at": "2026-12-23T22:55:57.517900+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-23T21:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -43,11 +43,10 @@
     "Radio Zielona Góra",
     "Radio Łódź",
     "Radio Żak",
-    "RMF Classic",
-    "RMF24"
+    "RMF Classic"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-23T22:51:49.194870+00:00",
+  "published_at": "2026-12-23T22:55:57.517900+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -94,14 +93,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6071,
+      "archive_count": 6072,
       "display_name": "TOK FM",
       "public_name": "TOK FM",
       "slug": "tokfm",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6063,
+      "archive_count": 6064,
       "display_name": "Radio Wnet",
       "public_name": "Radio Wnet",
       "slug": "wnet",
@@ -346,7 +345,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4602,
+      "archive_count": 4601,
       "display_name": "RMF24",
       "public_name": "RMF24",
       "slug": "rmf24",
