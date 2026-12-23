@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-23T14:22:11.095108+00:00",
+  "generated_at": "2026-12-23T14:39:06.423891+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-23T13:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -15,10 +15,20 @@
     "Radio Akadera",
     "Radio Białystok",
     "Radio Centrum Lublin",
-    "Radio UWM FM"
+    "Radio Gdańsk",
+    "Radio Gdańsk Regiony",
+    "Radio Gorzów",
+    "Radio Index",
+    "Radio Kampus",
+    "Radio Katowice",
+    "Radio Kielce",
+    "Radio Koszalin",
+    "Radio Lublin",
+    "Radio UWM FM",
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-23T14:22:11.095108+00:00",
+  "published_at": "2026-12-23T14:39:06.423891+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -37,7 +47,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46630,
+      "archive_count": 46631,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
@@ -51,7 +61,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6182,
+      "archive_count": 6183,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
@@ -93,28 +103,28 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6196,
+      "archive_count": 6197,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6181,
+      "archive_count": 6182,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6150,
+      "archive_count": 6151,
       "display_name": "Radio Białystok",
       "public_name": "Radio Białystok",
       "slug": "radiobialystok",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6178,
+      "archive_count": 6179,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
@@ -135,21 +145,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6169,
+      "archive_count": 6170,
       "display_name": "Radio Gdańsk",
       "public_name": "Radio Gdańsk",
       "slug": "radiogdansk",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3644,
+      "archive_count": 3645,
       "display_name": "Radio Gdańsk Regiony",
       "public_name": "Radio Gdańsk Regiony",
       "slug": "radiogdanskregiony",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6175,
+      "archive_count": 6176,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
@@ -191,7 +201,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6129,
+      "archive_count": 6128,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
@@ -268,7 +278,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6155,
+      "archive_count": 6156,
       "display_name": "Radio UWM FM",
       "public_name": "Radio UWM FM",
       "slug": "radiouwmfm",
