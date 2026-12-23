@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-23T20:52:07.828796+00:00",
+  "generated_at": "2026-12-23T20:58:20.283915+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-23T19:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -10,6 +10,9 @@
     "Program 3",
     "Polskie Radio 24",
     "Radio 357",
+    "Radio Nowy Świat",
+    "TOK FM",
+    "Radio Wnet",
     "Radio Republika",
     "Polskie Radio Dzieciom",
     "Radio Afera",
@@ -38,13 +41,15 @@
     "Radio Słupsk",
     "Radio UWM FM",
     "Radio Wrocław",
+    "Radio Zachód",
     "Radio Zielona Góra",
     "Radio Łódź",
     "Radio Żak",
+    "RMF Classic",
     "RMF24"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-23T20:52:07.828796+00:00",
+  "published_at": "2026-12-23T20:58:20.283915+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -84,7 +89,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6078,
+      "archive_count": 6079,
       "display_name": "Radio Nowy Świat",
       "public_name": "Radio Nowy Świat",
       "slug": "rns",
@@ -98,14 +103,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6061,
+      "archive_count": 6062,
       "display_name": "Radio Wnet",
       "public_name": "Radio Wnet",
       "slug": "wnet",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6079,
+      "archive_count": 6080,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
@@ -308,7 +313,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6090,
+      "archive_count": 6091,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
@@ -336,14 +341,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4599,
+      "archive_count": 4600,
       "display_name": "RMF Classic",
       "public_name": "RMF Classic",
       "slug": "rmfclassic",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4599,
+      "archive_count": 4600,
       "display_name": "RMF24",
       "public_name": "RMF24",
       "slug": "rmf24",
