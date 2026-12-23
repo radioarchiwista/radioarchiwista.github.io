@@ -23,6 +23,30 @@
       "utc_label": "2026-12-22 23:00 UTC",
       "utc_started_at": "2026-12-22T23:00:00+00:00",
       "year": 2026
+    },
+    {
+      "archive_item_identifier": "radiobialystok-2026-12-23",
+      "audio_url": "https://archive.org/download/radiobialystok-2026-12-23/radiobialystok_2026-12-23T00-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 23,
+      "download_url": "https://archive.org/download/radiobialystok-2026-12-23/radiobialystok_2026-12-23T00-00-00Z.mp3",
+      "duration_seconds": 3599.88,
+      "hour": 1,
+      "hourly_archive_id": 298377,
+      "local_date_label": "23.12.2026",
+      "local_hour_label": "01:00",
+      "local_label": "2026-12-23 01:00 czasu polskiego",
+      "local_started_at": "2026-12-23T01:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-23T01:50:27.824970+00:00",
+      "published_local_label": "2026-12-23 02:50 czasu polskiego",
+      "remote_filename": "radiobialystok_2026-12-23T00-00-00Z.mp3",
+      "station_slug": "radiobialystok",
+      "status": "published",
+      "utc_label": "2026-12-23 00:00 UTC",
+      "utc_started_at": "2026-12-23T00:00:00+00:00",
+      "year": 2026
     }
   ],
   "day": 23,
@@ -47,7 +71,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 23,
       "hour": 1,
@@ -58,9 +82,9 @@
       "local_started_at": "2026-12-23T01:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-23 00:00 UTC",
       "utc_started_at": "2026-12-23T00:00:00+00:00",
       "year": 2026
