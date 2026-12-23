@@ -1,19 +1,22 @@
 {
-  "archive_count": 294557,
+  "archive_count": 294560,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-23T02:24:36.366485+00:00",
+  "generated_at": "2026-12-23T02:36:25.774128+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-23T01:00:00+00:00",
   "latest_archive_hour_stations": [
     "Program 1",
     "Program 2",
+    "Program 3",
     "Polskie Radio 24",
     "Polskie Radio Dzieciom",
+    "Radio Akadera",
+    "Radio Białystok",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-23T02:24:36.366485+00:00",
+  "published_at": "2026-12-23T02:36:25.774128+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
