@@ -1,8 +1,8 @@
 {
-  "archive_count": 294652,
+  "archive_count": 294653,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-23T06:39:47.994195+00:00",
+  "generated_at": "2026-12-23T06:48:31.525310+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-23T05:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -23,10 +23,12 @@
     "Radio Index",
     "Radio Kampus",
     "Radio Katowice",
+    "Radio Kielce",
+    "Radio Koszalin",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-23T06:39:47.994195+00:00",
+  "published_at": "2026-12-23T06:48:31.525310+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
