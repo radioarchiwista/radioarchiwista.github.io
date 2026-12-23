@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-23T04:53:24.220242+00:00",
+  "generated_at": "2026-12-23T04:57:52.591679+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-23T03:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -25,10 +25,12 @@
     "Radio Kielce",
     "Radio Koszalin",
     "Radio Kraków",
-    "Radio UWM FM"
+    "Radio Lublin",
+    "Radio UWM FM",
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-23T04:53:24.220242+00:00",
+  "published_at": "2026-12-23T04:57:52.591679+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -194,21 +196,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6012,
+      "archive_count": 6013,
       "display_name": "Radio Koszalin",
       "public_name": "Radio Koszalin",
       "slug": "radiokoszalin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6120,
+      "archive_count": 6121,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6133,
+      "archive_count": 6134,
       "display_name": "Radio Lublin",
       "public_name": "Radio Lublin",
       "slug": "radiolublin",
@@ -306,7 +308,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6138,
+      "archive_count": 6139,
       "display_name": "Radio Łódź",
       "public_name": "Radio Łódź",
       "slug": "radiolodz",
