@@ -2,6 +2,30 @@
   "archives": [
     {
       "archive_item_identifier": "wnet-2026-12-23",
+      "audio_url": "https://archive.org/download/wnet-2026-12-23/wnet_2026-12-23T03-00-00Z.mp3",
+      "completeness_ratio": 0.9997,
+      "day": 23,
+      "download_url": "https://archive.org/download/wnet-2026-12-23/wnet_2026-12-23T03-00-00Z.mp3",
+      "duration_seconds": 3599.712,
+      "hour": 4,
+      "hourly_archive_id": 298540,
+      "local_date_label": "23.12.2026",
+      "local_hour_label": "04:00",
+      "local_label": "2026-12-23 04:00 czasu polskiego",
+      "local_started_at": "2026-12-23T04:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-23T19:01:36.004258+00:00",
+      "published_local_label": "2026-12-23 20:01 czasu polskiego",
+      "remote_filename": "wnet_2026-12-23T03-00-00Z.mp3",
+      "station_slug": "wnet",
+      "status": "published",
+      "utc_label": "2026-12-23 03:00 UTC",
+      "utc_started_at": "2026-12-23T03:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_item_identifier": "wnet-2026-12-23",
       "audio_url": "https://archive.org/download/wnet-2026-12-23/wnet_2026-12-23T04-00-00Z.mp3",
       "completeness_ratio": 1.0,
       "day": 23,
@@ -416,7 +440,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 0.9997,
       "day": 23,
       "hour": 4,
@@ -427,9 +451,9 @@
       "local_started_at": "2026-12-23T04:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-23 03:00 UTC",
       "utc_started_at": "2026-12-23T03:00:00+00:00",
       "year": 2026
