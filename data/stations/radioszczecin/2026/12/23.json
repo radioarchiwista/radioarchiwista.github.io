@@ -119,6 +119,30 @@
       "utc_label": "2026-12-23 09:00 UTC",
       "utc_started_at": "2026-12-23T09:00:00+00:00",
       "year": 2026
+    },
+    {
+      "archive_item_identifier": "radioszczecin-2026-12-23",
+      "audio_url": "https://archive.org/download/radioszczecin-2026-12-23/radioszczecin_2026-12-23T10-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 23,
+      "download_url": "https://archive.org/download/radioszczecin-2026-12-23/radioszczecin_2026-12-23T10-00-00Z.mp3",
+      "duration_seconds": 3599.961,
+      "hour": 11,
+      "hourly_archive_id": 298829,
+      "local_date_label": "23.12.2026",
+      "local_hour_label": "11:00",
+      "local_label": "2026-12-23 11:00 czasu polskiego",
+      "local_started_at": "2026-12-23T11:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-23T11:41:06.694148+00:00",
+      "published_local_label": "2026-12-23 12:41 czasu polskiego",
+      "remote_filename": "radioszczecin_2026-12-23T10-00-00Z.mp3",
+      "station_slug": "radioszczecin",
+      "status": "published",
+      "utc_label": "2026-12-23 10:00 UTC",
+      "utc_started_at": "2026-12-23T10:00:00+00:00",
+      "year": 2026
     }
   ],
   "day": 23,
@@ -333,7 +357,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 23,
       "hour": 11,
@@ -344,9 +368,9 @@
       "local_started_at": "2026-12-23T11:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-23 10:00 UTC",
       "utc_started_at": "2026-12-23T10:00:00+00:00",
       "year": 2026
