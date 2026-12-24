@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-24T04:59:12.742883+00:00",
+  "generated_at": "2026-12-24T05:04:29.699304+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-24T03:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -31,15 +31,15 @@
     "Radio Opole",
     "Radio PiK",
     "Radio Poznań",
-    "Radio Rzeszów",
     "Radio Szczecin",
     "Radio Słupsk",
     "Radio UWM FM",
     "Radio Wrocław",
+    "Radio Zachód",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-24T04:59:12.742883+00:00",
+  "published_at": "2026-12-24T05:04:29.699304+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -268,7 +268,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6116,
+      "archive_count": 6115,
       "display_name": "Radio Rzeszów",
       "public_name": "Radio Rzeszów",
       "slug": "radiorzeszow",
@@ -303,7 +303,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6096,
+      "archive_count": 6097,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
