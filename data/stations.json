@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-24T18:44:34.889922+00:00",
+  "generated_at": "2026-12-24T18:52:50.529709+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-24T17:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -31,11 +31,16 @@
     "Radio Opole",
     "Radio PiK",
     "Radio Rzeszów",
+    "Radio Szczecin",
+    "Radio Słupsk",
     "Radio UWM FM",
-    "Radio Łódź"
+    "Radio Wrocław",
+    "Radio Zachód",
+    "Radio Łódź",
+    "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-24T18:44:34.889922+00:00",
+  "published_at": "2026-12-24T18:52:50.529709+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -264,21 +269,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6131,
+      "archive_count": 6132,
       "display_name": "Radio Rzeszów",
       "public_name": "Radio Rzeszów",
       "slug": "radiorzeszow",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6119,
+      "archive_count": 6120,
       "display_name": "Radio Szczecin",
       "public_name": "Radio Szczecin",
       "slug": "radioszczecin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6017,
+      "archive_count": 6018,
       "display_name": "Radio Słupsk",
       "public_name": "Radio Słupsk",
       "slug": "radioslupsk",
@@ -292,14 +297,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6111,
+      "archive_count": 6112,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6112,
+      "archive_count": 6113,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
