@@ -1,40 +1,51 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-24T01:09:51.246287+00:00",
+  "generated_at": "2026-12-24T01:30:15.590892+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-24T00:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Polskie Radio Dzieciom"
+    "Program 1",
+    "Program 2",
+    "Program 3",
+    "Polskie Radio 24",
+    "Polskie Radio Dzieciom",
+    "Radio Afera",
+    "Radio Akadera",
+    "Radio Białystok",
+    "Radio Centrum Lublin",
+    "Radio Centrum Rzeszów",
+    "Radio Gdańsk",
+    "Radio Gdańsk Regiony"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-24T01:09:51.246287+00:00",
+  "published_at": "2026-12-24T01:30:15.590892+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6208,
+      "archive_count": 6209,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6207,
+      "archive_count": 6208,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46641,
+      "archive_count": 46642,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6233,
+      "archive_count": 6234,
       "display_name": "Polskie Radio 24",
       "public_name": "Polskie Radio 24",
       "slug": "pr24",
@@ -83,7 +94,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6207,
+      "archive_count": 6208,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
@@ -195,7 +206,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6052,
+      "archive_count": 6053,
       "display_name": "Radio Luz",
       "public_name": "Radio Luz",
       "slug": "radioluz",
@@ -293,7 +304,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6075,
+      "archive_count": 6076,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
