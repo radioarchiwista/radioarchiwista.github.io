@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-24T10:56:26.690033+00:00",
+  "generated_at": "2026-12-24T11:01:39.768378+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-24T09:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -27,7 +27,6 @@
     "Radio Lublin",
     "Radio Luz",
     "Radio Maryja",
-    "Radio Olsztyn",
     "Radio Opole",
     "Radio PiK",
     "Radio Poznań",
@@ -35,10 +34,13 @@
     "Radio Słupsk",
     "Radio UWM FM",
     "Radio Wrocław",
-    "Radio Łódź"
+    "Radio Zachód",
+    "Radio Zielona Góra",
+    "Radio Łódź",
+    "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-24T10:56:26.690033+00:00",
+  "published_at": "2026-12-24T11:01:39.768378+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -239,7 +241,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6136,
+      "archive_count": 6135,
       "display_name": "Radio Olsztyn",
       "public_name": "Radio Olsztyn",
       "slug": "radioolsztyn",
@@ -295,21 +297,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6102,
+      "archive_count": 6103,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6103,
+      "archive_count": 6104,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6093,
+      "archive_count": 6094,
       "display_name": "Radio Zielona Góra",
       "public_name": "Radio Zielona Góra",
       "slug": "radiozielonagora",
@@ -323,7 +325,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6083,
+      "archive_count": 6084,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
