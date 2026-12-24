@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-24T19:53:48.186758+00:00",
+  "generated_at": "2026-12-24T20:02:05.022212+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-24T18:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -36,10 +36,12 @@
     "Radio UWM FM",
     "Radio Wrocław",
     "Radio Zachód",
-    "Radio Łódź"
+    "Radio Zielona Góra",
+    "Radio Łódź",
+    "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-24T19:53:48.186758+00:00",
+  "published_at": "2026-12-24T20:02:05.022212+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -310,7 +312,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6105,
+      "archive_count": 6106,
       "display_name": "Radio Zielona Góra",
       "public_name": "Radio Zielona Góra",
       "slug": "radiozielonagora",
@@ -324,7 +326,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6094,
+      "archive_count": 6095,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
