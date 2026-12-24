@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-24T09:49:37.359787+00:00",
+  "generated_at": "2026-12-24T09:53:57.244651+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-24T08:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -10,6 +10,8 @@
     "Program 3",
     "Polskie Radio 24",
     "Radio 357",
+    "Radio Nowy Świat",
+    "Radio Republika",
     "Polskie Radio Dzieciom",
     "Radio Afera",
     "Radio Akadera",
@@ -40,10 +42,11 @@
     "Radio Zielona Góra",
     "Radio Łódź",
     "Radio Żak",
+    "RMF Classic",
     "RMF24"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-24T09:49:37.359787+00:00",
+  "published_at": "2026-12-24T09:53:57.244651+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -83,7 +86,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6084,
+      "archive_count": 6085,
       "display_name": "Radio Nowy Świat",
       "public_name": "Radio Nowy Świat",
       "slug": "rns",
@@ -104,7 +107,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6086,
+      "archive_count": 6087,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
@@ -258,7 +261,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6095,
+      "archive_count": 6096,
       "display_name": "Radio PiK",
       "public_name": "Radio PiK",
       "slug": "radiopik",
@@ -335,14 +338,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4605,
+      "archive_count": 4606,
       "display_name": "RMF Classic",
       "public_name": "RMF Classic",
       "slug": "rmfclassic",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4605,
+      "archive_count": 4606,
       "display_name": "RMF24",
       "public_name": "RMF24",
       "slug": "rmf24",
