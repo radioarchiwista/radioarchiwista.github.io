@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-24T07:46:39.758597+00:00",
+  "generated_at": "2026-12-24T07:51:56.186195+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-24T06:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -27,6 +27,7 @@
     "Radio Lublin",
     "Radio Luz",
     "Radio Maryja",
+    "Radio Olsztyn",
     "Radio Opole",
     "Radio PiK",
     "Radio Poznań",
@@ -35,10 +36,13 @@
     "Radio Słupsk",
     "Radio UWM FM",
     "Radio Wrocław",
-    "Radio Łódź"
+    "Radio Zachód",
+    "Radio Zielona Góra",
+    "Radio Łódź",
+    "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-24T07:46:39.758597+00:00",
+  "published_at": "2026-12-24T07:51:56.186195+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -239,7 +243,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6131,
+      "archive_count": 6132,
       "display_name": "Radio Olsztyn",
       "public_name": "Radio Olsztyn",
       "slug": "radioolsztyn",
@@ -302,14 +306,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6100,
+      "archive_count": 6101,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6089,
+      "archive_count": 6090,
       "display_name": "Radio Zielona Góra",
       "public_name": "Radio Zielona Góra",
       "slug": "radiozielonagora",
@@ -323,7 +327,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6079,
+      "archive_count": 6080,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
