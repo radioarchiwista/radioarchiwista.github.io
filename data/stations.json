@@ -1,16 +1,16 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-25T11:21:53.986192+00:00",
+  "generated_at": "2026-12-25T11:29:38.604182+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-25T10:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Centrum Lublin",
-    "Radio Centrum Rzeszów",
-    "Radio Kraków"
+    "Radio Kraków",
+    "Radio Opole",
+    "Radio Wrocław"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-25T11:21:53.986192+00:00",
+  "published_at": "2026-12-25T11:29:38.604182+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -106,14 +106,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6221,
+      "archive_count": 6220,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6094,
+      "archive_count": 6093,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
@@ -218,7 +218,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6070,
+      "archive_count": 6071,
       "display_name": "Radio Opole",
       "public_name": "Radio Opole",
       "slug": "radioopole",
