@@ -1,14 +1,14 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-25T10:02:53.100390+00:00",
+  "generated_at": "2026-12-25T12:25:26.663704+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-25T07:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-25T11:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Kielce"
+    "Radio PiK"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-25T10:02:53.100390+00:00",
+  "published_at": "2026-12-25T12:25:26.663704+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -167,7 +167,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6125,
+      "archive_count": 6124,
       "display_name": "Radio Kielce",
       "public_name": "Radio Kielce",
       "slug": "radiokielce",
@@ -223,7 +223,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6119,
+      "archive_count": 6120,
       "display_name": "Radio PiK",
       "public_name": "Radio PiK",
       "slug": "radiopik",
