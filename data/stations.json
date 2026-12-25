@@ -1,16 +1,16 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-25T10:18:18.116889+00:00",
+  "generated_at": "2026-12-25T10:22:25.996747+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-25T09:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Afera",
     "Radio Centrum Rzeszów",
-    "Radio Gorzów"
+    "Radio Gorzów",
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-25T10:18:18.116889+00:00",
+  "published_at": "2026-12-25T10:22:25.996747+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -85,7 +85,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6237,
+      "archive_count": 6236,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
@@ -141,7 +141,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6217,
+      "archive_count": 6218,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
@@ -288,7 +288,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6191,
+      "archive_count": 6192,
       "display_name": "Radio Łódź",
       "public_name": "Radio Łódź",
       "slug": "radiolodz",
