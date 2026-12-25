@@ -1,8 +1,8 @@
 {
-  "archive_count": 296510,
+  "archive_count": 296520,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-25T02:43:40.788668+00:00",
+  "generated_at": "2026-12-25T02:53:02.822011+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-25T01:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -14,6 +14,7 @@
     "Radio Afera",
     "Radio Akadera",
     "Radio Białystok",
+    "Radio Centrum Lublin",
     "Radio Centrum Rzeszów",
     "Radio Gdańsk",
     "Radio Gdańsk Regiony",
@@ -26,10 +27,17 @@
     "Radio Kraków",
     "Radio Lublin",
     "Radio Maryja",
+    "Radio Olsztyn",
+    "Radio Opole",
+    "Radio Poznań",
+    "Radio Rzeszów",
+    "Radio Szczecin",
+    "Radio Słupsk",
+    "Radio Wrocław",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-25T02:43:40.788668+00:00",
+  "published_at": "2026-12-25T02:53:02.822011+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
