@@ -191,30 +191,6 @@
       "utc_label": "2026-12-25 16:00 UTC",
       "utc_started_at": "2026-12-25T16:00:00+00:00",
       "year": 2026
-    },
-    {
-      "archive_item_identifier": "wnet-2026-12-25",
-      "audio_url": "https://archive.org/download/wnet-2026-12-25/wnet_2026-12-25T18-00-00Z.mp3",
-      "completeness_ratio": 0.9997,
-      "day": 25,
-      "download_url": "https://archive.org/download/wnet-2026-12-25/wnet_2026-12-25T18-00-00Z.mp3",
-      "duration_seconds": 3599.616,
-      "hour": 19,
-      "hourly_archive_id": 301238,
-      "local_date_label": "25.12.2026",
-      "local_hour_label": "19:00",
-      "local_label": "2026-12-25 19:00 czasu polskiego",
-      "local_started_at": "2026-12-25T19:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 12,
-      "published_at": "2026-12-25T21:03:18.303354+00:00",
-      "published_local_label": "2026-12-25 22:03 czasu polskiego",
-      "remote_filename": "wnet_2026-12-25T18-00-00Z.mp3",
-      "station_slug": "wnet",
-      "status": "published",
-      "utc_label": "2026-12-25 18:00 UTC",
-      "utc_started_at": "2026-12-25T18:00:00+00:00",
-      "year": 2026
     }
   ],
   "day": 25,
@@ -581,7 +557,7 @@
       "year": 2026
     },
     {
-      "archive_status": "published",
+      "archive_status": "ready",
       "completeness_ratio": 0.9997,
       "day": 25,
       "hour": 19,
@@ -592,9 +568,9 @@
       "local_started_at": "2026-12-25T19:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-25 18:00 UTC",
       "utc_started_at": "2026-12-25T18:00:00+00:00",
       "year": 2026
@@ -619,11 +595,11 @@
       "year": 2026
     },
     {
-      "archive_status": null,
-      "completeness_ratio": null,
+      "archive_status": "ready",
+      "completeness_ratio": 0.9997,
       "day": 25,
       "hour": 21,
-      "hourly_archive_id": null,
+      "hourly_archive_id": 301324,
       "local_date_label": "25.12.2026",
       "local_hour_label": "21:00",
       "local_label": "2026-12-25 21:00 czasu polskiego",
@@ -631,8 +607,8 @@
       "local_timezone_label": "czasu polskiego",
       "month": 12,
       "playable": false,
-      "state": "recorded",
-      "status_label": "Nagranie czeka na złożenie",
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-25 20:00 UTC",
       "utc_started_at": "2026-12-25T20:00:00+00:00",
       "year": 2026
