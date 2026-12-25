@@ -1,15 +1,17 @@
 {
-  "archive_count": 296766,
+  "archive_count": 296782,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-25T07:53:22.252192+00:00",
+  "generated_at": "2026-12-25T08:03:02.657668+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-25T06:00:00+00:00",
   "latest_archive_hour_stations": [
     "Program 1",
     "Program 2",
     "Radio 357",
-    "Radio Republika",
+    "Radio Nowy Świat",
+    "TOK FM",
+    "Radio Wnet",
     "Polskie Radio Dzieciom",
     "Radio Afera",
     "Radio Akadera",
@@ -38,12 +40,10 @@
     "Radio Wrocław",
     "Radio Zielona Góra",
     "Radio Łódź",
-    "Radio Żak",
-    "RMF Classic",
-    "RMF24"
+    "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-25T07:53:22.252192+00:00",
+  "published_at": "2026-12-25T08:03:02.657668+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
