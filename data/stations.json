@@ -1,15 +1,35 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-25T21:44:32.577194+00:00",
+  "generated_at": "2026-12-25T21:37:29.356783+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-25T20:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-25T17:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Wnet",
-    "Radio Republika"
+    "Program 1",
+    "Program 2",
+    "Radio 357",
+    "Radio Republika",
+    "Polskie Radio Dzieciom",
+    "Radio Afera",
+    "Radio Białystok",
+    "Radio Gdańsk",
+    "Radio Gdańsk Regiony",
+    "Radio Gorzów",
+    "Radio Index",
+    "Radio Katowice",
+    "Radio Kielce",
+    "Radio Kraków",
+    "Radio Lublin",
+    "Radio Luz",
+    "Radio Maryja",
+    "Radio Opole",
+    "Radio Poznań",
+    "Radio Łódź",
+    "Radio Żak",
+    "RMF24"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-25T21:44:32.577194+00:00",
+  "published_at": "2026-12-25T21:37:29.356783+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -70,7 +90,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6117,
+      "archive_count": 6116,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
@@ -252,7 +272,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6034,
+      "archive_count": 6033,
       "display_name": "Radio Słupsk",
       "public_name": "Radio Słupsk",
       "slug": "radioslupsk",
@@ -266,14 +286,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6128,
+      "archive_count": 6127,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6127,
+      "archive_count": 6126,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
@@ -294,7 +314,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6110,
+      "archive_count": 6109,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
