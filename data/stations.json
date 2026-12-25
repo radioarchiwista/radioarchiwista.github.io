@@ -1,25 +1,21 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-25T16:59:17.362506+00:00",
+  "generated_at": "2026-12-25T17:09:12.732668+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-25T15:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-25T16:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Nowy Świat",
-    "TOK FM",
-    "Radio Wnet",
-    "Radio Republika",
-    "Radio Dla Ciebie",
-    "RMF Classic",
-    "RMF24"
+    "Program 1",
+    "Program 2",
+    "Polskie Radio Dzieciom"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-25T16:59:17.362506+00:00",
+  "published_at": "2026-12-25T17:09:12.732668+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6240,
+      "archive_count": 6241,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
@@ -54,7 +50,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6111,
+      "archive_count": 6110,
       "display_name": "Radio Nowy Świat",
       "public_name": "Radio Nowy Świat",
       "slug": "rns",
@@ -75,14 +71,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6115,
+      "archive_count": 6114,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3730,
+      "archive_count": 3731,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
@@ -124,7 +120,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6108,
+      "archive_count": 6107,
       "display_name": "Radio Dla Ciebie",
       "public_name": "Radio Dla Ciebie",
       "slug": "rdc",
@@ -271,7 +267,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6125,
+      "archive_count": 6126,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
@@ -306,14 +302,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4632,
+      "archive_count": 4631,
       "display_name": "RMF Classic",
       "public_name": "RMF Classic",
       "slug": "rmfclassic",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4633,
+      "archive_count": 4632,
       "display_name": "RMF24",
       "public_name": "RMF24",
       "slug": "rmf24",
