@@ -215,30 +215,6 @@
       "utc_label": "2026-12-25 14:00 UTC",
       "utc_started_at": "2026-12-25T14:00:00+00:00",
       "year": 2026
-    },
-    {
-      "archive_item_identifier": "radioslupsk-2026-12-25",
-      "audio_url": "https://archive.org/download/radioslupsk-2026-12-25/radioslupsk_2026-12-25T20-00-00Z.mp3",
-      "completeness_ratio": 1.0,
-      "day": 25,
-      "download_url": "https://archive.org/download/radioslupsk-2026-12-25/radioslupsk_2026-12-25T20-00-00Z.mp3",
-      "duration_seconds": 3599.804,
-      "hour": 21,
-      "hourly_archive_id": 301311,
-      "local_date_label": "25.12.2026",
-      "local_hour_label": "21:00",
-      "local_label": "2026-12-25 21:00 czasu polskiego",
-      "local_started_at": "2026-12-25T21:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 12,
-      "published_at": "2026-12-25T21:27:42.727210+00:00",
-      "published_local_label": "2026-12-25 22:27 czasu polskiego",
-      "remote_filename": "radioslupsk_2026-12-25T20-00-00Z.mp3",
-      "station_slug": "radioslupsk",
-      "status": "published",
-      "utc_label": "2026-12-25 20:00 UTC",
-      "utc_started_at": "2026-12-25T20:00:00+00:00",
-      "year": 2026
     }
   ],
   "day": 25,
@@ -643,7 +619,7 @@
       "year": 2026
     },
     {
-      "archive_status": "published",
+      "archive_status": "ready",
       "completeness_ratio": 1.0,
       "day": 25,
       "hour": 21,
@@ -654,9 +630,9 @@
       "local_started_at": "2026-12-25T21:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-25 20:00 UTC",
       "utc_started_at": "2026-12-25T20:00:00+00:00",
       "year": 2026
