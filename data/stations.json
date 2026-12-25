@@ -1,16 +1,16 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-25T10:22:25.996747+00:00",
+  "generated_at": "2026-12-25T10:31:11.410196+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-25T09:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Centrum Rzeszów",
-    "Radio Gorzów",
+    "Radio Olsztyn",
+    "Radio Szczecin",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-25T10:22:25.996747+00:00",
+  "published_at": "2026-12-25T10:31:11.410196+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -113,7 +113,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6094,
+      "archive_count": 6093,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
@@ -141,7 +141,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6218,
+      "archive_count": 6217,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
@@ -211,7 +211,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6157,
+      "archive_count": 6158,
       "display_name": "Radio Olsztyn",
       "public_name": "Radio Olsztyn",
       "slug": "radioolsztyn",
