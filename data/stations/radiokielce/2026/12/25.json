@@ -191,30 +191,6 @@
       "utc_label": "2026-12-25 06:00 UTC",
       "utc_started_at": "2026-12-25T06:00:00+00:00",
       "year": 2026
-    },
-    {
-      "archive_item_identifier": "radiokielce-2026-12-25",
-      "audio_url": "https://archive.org/download/radiokielce-2026-12-25/radiokielce_2026-12-25T07-00-00Z.mp3",
-      "completeness_ratio": 0.9995,
-      "day": 25,
-      "download_url": "https://archive.org/download/radiokielce-2026-12-25/radiokielce_2026-12-25T07-00-00Z.mp3",
-      "duration_seconds": 3595.92,
-      "hour": 8,
-      "hourly_archive_id": 300740,
-      "local_date_label": "25.12.2026",
-      "local_hour_label": "08:00",
-      "local_label": "2026-12-25 08:00 czasu polskiego",
-      "local_started_at": "2026-12-25T08:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 12,
-      "published_at": "2026-12-25T08:30:13.659995+00:00",
-      "published_local_label": "2026-12-25 09:30 czasu polskiego",
-      "remote_filename": "radiokielce_2026-12-25T07-00-00Z.mp3",
-      "station_slug": "radiokielce",
-      "status": "published",
-      "utc_label": "2026-12-25 07:00 UTC",
-      "utc_started_at": "2026-12-25T07:00:00+00:00",
-      "year": 2026
     }
   ],
   "day": 25,
@@ -372,7 +348,7 @@
       "year": 2026
     },
     {
-      "archive_status": "published",
+      "archive_status": "error",
       "completeness_ratio": 0.9995,
       "day": 25,
       "hour": 8,
@@ -383,9 +359,9 @@
       "local_started_at": "2026-12-25T08:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "failed",
+      "status_label": "Nie udało się przygotować nagrania",
       "utc_label": "2026-12-25 07:00 UTC",
       "utc_started_at": "2026-12-25T07:00:00+00:00",
       "year": 2026
@@ -410,11 +386,11 @@
       "year": 2026
     },
     {
-      "archive_status": null,
-      "completeness_ratio": null,
+      "archive_status": "ready",
+      "completeness_ratio": 0.9993,
       "day": 25,
       "hour": 10,
-      "hourly_archive_id": null,
+      "hourly_archive_id": 300826,
       "local_date_label": "25.12.2026",
       "local_hour_label": "10:00",
       "local_label": "2026-12-25 10:00 czasu polskiego",
@@ -422,8 +398,8 @@
       "local_timezone_label": "czasu polskiego",
       "month": 12,
       "playable": false,
-      "state": "recorded",
-      "status_label": "Nagranie czeka na złożenie",
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-25 09:00 UTC",
       "utc_started_at": "2026-12-25T09:00:00+00:00",
       "year": 2026
