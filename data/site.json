@@ -1,15 +1,17 @@
 {
-  "archive_count": 296798,
+  "archive_count": 296800,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-25T11:10:00.312681+00:00",
+  "generated_at": "2026-12-25T11:21:53.986192+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-25T10:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio 357"
+    "Radio Centrum Lublin",
+    "Radio Centrum Rzeszów",
+    "Radio Kraków"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-25T11:10:00.312681+00:00",
+  "published_at": "2026-12-25T11:21:53.986192+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
