@@ -1,15 +1,14 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-25T10:44:19.411860+00:00",
+  "generated_at": "2026-12-25T10:39:12.924284+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-25T09:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Wnet",
-    "Radio Żak"
+    "Radio Wnet"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-25T10:44:19.411860+00:00",
+  "published_at": "2026-12-25T10:39:12.924284+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -294,7 +293,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6108,
+      "archive_count": 6107,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
