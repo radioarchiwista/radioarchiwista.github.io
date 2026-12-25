@@ -1,0 +1,77 @@
+{
+  "archives": [
+    {
+      "archive_item_identifier": "pr2-2026-12-25",
+      "audio_url": "https://archive.org/download/pr2-2026-12-25/pr2_2026-12-25T00-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 25,
+      "download_url": "https://archive.org/download/pr2-2026-12-25/pr2_2026-12-25T00-00-00Z.mp3",
+      "duration_seconds": 3599.784,
+      "hour": 1,
+      "hourly_archive_id": 300424,
+      "local_date_label": "25.12.2026",
+      "local_hour_label": "01:00",
+      "local_label": "2026-12-25 01:00 czasu polskiego",
+      "local_started_at": "2026-12-25T01:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-25T01:15:15.246789+00:00",
+      "published_local_label": "2026-12-25 02:15 czasu polskiego",
+      "remote_filename": "pr2_2026-12-25T00-00-00Z.mp3",
+      "station_slug": "pr2",
+      "status": "published",
+      "utc_label": "2026-12-25 00:00 UTC",
+      "utc_started_at": "2026-12-25T00:00:00+00:00",
+      "year": 2026
+    }
+  ],
+  "day": 25,
+  "hour_slots": [
+    {
+      "archive_status": "error",
+      "completeness_ratio": 1.0,
+      "day": 25,
+      "hour": 0,
+      "hourly_archive_id": 300381,
+      "local_date_label": "25.12.2026",
+      "local_hour_label": "00:00",
+      "local_label": "2026-12-25 00:00 czasu polskiego",
+      "local_started_at": "2026-12-25T00:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "playable": false,
+      "state": "failed",
+      "status_label": "Nie udało się przygotować nagrania",
+      "utc_label": "2026-12-24 23:00 UTC",
+      "utc_started_at": "2026-12-24T23:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_status": "published",
+      "completeness_ratio": 1.0,
+      "day": 25,
+      "hour": 1,
+      "hourly_archive_id": 300424,
+      "local_date_label": "25.12.2026",
+      "local_hour_label": "01:00",
+      "local_label": "2026-12-25 01:00 czasu polskiego",
+      "local_started_at": "2026-12-25T01:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "playable": true,
+      "state": "available",
+      "status_label": null,
+      "utc_label": "2026-12-25 00:00 UTC",
+      "utc_started_at": "2026-12-25T00:00:00+00:00",
+      "year": 2026
+    }
+  ],
+  "month": 12,
+  "station": {
+    "display_name": "Program 2",
+    "public_name": "Polskie Radio Program 2",
+    "slug": "pr2",
+    "timezone": "Europe/Warsaw"
+  },
+  "year": 2026
+}
