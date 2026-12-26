@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-26T15:45:09.085781+00:00",
+  "generated_at": "2026-12-26T15:47:32.347296+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-26T14:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -11,13 +11,12 @@
     "Polskie Radio 24",
     "Polskie Radio Dzieciom",
     "Radio Gorzów",
-    "Radio Index",
-    "Radio Kampus",
     "Radio Katowice",
-    "Radio Koszalin"
+    "Radio Koszalin",
+    "Radio Kraków"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-26T15:45:09.085781+00:00",
+  "published_at": "2026-12-26T15:47:32.347296+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -50,7 +49,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6237,
+      "archive_count": 6236,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
@@ -71,7 +70,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6092,
+      "archive_count": 6091,
       "display_name": "Radio Wnet",
       "public_name": "Radio Wnet",
       "slug": "wnet",
@@ -92,14 +91,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6249,
+      "archive_count": 6248,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6234,
+      "archive_count": 6233,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
@@ -148,7 +147,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6228,
+      "archive_count": 6229,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
@@ -169,7 +168,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6197,
+      "archive_count": 6198,
       "display_name": "Radio Katowice",
       "public_name": "Radio Katowice",
       "slug": "radiokatowice",
@@ -183,14 +182,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6062,
+      "archive_count": 6063,
       "display_name": "Radio Koszalin",
       "public_name": "Radio Koszalin",
       "slug": "radiokoszalin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6180,
+      "archive_count": 6181,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
