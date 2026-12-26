@@ -1,16 +1,16 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-26T15:00:45.755132+00:00",
+  "generated_at": "2026-12-26T15:08:02.438928+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-26T13:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Akadera",
     "Radio Centrum Lublin",
-    "Radio Centrum Rzeszów"
+    "Radio Centrum Rzeszów",
+    "Radio Gdańsk"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-26T15:00:45.755132+00:00",
+  "published_at": "2026-12-26T15:08:02.438928+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -92,7 +92,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6233,
+      "archive_count": 6232,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
@@ -113,7 +113,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6104,
+      "archive_count": 6105,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
