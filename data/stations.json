@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-26T05:46:51.396647+00:00",
+  "generated_at": "2026-12-26T05:55:09.431321+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-26T04:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -23,6 +23,7 @@
     "Radio Katowice",
     "Radio Kielce",
     "Radio Koszalin",
+    "Radio Kraków",
     "Radio Lublin",
     "Radio Luz",
     "Radio Maryja",
@@ -35,10 +36,12 @@
     "Radio Słupsk",
     "Radio UWM FM",
     "Radio Wrocław",
-    "Radio Łódź"
+    "Radio Zachód",
+    "Radio Łódź",
+    "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-26T05:46:51.396647+00:00",
+  "published_at": "2026-12-26T05:55:09.431321+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -211,7 +214,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6179,
+      "archive_count": 6180,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
@@ -302,7 +305,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6129,
+      "archive_count": 6130,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
@@ -323,7 +326,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6112,
+      "archive_count": 6113,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
