@@ -1,14 +1,17 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-26T08:40:28.784607+00:00",
+  "generated_at": "2026-12-26T09:11:22.427121+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-26T07:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-26T08:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Nowy Świat"
+    "Program 2",
+    "Radio 357",
+    "Radio Afera",
+    "Radio Akadera"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-26T08:40:28.784607+00:00",
+  "published_at": "2026-12-26T09:11:22.427121+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -20,7 +23,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6254,
+      "archive_count": 6255,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
@@ -55,7 +58,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6110,
+      "archive_count": 6109,
       "display_name": "TOK FM",
       "public_name": "TOK FM",
       "slug": "tokfm",
@@ -69,7 +72,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6120,
+      "archive_count": 6119,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
@@ -83,7 +86,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6247,
+      "archive_count": 6248,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
@@ -265,7 +268,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6131,
+      "archive_count": 6130,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
@@ -279,7 +282,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6124,
+      "archive_count": 6123,
       "display_name": "Radio Zielona Góra",
       "public_name": "Radio Zielona Góra",
       "slug": "radiozielonagora",
@@ -293,7 +296,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6115,
+      "archive_count": 6114,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
