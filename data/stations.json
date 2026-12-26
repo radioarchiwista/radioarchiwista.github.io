@@ -1,19 +1,25 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-26T07:56:49.342943+00:00",
+  "generated_at": "2026-12-26T08:11:01.795231+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-26T06:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-26T07:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Zielona Góra"
+    "Program 1",
+    "Program 2",
+    "Program 3",
+    "Polskie Radio 24",
+    "Polskie Radio Dzieciom",
+    "Radio Afera",
+    "Radio Akadera"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-26T07:56:49.342943+00:00",
+  "published_at": "2026-12-26T08:11:01.795231+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6255,
+      "archive_count": 6256,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
@@ -48,7 +54,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6116,
+      "archive_count": 6115,
       "display_name": "Radio Nowy Świat",
       "public_name": "Radio Nowy Świat",
       "slug": "rns",
@@ -69,14 +75,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6120,
+      "archive_count": 6119,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3745,
+      "archive_count": 3746,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
@@ -118,7 +124,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6112,
+      "archive_count": 6111,
       "display_name": "Radio Dla Ciebie",
       "public_name": "Radio Dla Ciebie",
       "slug": "rdc",
@@ -279,7 +285,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6124,
+      "archive_count": 6123,
       "display_name": "Radio Zielona Góra",
       "public_name": "Radio Zielona Góra",
       "slug": "radiozielonagora",
@@ -300,14 +306,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4637,
+      "archive_count": 4636,
       "display_name": "RMF Classic",
       "public_name": "RMF Classic",
       "slug": "rmfclassic",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4637,
+      "archive_count": 4636,
       "display_name": "RMF24",
       "public_name": "RMF24",
       "slug": "rmf24",
