@@ -1,17 +1,21 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-26T09:11:22.427121+00:00",
+  "generated_at": "2026-12-26T09:23:39.033961+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-26T08:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Program 2",
     "Radio 357",
     "Radio Afera",
-    "Radio Akadera"
+    "Radio Centrum Lublin",
+    "Radio Gdańsk",
+    "Radio Gorzów",
+    "Radio Kampus",
+    "Radio Kielce",
+    "Radio Lublin"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-26T09:11:22.427121+00:00",
+  "published_at": "2026-12-26T09:23:39.033961+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -23,7 +27,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6255,
+      "archive_count": 6254,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
@@ -44,7 +48,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6235,
+      "archive_count": 6236,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
@@ -107,7 +111,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6228,
+      "archive_count": 6229,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
@@ -128,7 +132,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6221,
+      "archive_count": 6222,
       "display_name": "Radio Gdańsk",
       "public_name": "Radio Gdańsk",
       "slug": "radiogdansk",
@@ -142,7 +146,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6228,
+      "archive_count": 6229,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
@@ -156,7 +160,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5924,
+      "archive_count": 5925,
       "display_name": "Radio Kampus",
       "public_name": "Radio Kampus",
       "slug": "radiokampus",
@@ -170,7 +174,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6133,
+      "archive_count": 6134,
       "display_name": "Radio Kielce",
       "public_name": "Radio Kielce",
       "slug": "radiokielce",
