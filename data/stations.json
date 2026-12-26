@@ -1,16 +1,16 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-26T14:54:33.048454+00:00",
+  "generated_at": "2026-12-26T15:00:45.755132+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-26T13:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio 357",
-    "Radio Afera",
-    "Radio Akadera"
+    "Radio Akadera",
+    "Radio Centrum Lublin",
+    "Radio Centrum Rzeszów"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-26T14:54:33.048454+00:00",
+  "published_at": "2026-12-26T15:00:45.755132+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -43,14 +43,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6236,
+      "archive_count": 6235,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6117,
+      "archive_count": 6118,
       "display_name": "Radio Nowy Świat",
       "public_name": "Radio Nowy Świat",
       "slug": "rns",
@@ -85,14 +85,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6248,
+      "archive_count": 6247,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6232,
+      "archive_count": 6233,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
@@ -106,7 +106,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6228,
+      "archive_count": 6229,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
