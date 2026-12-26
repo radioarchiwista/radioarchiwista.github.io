@@ -1,23 +1,17 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-26T10:31:42.950302+00:00",
+  "generated_at": "2026-12-26T10:41:26.943472+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-26T09:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Centrum Lublin",
-    "Radio Centrum Rzeszów",
-    "Radio Gorzów",
-    "Radio Kielce",
-    "Radio Kraków",
-    "Radio Lublin",
-    "Radio Luz",
-    "Radio Olsztyn",
-    "Radio PiK",
-    "Radio Rzeszów"
+    "Radio Maryja",
+    "Radio Rzeszów",
+    "Radio Żak",
+    "RMF24"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-26T10:31:42.950302+00:00",
+  "published_at": "2026-12-26T10:41:26.943472+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -113,7 +107,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6229,
+      "archive_count": 6228,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
@@ -148,7 +142,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6229,
+      "archive_count": 6228,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
@@ -176,7 +170,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6134,
+      "archive_count": 6133,
       "display_name": "Radio Kielce",
       "public_name": "Radio Kielce",
       "slug": "radiokielce",
@@ -190,35 +184,35 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6181,
+      "archive_count": 6180,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6196,
+      "archive_count": 6195,
       "display_name": "Radio Lublin",
       "public_name": "Radio Lublin",
       "slug": "radiolublin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6104,
+      "archive_count": 6103,
       "display_name": "Radio Luz",
       "public_name": "Radio Luz",
       "slug": "radioluz",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6025,
+      "archive_count": 6026,
       "display_name": "Radio Maryja",
       "public_name": "Radio Maryja",
       "slug": "radiomaryja",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6163,
+      "archive_count": 6164,
       "display_name": "Radio Olsztyn",
       "public_name": "Radio Olsztyn",
       "slug": "radioolsztyn",
@@ -232,7 +226,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6125,
+      "archive_count": 6126,
       "display_name": "Radio PiK",
       "public_name": "Radio PiK",
       "slug": "radiopik",
@@ -246,7 +240,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6150,
+      "archive_count": 6151,
       "display_name": "Radio Rzeszów",
       "public_name": "Radio Rzeszów",
       "slug": "radiorzeszow",
@@ -302,7 +296,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6114,
+      "archive_count": 6115,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
