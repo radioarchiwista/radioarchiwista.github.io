@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-26T04:56:07.311561+00:00",
+  "generated_at": "2026-12-26T05:02:37.174638+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-26T03:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -17,16 +17,18 @@
     "Radio Centrum Rzeszów",
     "Radio Gdańsk",
     "Radio Gdańsk Regiony",
-    "Radio Gorzów",
     "Radio Index",
     "Radio Kampus",
     "Radio Katowice",
     "Radio Kielce",
     "Radio Koszalin",
-    "Radio UWM FM"
+    "Radio Kraków",
+    "Radio Lublin",
+    "Radio UWM FM",
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-26T04:56:07.311561+00:00",
+  "published_at": "2026-12-26T05:02:37.174638+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -157,7 +159,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6227,
+      "archive_count": 6226,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
@@ -199,7 +201,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6178,
+      "archive_count": 6179,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
@@ -304,7 +306,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6198,
+      "archive_count": 6199,
       "display_name": "Radio Łódź",
       "public_name": "Radio Łódź",
       "slug": "radiolodz",
