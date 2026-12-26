@@ -95,6 +95,30 @@
       "utc_label": "2026-12-26 17:00 UTC",
       "utc_started_at": "2026-12-26T17:00:00+00:00",
       "year": 2026
+    },
+    {
+      "archive_item_identifier": "republika-2026-12-26",
+      "audio_url": "https://archive.org/download/republika-2026-12-26/republika_2026-12-26T18-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 26,
+      "download_url": "https://archive.org/download/republika-2026-12-26/republika_2026-12-26T18-00-00Z.mp3",
+      "duration_seconds": 3600.013,
+      "hour": 19,
+      "hourly_archive_id": 302265,
+      "local_date_label": "26.12.2026",
+      "local_hour_label": "19:00",
+      "local_label": "2026-12-26 19:00 czasu polskiego",
+      "local_started_at": "2026-12-26T19:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-26T20:09:42.228447+00:00",
+      "published_local_label": "2026-12-26 21:09 czasu polskiego",
+      "remote_filename": "republika_2026-12-26T18-00-00Z.mp3",
+      "station_slug": "republika",
+      "status": "published",
+      "utc_label": "2026-12-26 18:00 UTC",
+      "utc_started_at": "2026-12-26T18:00:00+00:00",
+      "year": 2026
     }
   ],
   "day": 26,
@@ -461,7 +485,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 26,
       "hour": 19,
@@ -472,9 +496,9 @@
       "local_started_at": "2026-12-26T19:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-26 18:00 UTC",
       "utc_started_at": "2026-12-26T18:00:00+00:00",
       "year": 2026
@@ -499,11 +523,11 @@
       "year": 2026
     },
     {
-      "archive_status": null,
-      "completeness_ratio": null,
+      "archive_status": "ready",
+      "completeness_ratio": 1.0,
       "day": 26,
       "hour": 21,
-      "hourly_archive_id": null,
+      "hourly_archive_id": 302351,
       "local_date_label": "26.12.2026",
       "local_hour_label": "21:00",
       "local_label": "2026-12-26 21:00 czasu polskiego",
@@ -511,8 +535,8 @@
       "local_timezone_label": "czasu polskiego",
       "month": 12,
       "playable": false,
-      "state": "recorded",
-      "status_label": "Nagranie czeka na złożenie",
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-26 20:00 UTC",
       "utc_started_at": "2026-12-26T20:00:00+00:00",
       "year": 2026
