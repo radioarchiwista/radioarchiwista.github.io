@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-26T02:18:28.603036+00:00",
+  "generated_at": "2026-12-26T02:37:00.794967+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-26T01:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -9,10 +9,24 @@
     "Program 2",
     "Program 3",
     "Polskie Radio 24",
-    "Polskie Radio Dzieciom"
+    "Polskie Radio Dzieciom",
+    "Radio Afera",
+    "Radio Akadera",
+    "Radio Białystok",
+    "Radio Centrum Lublin",
+    "Radio Centrum Rzeszów",
+    "Radio Gdańsk",
+    "Radio Gdańsk Regiony",
+    "Radio Gorzów",
+    "Radio Index",
+    "Radio Kampus",
+    "Radio Katowice",
+    "Radio Kielce",
+    "Radio Koszalin",
+    "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-26T02:18:28.603036+00:00",
+  "published_at": "2026-12-26T02:37:00.794967+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -31,14 +45,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46683,
+      "archive_count": 46684,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6275,
+      "archive_count": 6276,
       "display_name": "Polskie Radio 24",
       "public_name": "Polskie Radio 24",
       "slug": "pr24",
@@ -87,14 +101,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6242,
+      "archive_count": 6243,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6227,
+      "archive_count": 6228,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
@@ -115,7 +129,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6098,
+      "archive_count": 6099,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
@@ -129,7 +143,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6218,
+      "archive_count": 6219,
       "display_name": "Radio Gdańsk",
       "public_name": "Radio Gdańsk",
       "slug": "radiogdansk",
@@ -164,7 +178,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6193,
+      "archive_count": 6192,
       "display_name": "Radio Katowice",
       "public_name": "Radio Katowice",
       "slug": "radiokatowice",
