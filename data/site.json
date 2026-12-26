@@ -1,19 +1,17 @@
 {
-  "archive_count": 296941,
+  "archive_count": 296937,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-25T23:50:24.251558+00:00",
+  "generated_at": "2026-12-25T23:54:19.168184+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-25T22:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Dla Ciebie",
-    "Radio Kielce",
-    "Radio Zachód",
-    "RMF Classic",
-    "RMF24"
+    "Radio Nowy Świat",
+    "TOK FM",
+    "Radio Wnet"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-25T23:50:24.251558+00:00",
+  "published_at": "2026-12-25T23:54:19.168184+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
