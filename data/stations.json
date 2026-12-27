@@ -1,12 +1,13 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-27T18:45:15.149333+00:00",
+  "generated_at": "2026-12-27T18:56:50.213620+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-27T17:00:00+00:00",
   "latest_archive_hour_stations": [
     "Program 3",
     "Radio 357",
+    "Radio Afera",
     "Radio Akadera",
     "Radio Białystok",
     "Radio Centrum Lublin",
@@ -16,16 +17,27 @@
     "Radio Gorzów",
     "Radio Index",
     "Radio Kampus",
+    "Radio Katowice",
+    "Radio Kielce",
+    "Radio Koszalin",
+    "Radio Kraków",
+    "Radio Lublin",
+    "Radio Luz",
     "Radio Maryja",
     "Radio Olsztyn",
+    "Radio Opole",
+    "Radio PiK",
+    "Radio Poznań",
     "Radio Rzeszów",
-    "Radio Szczecin",
     "Radio Słupsk",
     "Radio Wrocław",
-    "Radio Zachód"
+    "Radio Zachód",
+    "Radio Zielona Góra",
+    "Radio Łódź",
+    "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-27T18:45:15.149333+00:00",
+  "published_at": "2026-12-27T18:56:50.213620+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -100,7 +112,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6276,
+      "archive_count": 6277,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
@@ -177,28 +189,28 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6224,
+      "archive_count": 6225,
       "display_name": "Radio Katowice",
       "public_name": "Radio Katowice",
       "slug": "radiokatowice",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6157,
+      "archive_count": 6158,
       "display_name": "Radio Kielce",
       "public_name": "Radio Kielce",
       "slug": "radiokielce",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6089,
+      "archive_count": 6090,
       "display_name": "Radio Koszalin",
       "public_name": "Radio Koszalin",
       "slug": "radiokoszalin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6206,
+      "archive_count": 6207,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
@@ -247,14 +259,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6187,
+      "archive_count": 6188,
       "display_name": "Radio Poznań",
       "public_name": "Radio Poznań",
       "slug": "radiopoznan",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6176,
+      "archive_count": 6177,
       "display_name": "Radio Rzeszów",
       "public_name": "Radio Rzeszów",
       "slug": "radiorzeszow",
@@ -268,7 +280,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6063,
+      "archive_count": 6064,
       "display_name": "Radio Słupsk",
       "public_name": "Radio Słupsk",
       "slug": "radioslupsk",
@@ -289,7 +301,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6152,
+      "archive_count": 6153,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
@@ -310,7 +322,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6137,
+      "archive_count": 6138,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
