@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-27T16:51:30.389621+00:00",
+  "generated_at": "2026-12-27T17:02:39.245019+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-27T15:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -37,6 +37,7 @@
     "Radio Opole",
     "Radio PiK",
     "Radio Poznań",
+    "Radio Rzeszów",
     "Radio Słupsk",
     "Radio Wrocław",
     "Radio Zachód",
@@ -47,7 +48,7 @@
     "RMF24"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-27T16:51:30.389621+00:00",
+  "published_at": "2026-12-27T17:02:39.245019+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -80,7 +81,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6261,
+      "archive_count": 6262,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
@@ -101,7 +102,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6104,
+      "archive_count": 6105,
       "display_name": "Radio Wnet",
       "public_name": "Radio Wnet",
       "slug": "wnet",
@@ -122,7 +123,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6273,
+      "archive_count": 6274,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
@@ -157,7 +158,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6132,
+      "archive_count": 6133,
       "display_name": "Radio Dla Ciebie",
       "public_name": "Radio Dla Ciebie",
       "slug": "rdc",
@@ -276,14 +277,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6173,
+      "archive_count": 6174,
       "display_name": "Radio Rzeszów",
       "public_name": "Radio Rzeszów",
       "slug": "radiorzeszow",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6159,
+      "archive_count": 6158,
       "display_name": "Radio Szczecin",
       "public_name": "Radio Szczecin",
       "slug": "radioszczecin",
@@ -318,7 +319,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6143,
+      "archive_count": 6144,
       "display_name": "Radio Zielona Góra",
       "public_name": "Radio Zielona Góra",
       "slug": "radiozielonagora",
@@ -332,7 +333,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6135,
+      "archive_count": 6136,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
