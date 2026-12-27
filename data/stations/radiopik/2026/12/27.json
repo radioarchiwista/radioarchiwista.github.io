@@ -2,6 +2,30 @@
   "archives": [
     {
       "archive_item_identifier": "radiopik-2026-12-27",
+      "audio_url": "https://archive.org/download/radiopik-2026-12-27/radiopik_2026-12-27T00-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 27,
+      "download_url": "https://archive.org/download/radiopik-2026-12-27/radiopik_2026-12-27T00-00-00Z.mp3",
+      "duration_seconds": 3599.882,
+      "hour": 1,
+      "hourly_archive_id": 302512,
+      "local_date_label": "27.12.2026",
+      "local_hour_label": "01:00",
+      "local_label": "2026-12-27 01:00 czasu polskiego",
+      "local_started_at": "2026-12-27T01:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-27T11:57:06.940791+00:00",
+      "published_local_label": "2026-12-27 12:57 czasu polskiego",
+      "remote_filename": "radiopik_2026-12-27T00-00-00Z.mp3",
+      "station_slug": "radiopik",
+      "status": "published",
+      "utc_label": "2026-12-27 00:00 UTC",
+      "utc_started_at": "2026-12-27T00:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_item_identifier": "radiopik-2026-12-27",
       "audio_url": "https://archive.org/download/radiopik-2026-12-27/radiopik_2026-12-27T01-00-00Z.mp3",
       "completeness_ratio": 1.0,
       "day": 27,
@@ -263,7 +287,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 27,
       "hour": 1,
@@ -274,9 +298,9 @@
       "local_started_at": "2026-12-27T01:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-27 00:00 UTC",
       "utc_started_at": "2026-12-27T00:00:00+00:00",
       "year": 2026
@@ -469,6 +493,25 @@
       "status_label": null,
       "utc_label": "2026-12-27 10:00 UTC",
       "utc_started_at": "2026-12-27T10:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_status": "ready",
+      "completeness_ratio": 1.0,
+      "day": 27,
+      "hour": 12,
+      "hourly_archive_id": 302985,
+      "local_date_label": "27.12.2026",
+      "local_hour_label": "12:00",
+      "local_label": "2026-12-27 12:00 czasu polskiego",
+      "local_started_at": "2026-12-27T12:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
+      "utc_label": "2026-12-27 11:00 UTC",
+      "utc_started_at": "2026-12-27T11:00:00+00:00",
       "year": 2026
     }
   ],
