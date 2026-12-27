@@ -1,24 +1,19 @@
 {
-  "archive_count": 298375,
+  "archive_count": 298373,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-27T21:52:08.557956+00:00",
+  "generated_at": "2026-12-27T22:01:50.004655+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-27T20:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Index",
+    "TOK FM",
+    "Radio Republika",
+    "Radio Dla Ciebie",
     "Radio Opole",
-    "Radio Rzeszów",
-    "Radio Szczecin",
-    "Radio Wrocław",
-    "Radio Zachód",
-    "Radio Zielona Góra",
-    "Radio Żak",
-    "RMF Classic",
-    "RMF24"
+    "Radio Słupsk"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-27T21:52:08.557956+00:00",
+  "published_at": "2026-12-27T22:01:50.004655+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
