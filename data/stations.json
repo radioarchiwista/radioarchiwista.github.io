@@ -1,20 +1,16 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-27T00:54:38.822801+00:00",
+  "generated_at": "2026-12-27T01:00:18.560937+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-26T23:00:00+00:00",
   "latest_archive_hour_stations": [
     "Radio Białystok",
     "Radio Gorzów",
-    "Radio Kampus",
-    "Radio Lublin",
-    "Radio Luz",
-    "Radio Maryja",
-    "Radio Olsztyn"
+    "Radio Opole"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-27T00:54:38.822801+00:00",
+  "published_at": "2026-12-27T01:00:18.560937+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -103,7 +99,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6204,
+      "archive_count": 6205,
       "display_name": "Radio Białystok",
       "public_name": "Radio Białystok",
       "slug": "radiobialystok",
@@ -131,14 +127,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6231,
+      "archive_count": 6230,
       "display_name": "Radio Gdańsk",
       "public_name": "Radio Gdańsk",
       "slug": "radiogdansk",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3708,
+      "archive_count": 3707,
       "display_name": "Radio Gdańsk Regiony",
       "public_name": "Radio Gdańsk Regiony",
       "slug": "radiogdanskregiony",
@@ -159,7 +155,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 5931,
+      "archive_count": 5932,
       "display_name": "Radio Kampus",
       "public_name": "Radio Kampus",
       "slug": "radiokampus",
@@ -215,14 +211,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6169,
+      "archive_count": 6170,
       "display_name": "Radio Olsztyn",
       "public_name": "Radio Olsztyn",
       "slug": "radioolsztyn",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6085,
+      "archive_count": 6086,
       "display_name": "Radio Opole",
       "public_name": "Radio Opole",
       "slug": "radioopole",
