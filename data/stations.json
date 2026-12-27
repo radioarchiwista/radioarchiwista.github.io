@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-27T04:46:12.277074+00:00",
+  "generated_at": "2026-12-27T04:52:37.341143+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-27T03:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -28,6 +28,7 @@
     "Radio Lublin",
     "Radio Luz",
     "Radio Maryja",
+    "Radio Olsztyn",
     "Radio Opole",
     "Radio PiK",
     "Radio Poznań",
@@ -37,10 +38,12 @@
     "Radio UWM FM",
     "Radio Wrocław",
     "Radio Zachód",
-    "Radio Łódź"
+    "Radio Zielona Góra",
+    "Radio Łódź",
+    "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-27T04:46:12.277074+00:00",
+  "published_at": "2026-12-27T04:52:37.341143+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -143,7 +146,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6117,
+      "archive_count": 6118,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
@@ -192,7 +195,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6208,
+      "archive_count": 6209,
       "display_name": "Radio Katowice",
       "public_name": "Radio Katowice",
       "slug": "radiokatowice",
@@ -241,7 +244,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6172,
+      "archive_count": 6173,
       "display_name": "Radio Olsztyn",
       "public_name": "Radio Olsztyn",
       "slug": "radioolsztyn",
@@ -276,7 +279,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6142,
+      "archive_count": 6143,
       "display_name": "Radio Szczecin",
       "public_name": "Radio Szczecin",
       "slug": "radioszczecin",
@@ -290,21 +293,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6220,
+      "archive_count": 6221,
       "display_name": "Radio UWM FM",
       "public_name": "Radio UWM FM",
       "slug": "radiouwmfm",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6132,
+      "archive_count": 6133,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6133,
+      "archive_count": 6134,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
@@ -325,7 +328,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6118,
+      "archive_count": 6119,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
