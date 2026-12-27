@@ -1,8 +1,8 @@
 {
-  "archive_count": 297472,
+  "archive_count": 297482,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-27T02:35:22.689173+00:00",
+  "generated_at": "2026-12-27T03:06:55.439250+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-27T01:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -11,10 +11,13 @@
     "Program 3",
     "Polskie Radio 24",
     "Polskie Radio Dzieciom",
+    "Radio Afera",
+    "Radio Centrum Lublin",
+    "Radio Centrum Rzeszów",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-27T02:35:22.689173+00:00",
+  "published_at": "2026-12-27T03:06:55.439250+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
