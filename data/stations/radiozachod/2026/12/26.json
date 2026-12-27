@@ -95,30 +95,6 @@
       "utc_label": "2026-12-26 17:00 UTC",
       "utc_started_at": "2026-12-26T17:00:00+00:00",
       "year": 2026
-    },
-    {
-      "archive_item_identifier": "radiozachod-2026-12-26",
-      "audio_url": "https://archive.org/download/radiozachod-2026-12-26/radiozachod_2026-12-26T22-00-00Z.mp3",
-      "completeness_ratio": 0.9988,
-      "day": 26,
-      "download_url": "https://archive.org/download/radiozachod-2026-12-26/radiozachod_2026-12-26T22-00-00Z.mp3",
-      "duration_seconds": 3595.368,
-      "hour": 23,
-      "hourly_archive_id": 302433,
-      "local_date_label": "26.12.2026",
-      "local_hour_label": "23:00",
-      "local_label": "2026-12-26 23:00 czasu polskiego",
-      "local_started_at": "2026-12-26T23:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 12,
-      "published_at": "2026-12-27T13:54:17.410184+00:00",
-      "published_local_label": "2026-12-27 14:54 czasu polskiego",
-      "remote_filename": "radiozachod_2026-12-26T22-00-00Z.mp3",
-      "station_slug": "radiozachod",
-      "status": "published",
-      "utc_label": "2026-12-26 22:00 UTC",
-      "utc_started_at": "2026-12-26T22:00:00+00:00",
-      "year": 2026
     }
   ],
   "day": 26,
@@ -561,7 +537,7 @@
       "year": 2026
     },
     {
-      "archive_status": "published",
+      "archive_status": "ready",
       "completeness_ratio": 0.9988,
       "day": 26,
       "hour": 23,
@@ -572,9 +548,9 @@
       "local_started_at": "2026-12-26T23:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-26 22:00 UTC",
       "utc_started_at": "2026-12-26T22:00:00+00:00",
       "year": 2026
