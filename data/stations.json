@@ -1,43 +1,43 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-27T00:04:13.478488+00:00",
+  "generated_at": "2026-12-27T00:29:11.072827+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-26T22:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-26T23:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio Kielce",
-    "Radio Rzeszów",
-    "Radio Szczecin",
-    "Radio Słupsk"
+    "Program 1",
+    "Program 2",
+    "Program 3",
+    "Radio Centrum Rzeszów"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-27T00:04:13.478488+00:00",
+  "published_at": "2026-12-27T00:29:11.072827+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6263,
+      "archive_count": 6264,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6263,
+      "archive_count": 6264,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46696,
+      "archive_count": 46697,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6289,
+      "archive_count": 6290,
       "display_name": "Polskie Radio 24",
       "public_name": "Polskie Radio 24",
       "slug": "pr24",
@@ -79,7 +79,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3753,
+      "archive_count": 3754,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
@@ -170,7 +170,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6135,
+      "archive_count": 6136,
       "display_name": "Radio Kielce",
       "public_name": "Radio Kielce",
       "slug": "radiokielce",
@@ -240,7 +240,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6155,
+      "archive_count": 6154,
       "display_name": "Radio Rzeszów",
       "public_name": "Radio Rzeszów",
       "slug": "radiorzeszow",
@@ -254,7 +254,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6041,
+      "archive_count": 6040,
       "display_name": "Radio Słupsk",
       "public_name": "Radio Słupsk",
       "slug": "radioslupsk",
