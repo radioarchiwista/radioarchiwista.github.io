@@ -1,30 +1,37 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-27T22:01:50.004655+00:00",
+  "generated_at": "2026-12-27T22:20:55.037079+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-27T20:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-27T21:00:00+00:00",
   "latest_archive_hour_stations": [
-    "TOK FM",
-    "Radio Republika",
-    "Radio Dla Ciebie",
-    "Radio Opole",
-    "Radio Słupsk"
+    "Program 1",
+    "Program 2",
+    "Program 3",
+    "Polskie Radio 24",
+    "Radio 357",
+    "Radio Afera",
+    "Radio Białystok",
+    "Radio Centrum Lublin",
+    "Radio Gdańsk",
+    "Radio Gorzów",
+    "Radio Index",
+    "Radio Kampus"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-27T22:01:50.004655+00:00",
+  "published_at": "2026-12-27T22:20:55.037079+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6290,
+      "archive_count": 6291,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6288,
+      "archive_count": 6289,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
@@ -38,7 +45,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6315,
+      "archive_count": 6316,
       "display_name": "Polskie Radio 24",
       "public_name": "Polskie Radio 24",
       "slug": "pr24",
@@ -59,7 +66,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6132,
+      "archive_count": 6131,
       "display_name": "TOK FM",
       "public_name": "TOK FM",
       "slug": "tokfm",
@@ -73,14 +80,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6146,
+      "archive_count": 6145,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3780,
+      "archive_count": 3781,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
@@ -122,7 +129,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6137,
+      "archive_count": 6136,
       "display_name": "Radio Dla Ciebie",
       "public_name": "Radio Dla Ciebie",
       "slug": "rdc",
@@ -143,7 +150,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6257,
+      "archive_count": 6258,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
@@ -220,7 +227,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6108,
+      "archive_count": 6109,
       "display_name": "Radio Opole",
       "public_name": "Radio Opole",
       "slug": "radioopole",
@@ -248,7 +255,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6158,
+      "archive_count": 6159,
       "display_name": "Radio Szczecin",
       "public_name": "Radio Szczecin",
       "slug": "radioszczecin",
@@ -269,14 +276,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6154,
+      "archive_count": 6155,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6154,
+      "archive_count": 6155,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
@@ -304,14 +311,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4661,
+      "archive_count": 4660,
       "display_name": "RMF Classic",
       "public_name": "RMF Classic",
       "slug": "rmfclassic",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 4662,
+      "archive_count": 4661,
       "display_name": "RMF24",
       "public_name": "RMF24",
       "slug": "rmf24",
