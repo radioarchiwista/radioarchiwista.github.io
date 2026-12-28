@@ -1,8 +1,8 @@
 {
-  "archive_count": 298739,
+  "archive_count": 298744,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-28T08:00:29.119099+00:00",
+  "generated_at": "2026-12-28T08:06:58.576925+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-28T06:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -38,10 +38,12 @@
     "Radio Słupsk",
     "Radio UWM FM",
     "Radio Wrocław",
-    "Radio Łódź"
+    "Radio Zachód",
+    "Radio Łódź",
+    "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-28T08:00:29.119099+00:00",
+  "published_at": "2026-12-28T08:06:58.576925+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
