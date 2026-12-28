@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-28T08:56:58.617082+00:00",
+  "generated_at": "2026-12-28T09:00:26.852172+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-28T07:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -27,7 +27,6 @@
     "Radio Kraków",
     "Radio Lublin",
     "Radio Luz",
-    "Radio Maryja",
     "Radio Olsztyn",
     "Radio Opole",
     "Radio PiK",
@@ -37,11 +36,12 @@
     "Radio Słupsk",
     "Radio UWM FM",
     "Radio Wrocław",
+    "Radio Zielona Góra",
     "Radio Łódź",
     "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-28T08:56:58.617082+00:00",
+  "published_at": "2026-12-28T09:00:26.852172+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -235,7 +235,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6064,
+      "archive_count": 6063,
       "display_name": "Radio Maryja",
       "public_name": "Radio Maryja",
       "slug": "radiomaryja",
@@ -312,7 +312,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6154,
+      "archive_count": 6155,
       "display_name": "Radio Zielona Góra",
       "public_name": "Radio Zielona Góra",
       "slug": "radiozielonagora",
@@ -326,7 +326,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6149,
+      "archive_count": 6150,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
