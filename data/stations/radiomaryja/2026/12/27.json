@@ -503,30 +503,6 @@
       "utc_label": "2026-12-27 19:00 UTC",
       "utc_started_at": "2026-12-27T19:00:00+00:00",
       "year": 2026
-    },
-    {
-      "archive_item_identifier": "radiomaryja-2026-12-27",
-      "audio_url": "https://archive.org/download/radiomaryja-2026-12-27/radiomaryja_2026-12-27T22-00-00Z.mp3",
-      "completeness_ratio": 0.9975,
-      "day": 27,
-      "download_url": "https://archive.org/download/radiomaryja-2026-12-27/radiomaryja_2026-12-27T22-00-00Z.mp3",
-      "duration_seconds": 3592.848,
-      "hour": 23,
-      "hourly_archive_id": 303455,
-      "local_date_label": "27.12.2026",
-      "local_hour_label": "23:00",
-      "local_label": "2026-12-27 23:00 czasu polskiego",
-      "local_started_at": "2026-12-27T23:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 12,
-      "published_at": "2026-12-27T23:46:35.825018+00:00",
-      "published_local_label": "2026-12-28 00:46 czasu polskiego",
-      "remote_filename": "radiomaryja_2026-12-27T22-00-00Z.mp3",
-      "station_slug": "radiomaryja",
-      "status": "published",
-      "utc_label": "2026-12-27 22:00 UTC",
-      "utc_started_at": "2026-12-27T22:00:00+00:00",
-      "year": 2026
     }
   ],
   "day": 27,
@@ -969,7 +945,7 @@
       "year": 2026
     },
     {
-      "archive_status": "published",
+      "archive_status": "ready",
       "completeness_ratio": 0.9975,
       "day": 27,
       "hour": 23,
@@ -980,9 +956,9 @@
       "local_started_at": "2026-12-27T23:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-27 22:00 UTC",
       "utc_started_at": "2026-12-27T22:00:00+00:00",
       "year": 2026
