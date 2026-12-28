@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-28T04:54:55.369219+00:00",
+  "generated_at": "2026-12-28T05:01:24.159910+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-28T03:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -37,10 +37,13 @@
     "Radio Słupsk",
     "Radio UWM FM",
     "Radio Wrocław",
-    "Radio Łódź"
+    "Radio Zachód",
+    "Radio Zielona Góra",
+    "Radio Łódź",
+    "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-28T04:54:55.369219+00:00",
+  "published_at": "2026-12-28T05:01:24.159910+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -276,7 +279,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6163,
+      "archive_count": 6164,
       "display_name": "Radio Szczecin",
       "public_name": "Radio Szczecin",
       "slug": "radioszczecin",
@@ -297,14 +300,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6159,
+      "archive_count": 6160,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6159,
+      "archive_count": 6160,
       "display_name": "Radio Zachód",
       "public_name": "Radio Zachód",
       "slug": "radiozachod",
@@ -325,7 +328,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6145,
+      "archive_count": 6146,
       "display_name": "Radio Żak",
       "public_name": "Radio Żak",
       "slug": "radiozak",
