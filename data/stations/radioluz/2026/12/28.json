@@ -1,0 +1,77 @@
+{
+  "archives": [
+    {
+      "archive_item_identifier": "radioluz-2026-12-27",
+      "audio_url": "https://archive.org/download/radioluz-2026-12-27/radioluz_2026-12-27T23-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 28,
+      "download_url": "https://archive.org/download/radioluz-2026-12-27/radioluz_2026-12-27T23-00-00Z.mp3",
+      "duration_seconds": 3600.168,
+      "hour": 0,
+      "hourly_archive_id": 303497,
+      "local_date_label": "28.12.2026",
+      "local_hour_label": "00:00",
+      "local_label": "2026-12-28 00:00 czasu polskiego",
+      "local_started_at": "2026-12-28T00:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-28T00:43:14.561197+00:00",
+      "published_local_label": "2026-12-28 01:43 czasu polskiego",
+      "remote_filename": "radioluz_2026-12-27T23-00-00Z.mp3",
+      "station_slug": "radioluz",
+      "status": "published",
+      "utc_label": "2026-12-27 23:00 UTC",
+      "utc_started_at": "2026-12-27T23:00:00+00:00",
+      "year": 2026
+    }
+  ],
+  "day": 28,
+  "hour_slots": [
+    {
+      "archive_status": "published",
+      "completeness_ratio": 1.0,
+      "day": 28,
+      "hour": 0,
+      "hourly_archive_id": 303497,
+      "local_date_label": "28.12.2026",
+      "local_hour_label": "00:00",
+      "local_label": "2026-12-28 00:00 czasu polskiego",
+      "local_started_at": "2026-12-28T00:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "playable": true,
+      "state": "available",
+      "status_label": null,
+      "utc_label": "2026-12-27 23:00 UTC",
+      "utc_started_at": "2026-12-27T23:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_status": "ready",
+      "completeness_ratio": 1.0,
+      "day": 28,
+      "hour": 1,
+      "hourly_archive_id": 303540,
+      "local_date_label": "28.12.2026",
+      "local_hour_label": "01:00",
+      "local_label": "2026-12-28 01:00 czasu polskiego",
+      "local_started_at": "2026-12-28T01:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
+      "utc_label": "2026-12-28 00:00 UTC",
+      "utc_started_at": "2026-12-28T00:00:00+00:00",
+      "year": 2026
+    }
+  ],
+  "month": 12,
+  "station": {
+    "display_name": "Radio Luz",
+    "public_name": "Radio Luz",
+    "slug": "radioluz",
+    "timezone": "Europe/Warsaw"
+  },
+  "year": 2026
+}
