@@ -1,8 +1,8 @@
 {
-  "archive_count": 298980,
+  "archive_count": 298978,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-28T13:49:52.724034+00:00",
+  "generated_at": "2026-12-28T14:01:01.919726+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-28T12:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -22,15 +22,17 @@
     "Radio Index",
     "Radio Kampus",
     "Radio Katowice",
-    "Radio Rzeszów",
-    "Radio Szczecin",
-    "Radio Słupsk",
+    "Radio Kielce",
     "Radio UWM FM",
-    "Radio Wrocław",
-    "Radio Łódź"
+    "Radio Zachód",
+    "Radio Zielona Góra",
+    "Radio Łódź",
+    "Radio Żak",
+    "RMF Classic",
+    "RMF24"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-28T13:49:52.724034+00:00",
+  "published_at": "2026-12-28T14:01:01.919726+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
