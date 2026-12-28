@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-28T02:51:54.322300+00:00",
+  "generated_at": "2026-12-28T02:59:06.301446+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-28T01:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -32,12 +32,14 @@
     "Radio PiK",
     "Radio Poznań",
     "Radio Rzeszów",
+    "Radio Szczecin",
     "Radio Słupsk",
     "Radio UWM FM",
+    "Radio Wrocław",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-28T02:51:54.322300+00:00",
+  "published_at": "2026-12-28T02:59:06.301446+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -273,7 +275,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6162,
+      "archive_count": 6163,
       "display_name": "Radio Szczecin",
       "public_name": "Radio Szczecin",
       "slug": "radioszczecin",
@@ -287,14 +289,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6242,
+      "archive_count": 6243,
       "display_name": "Radio UWM FM",
       "public_name": "Radio UWM FM",
       "slug": "radiouwmfm",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6157,
+      "archive_count": 6158,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
