@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-28T19:44:09.627903+00:00",
+  "generated_at": "2026-12-28T19:53:46.521206+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-28T18:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -9,17 +9,18 @@
     "Program 2",
     "Polskie Radio 24",
     "Polskie Radio Dzieciom",
-    "Radio Gdańsk",
-    "Radio Gdańsk Regiony",
-    "Radio Gorzów",
-    "Radio Index",
-    "Radio Kampus",
-    "Radio Katowice",
-    "Radio Kielce",
+    "Radio Koszalin",
+    "Radio Lublin",
+    "Radio Luz",
+    "Radio Maryja",
+    "Radio Olsztyn",
+    "Radio Opole",
+    "Radio PiK",
+    "Radio Poznań",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-28T19:44:09.627903+00:00",
+  "published_at": "2026-12-28T19:53:46.521206+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -52,7 +53,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6290,
+      "archive_count": 6289,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
@@ -94,35 +95,35 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6301,
+      "archive_count": 6300,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6285,
+      "archive_count": 6284,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6245,
+      "archive_count": 6244,
       "display_name": "Radio Białystok",
       "public_name": "Radio Białystok",
       "slug": "radiobialystok",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6281,
+      "archive_count": 6280,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6154,
+      "archive_count": 6153,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
@@ -143,14 +144,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3751,
+      "archive_count": 3750,
       "display_name": "Radio Gdańsk Regiony",
       "public_name": "Radio Gdańsk Regiony",
       "slug": "radiogdanskregiony",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6278,
+      "archive_count": 6277,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
@@ -178,14 +179,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6180,
+      "archive_count": 6181,
       "display_name": "Radio Kielce",
       "public_name": "Radio Kielce",
       "slug": "radiokielce",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6111,
+      "archive_count": 6112,
       "display_name": "Radio Koszalin",
       "public_name": "Radio Koszalin",
       "slug": "radiokoszalin",
@@ -199,21 +200,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6244,
+      "archive_count": 6245,
       "display_name": "Radio Lublin",
       "public_name": "Radio Lublin",
       "slug": "radiolublin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6153,
+      "archive_count": 6154,
       "display_name": "Radio Luz",
       "public_name": "Radio Luz",
       "slug": "radioluz",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6073,
+      "archive_count": 6074,
       "display_name": "Radio Maryja",
       "public_name": "Radio Maryja",
       "slug": "radiomaryja",
@@ -269,7 +270,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6256,
+      "archive_count": 6255,
       "display_name": "Radio UWM FM",
       "public_name": "Radio UWM FM",
       "slug": "radiouwmfm",
@@ -297,7 +298,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6249,
+      "archive_count": 6250,
       "display_name": "Radio Łódź",
       "public_name": "Radio Łódź",
       "slug": "radiolodz",
