@@ -1,25 +1,22 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-29T23:44:35.385621+00:00",
+  "generated_at": "2026-12-29T23:51:31.699475+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-29T22:00:00+00:00",
   "latest_archive_hour_stations": [
     "Radio 357",
     "Polskie Radio Dzieciom",
     "Radio Akadera",
-    "Radio Gorzów",
-    "Radio Index",
-    "Radio Kampus",
-    "Radio Katowice",
     "Radio Kielce",
     "Radio Koszalin",
     "Radio Lublin",
+    "Radio Luz",
     "Radio Maryja",
-    "Radio Łódź"
+    "Radio Olsztyn"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-29T23:44:35.385621+00:00",
+  "published_at": "2026-12-29T23:51:31.699475+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -150,28 +147,28 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6306,
+      "archive_count": 6305,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6238,
+      "archive_count": 6237,
       "display_name": "Radio Index",
       "public_name": "Radio Index",
       "slug": "radioindex",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6002,
+      "archive_count": 6001,
       "display_name": "Radio Kampus",
       "public_name": "Radio Kampus",
       "slug": "radiokampus",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6273,
+      "archive_count": 6272,
       "display_name": "Radio Katowice",
       "public_name": "Radio Katowice",
       "slug": "radiokatowice",
@@ -213,14 +210,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6100,
+      "archive_count": 6101,
       "display_name": "Radio Maryja",
       "public_name": "Radio Maryja",
       "slug": "radiomaryja",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6239,
+      "archive_count": 6240,
       "display_name": "Radio Olsztyn",
       "public_name": "Radio Olsztyn",
       "slug": "radioolsztyn",
