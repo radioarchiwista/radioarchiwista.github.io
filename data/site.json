@@ -1,22 +1,24 @@
 {
-  "archive_count": 300166,
+  "archive_count": 300167,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-29T21:46:43.686978+00:00",
+  "generated_at": "2026-12-29T21:53:57.957155+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-29T20:00:00+00:00",
   "latest_archive_hour_stations": [
     "Radio 357",
     "Radio Akadera",
     "Radio Białystok",
+    "Radio Centrum Lublin",
     "Radio Gdańsk",
     "Radio Gdańsk Regiony",
-    "Radio Kraków",
     "Radio Lublin",
-    "Radio Łódź"
+    "Radio Luz",
+    "Radio Maryja",
+    "Radio Olsztyn"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-29T21:46:43.686978+00:00",
+  "published_at": "2026-12-29T21:53:57.957155+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
