@@ -2,6 +2,30 @@
   "archives": [
     {
       "archive_item_identifier": "rmfclassic-2026-12-29",
+      "audio_url": "https://archive.org/download/rmfclassic-2026-12-29/rmfclassic_2026-12-29T03-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 29,
+      "download_url": "https://archive.org/download/rmfclassic-2026-12-29/rmfclassic_2026-12-29T03-00-00Z.mp3",
+      "duration_seconds": 3599.987,
+      "hour": 4,
+      "hourly_archive_id": 304718,
+      "local_date_label": "29.12.2026",
+      "local_hour_label": "04:00",
+      "local_label": "2026-12-29 04:00 czasu polskiego",
+      "local_started_at": "2026-12-29T04:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-29T13:57:59.421169+00:00",
+      "published_local_label": "2026-12-29 14:57 czasu polskiego",
+      "remote_filename": "rmfclassic_2026-12-29T03-00-00Z.mp3",
+      "station_slug": "rmfclassic",
+      "status": "published",
+      "utc_label": "2026-12-29 03:00 UTC",
+      "utc_started_at": "2026-12-29T03:00:00+00:00",
+      "year": 2026
+    },
+    {
+      "archive_item_identifier": "rmfclassic-2026-12-29",
       "audio_url": "https://archive.org/download/rmfclassic-2026-12-29/rmfclassic_2026-12-29T04-00-00Z.mp3",
       "completeness_ratio": 1.0,
       "day": 29,
@@ -272,7 +296,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 29,
       "hour": 4,
@@ -283,9 +307,9 @@
       "local_started_at": "2026-12-29T04:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-29 03:00 UTC",
       "utc_started_at": "2026-12-29T03:00:00+00:00",
       "year": 2026
@@ -462,11 +486,11 @@
       "year": 2026
     },
     {
-      "archive_status": null,
-      "completeness_ratio": null,
+      "archive_status": "ready",
+      "completeness_ratio": 1.0,
       "day": 29,
       "hour": 14,
-      "hourly_archive_id": null,
+      "hourly_archive_id": 305148,
       "local_date_label": "29.12.2026",
       "local_hour_label": "14:00",
       "local_label": "2026-12-29 14:00 czasu polskiego",
@@ -474,8 +498,8 @@
       "local_timezone_label": "czasu polskiego",
       "month": 12,
       "playable": false,
-      "state": "recorded",
-      "status_label": "Nagranie czeka na złożenie",
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-29 13:00 UTC",
       "utc_started_at": "2026-12-29T13:00:00+00:00",
       "year": 2026
