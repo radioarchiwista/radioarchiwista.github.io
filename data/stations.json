@@ -1,23 +1,25 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-29T22:28:07.096988+00:00",
+  "generated_at": "2026-12-29T22:33:49.472091+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-29T21:00:00+00:00",
   "latest_archive_hour_stations": [
     "Radio 357",
     "Polskie Radio Dzieciom",
-    "Radio Białystok",
     "Radio Centrum Lublin",
     "Radio Gdańsk",
     "Radio Gdańsk Regiony",
     "Radio Gorzów",
     "Radio Index",
     "Radio Katowice",
-    "Radio Kielce"
+    "Radio Kielce",
+    "Radio Koszalin",
+    "Radio Lublin",
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-29T22:28:07.096988+00:00",
+  "published_at": "2026-12-29T22:33:49.472091+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -106,7 +108,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6272,
+      "archive_count": 6271,
       "display_name": "Radio Białystok",
       "public_name": "Radio Białystok",
       "slug": "radiobialystok",
@@ -176,14 +178,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6207,
+      "archive_count": 6208,
       "display_name": "Radio Kielce",
       "public_name": "Radio Kielce",
       "slug": "radiokielce",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6138,
+      "archive_count": 6139,
       "display_name": "Radio Koszalin",
       "public_name": "Radio Koszalin",
       "slug": "radiokoszalin",
@@ -295,7 +297,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6276,
+      "archive_count": 6277,
       "display_name": "Radio Łódź",
       "public_name": "Radio Łódź",
       "slug": "radiolodz",
