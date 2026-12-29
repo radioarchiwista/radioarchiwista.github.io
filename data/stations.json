@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-29T04:24:17.552753+00:00",
+  "generated_at": "2026-12-29T04:39:25.869488+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-29T03:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -12,10 +12,16 @@
     "Radio 357",
     "Polskie Radio Dzieciom",
     "Radio Afera",
+    "Radio Akadera",
+    "Radio Białystok",
+    "Radio Centrum Lublin",
+    "Radio Centrum Rzeszów",
+    "Radio Gorzów",
+    "Radio Index",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-29T04:24:17.552753+00:00",
+  "published_at": "2026-12-29T04:39:25.869488+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -34,7 +40,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46754,
+      "archive_count": 46755,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
@@ -48,7 +54,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6297,
+      "archive_count": 6298,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
@@ -90,28 +96,28 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6309,
+      "archive_count": 6310,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6293,
+      "archive_count": 6294,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6253,
+      "archive_count": 6254,
       "display_name": "Radio Białystok",
       "public_name": "Radio Białystok",
       "slug": "radiobialystok",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6290,
+      "archive_count": 6291,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
@@ -265,7 +271,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6260,
+      "archive_count": 6261,
       "display_name": "Radio UWM FM",
       "public_name": "Radio UWM FM",
       "slug": "radiouwmfm",
