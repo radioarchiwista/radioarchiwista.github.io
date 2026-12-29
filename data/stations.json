@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-29T19:40:18.703986+00:00",
+  "generated_at": "2026-12-29T19:47:11.725172+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-29T18:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -14,10 +14,14 @@
     "Radio Gdańsk Regiony",
     "Radio Gorzów",
     "Radio Katowice",
-    "Radio Kielce"
+    "Radio Kielce",
+    "Radio Koszalin",
+    "Radio Kraków",
+    "Radio Lublin",
+    "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-29T19:40:18.703986+00:00",
+  "published_at": "2026-12-29T19:47:11.725172+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -183,14 +187,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6135,
+      "archive_count": 6136,
       "display_name": "Radio Koszalin",
       "public_name": "Radio Koszalin",
       "slug": "radiokoszalin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6252,
+      "archive_count": 6253,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
@@ -295,7 +299,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6273,
+      "archive_count": 6274,
       "display_name": "Radio Łódź",
       "public_name": "Radio Łódź",
       "slug": "radiolodz",
