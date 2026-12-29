@@ -1,18 +1,24 @@
 {
-  "archive_count": 300183,
+  "archive_count": 300189,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-29T22:17:54.666783+00:00",
+  "generated_at": "2026-12-29T22:28:07.096988+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-29T21:00:00+00:00",
   "latest_archive_hour_stations": [
     "Radio 357",
     "Polskie Radio Dzieciom",
-    "Radio Akadera",
-    "Radio Białystok"
+    "Radio Białystok",
+    "Radio Centrum Lublin",
+    "Radio Gdańsk",
+    "Radio Gdańsk Regiony",
+    "Radio Gorzów",
+    "Radio Index",
+    "Radio Katowice",
+    "Radio Kielce"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-29T22:17:54.666783+00:00",
+  "published_at": "2026-12-29T22:28:07.096988+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
