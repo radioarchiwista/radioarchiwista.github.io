@@ -1,10 +1,11 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-29T06:03:43.238227+00:00",
+  "generated_at": "2026-12-29T06:21:15.000387+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-29T04:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-29T05:00:00+00:00",
   "latest_archive_hour_stations": [
+    "Program 1",
     "Program 2",
     "Program 3",
     "Polskie Radio 24",
@@ -15,33 +16,22 @@
     "Radio Białystok",
     "Radio Centrum Lublin",
     "Radio Centrum Rzeszów",
-    "Radio Gdańsk",
-    "Radio Gdańsk Regiony",
-    "Radio Gorzów",
-    "Radio Index",
-    "Radio Kampus",
-    "Radio Kielce",
-    "Radio Koszalin",
-    "Radio Opole",
-    "Radio PiK",
-    "Radio Rzeszów",
-    "Radio Słupsk",
-    "Radio Wrocław"
+    "Radio Gdańsk"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-29T06:03:43.238227+00:00",
+  "published_at": "2026-12-29T06:21:15.000387+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6322,
+      "archive_count": 6323,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6322,
+      "archive_count": 6323,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
@@ -55,7 +45,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6348,
+      "archive_count": 6349,
       "display_name": "Polskie Radio 24",
       "public_name": "Polskie Radio 24",
       "slug": "pr24",
@@ -97,7 +87,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3813,
+      "archive_count": 3814,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
@@ -181,7 +171,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6258,
+      "archive_count": 6257,
       "display_name": "Radio Katowice",
       "public_name": "Radio Katowice",
       "slug": "radiokatowice",
@@ -223,14 +213,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6082,
+      "archive_count": 6081,
       "display_name": "Radio Maryja",
       "public_name": "Radio Maryja",
       "slug": "radiomaryja",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6222,
+      "archive_count": 6221,
       "display_name": "Radio Olsztyn",
       "public_name": "Radio Olsztyn",
       "slug": "radioolsztyn",
@@ -286,7 +276,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6177,
+      "archive_count": 6178,
       "display_name": "Radio Wrocław",
       "public_name": "Radio Wrocław",
       "slug": "radiowroclaw",
