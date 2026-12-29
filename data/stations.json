@@ -1,14 +1,15 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-29T21:05:23.250625+00:00",
+  "generated_at": "2026-12-29T21:17:23.367309+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-29T20:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Polskie Radio Dzieciom"
+    "Radio 357",
+    "Radio Akadera"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-29T21:05:23.250625+00:00",
+  "published_at": "2026-12-29T21:17:23.367309+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -41,7 +42,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6314,
+      "archive_count": 6315,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
@@ -76,7 +77,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3829,
+      "archive_count": 3828,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
@@ -90,7 +91,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6310,
+      "archive_count": 6311,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
@@ -167,7 +168,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6206,
+      "archive_count": 6205,
       "display_name": "Radio Kielce",
       "public_name": "Radio Kielce",
       "slug": "radiokielce",
@@ -244,7 +245,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6203,
+      "archive_count": 6202,
       "display_name": "Radio Szczecin",
       "public_name": "Radio Szczecin",
       "slug": "radioszczecin",
