@@ -1,10 +1,13 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-30T14:53:10.773313+00:00",
+  "generated_at": "2026-12-30T15:21:37.987543+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-30T13:00:00+00:00",
   "latest_archive_hour_stations": [
+    "Program 1",
+    "Program 2",
+    "Program 3",
     "Polskie Radio Dzieciom",
     "Radio Afera",
     "Radio Akadera",
@@ -15,26 +18,26 @@
     "Radio Szczecin"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-30T14:53:10.773313+00:00",
+  "published_at": "2026-12-30T15:21:37.987543+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6349,
+      "archive_count": 6350,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6348,
+      "archive_count": 6349,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46781,
+      "archive_count": 46782,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
@@ -76,7 +79,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6181,
+      "archive_count": 6180,
       "display_name": "Radio Republika",
       "public_name": "Radio Republika",
       "slug": "republika",
