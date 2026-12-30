@@ -1,16 +1,18 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-30T22:23:17.133462+00:00",
+  "generated_at": "2026-12-30T22:41:57.186040+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-30T21:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Program 1",
-    "Program 2",
-    "Polskie Radio 24"
+    "Program 3",
+    "Polskie Radio 24",
+    "Radio 357",
+    "Polskie Radio Dzieciom",
+    "Radio Akadera"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-30T22:23:17.133462+00:00",
+  "published_at": "2026-12-30T22:41:57.186040+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -29,14 +31,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46787,
+      "archive_count": 46788,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6379,
+      "archive_count": 6381,
       "display_name": "Polskie Radio 24",
       "public_name": "Polskie Radio 24",
       "slug": "pr24",
@@ -78,7 +80,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3851,
+      "archive_count": 3850,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
@@ -155,7 +157,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6016,
+      "archive_count": 6015,
       "display_name": "Radio Kampus",
       "public_name": "Radio Kampus",
       "slug": "radiokampus",
@@ -183,7 +185,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6269,
+      "archive_count": 6268,
       "display_name": "Radio Kraków",
       "public_name": "Radio Kraków",
       "slug": "radiokrakow",
@@ -260,7 +262,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6285,
+      "archive_count": 6284,
       "display_name": "Radio UWM FM",
       "public_name": "Radio UWM FM",
       "slug": "radiouwmfm",
