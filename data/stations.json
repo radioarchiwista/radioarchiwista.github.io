@@ -1,22 +1,14 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-30T23:00:11.184937+00:00",
+  "generated_at": "2026-12-30T23:09:12.600815+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-30T21:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-30T22:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Program 1",
-    "Program 2",
-    "Program 3",
-    "Polskie Radio 24",
-    "Polskie Radio Dzieciom",
-    "Radio Centrum Rzeszów",
-    "Radio Gdańsk",
-    "Radio Gdańsk Regiony",
-    "Radio UWM FM"
+    "Polskie Radio Dzieciom"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-30T23:00:11.184937+00:00",
+  "published_at": "2026-12-30T23:09:12.600815+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -84,7 +76,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3851,
+      "archive_count": 3852,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
@@ -119,7 +111,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6193,
+      "archive_count": 6192,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
@@ -133,7 +125,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6320,
+      "archive_count": 6319,
       "display_name": "Radio Gdańsk",
       "public_name": "Radio Gdańsk",
       "slug": "radiogdansk",
@@ -147,7 +139,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6320,
+      "archive_count": 6321,
       "display_name": "Radio Gorzów",
       "public_name": "Radio Gorzów",
       "slug": "radiogorzow",
