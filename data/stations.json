@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-30T10:43:37.448395+00:00",
+  "generated_at": "2026-12-30T10:51:18.566910+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-30T09:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -27,11 +27,14 @@
     "Radio Kraków",
     "Radio Lublin",
     "Radio Maryja",
+    "Radio Olsztyn",
+    "Radio Opole",
+    "Radio PiK",
     "Radio UWM FM",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-30T10:43:37.448395+00:00",
+  "published_at": "2026-12-30T10:51:18.566910+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -211,7 +214,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6283,
+      "archive_count": 6284,
       "display_name": "Radio Lublin",
       "public_name": "Radio Lublin",
       "slug": "radiolublin",
@@ -225,21 +228,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6111,
+      "archive_count": 6112,
       "display_name": "Radio Maryja",
       "public_name": "Radio Maryja",
       "slug": "radiomaryja",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6250,
+      "archive_count": 6251,
       "display_name": "Radio Olsztyn",
       "public_name": "Radio Olsztyn",
       "slug": "radioolsztyn",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6167,
+      "archive_count": 6168,
       "display_name": "Radio Opole",
       "public_name": "Radio Opole",
       "slug": "radioopole",
@@ -309,7 +312,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6288,
+      "archive_count": 6289,
       "display_name": "Radio Łódź",
       "public_name": "Radio Łódź",
       "slug": "radiolodz",
