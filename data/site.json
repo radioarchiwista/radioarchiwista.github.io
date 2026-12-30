@@ -1,8 +1,8 @@
 {
-  "archive_count": 300682,
+  "archive_count": 300680,
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-30T12:47:15.750736+00:00",
+  "generated_at": "2026-12-30T12:53:38.746960+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-30T11:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -14,17 +14,23 @@
     "Radio Afera",
     "Radio Akadera",
     "Radio Białystok",
+    "Radio Katowice",
+    "Radio Luz",
+    "Radio Maryja",
     "Radio Olsztyn",
     "Radio Opole",
     "Radio PiK",
-    "Radio Poznań",
     "Radio Rzeszów",
     "Radio Szczecin",
     "Radio Słupsk",
-    "Radio Wrocław"
+    "Radio Wrocław",
+    "Radio Zachód",
+    "Radio Zielona Góra",
+    "Radio Łódź",
+    "Radio Żak"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-30T12:47:15.750736+00:00",
+  "published_at": "2026-12-30T12:53:38.746960+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "year_index_path_template": "./data/stations/{slug}/{year}/index.json"
