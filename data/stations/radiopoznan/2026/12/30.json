@@ -143,6 +143,30 @@
       "utc_label": "2026-12-30 05:00 UTC",
       "utc_started_at": "2026-12-30T05:00:00+00:00",
       "year": 2026
+    },
+    {
+      "archive_item_identifier": "radiopoznan-2026-12-30",
+      "audio_url": "https://archive.org/download/radiopoznan-2026-12-30/radiopoznan_2026-12-30T06-00-00Z.mp3",
+      "completeness_ratio": 0.9975,
+      "day": 30,
+      "download_url": "https://archive.org/download/radiopoznan-2026-12-30/radiopoznan_2026-12-30T06-00-00Z.mp3",
+      "duration_seconds": 3599.544,
+      "hour": 7,
+      "hourly_archive_id": 305867,
+      "local_date_label": "30.12.2026",
+      "local_hour_label": "07:00",
+      "local_label": "2026-12-30 07:00 czasu polskiego",
+      "local_started_at": "2026-12-30T07:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 12,
+      "published_at": "2026-12-30T07:42:59.016889+00:00",
+      "published_local_label": "2026-12-30 08:42 czasu polskiego",
+      "remote_filename": "radiopoznan_2026-12-30T06-00-00Z.mp3",
+      "station_slug": "radiopoznan",
+      "status": "published",
+      "utc_label": "2026-12-30 06:00 UTC",
+      "utc_started_at": "2026-12-30T06:00:00+00:00",
+      "year": 2026
     }
   ],
   "day": 30,
@@ -281,7 +305,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 0.9975,
       "day": 30,
       "hour": 7,
@@ -292,9 +316,9 @@
       "local_started_at": "2026-12-30T07:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2026-12-30 06:00 UTC",
       "utc_started_at": "2026-12-30T06:00:00+00:00",
       "year": 2026
