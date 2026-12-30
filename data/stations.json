@@ -1,7 +1,7 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-30T06:40:02.756967+00:00",
+  "generated_at": "2026-12-30T06:45:25.523054+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-30T05:00:00+00:00",
   "latest_archive_hour_stations": [
@@ -26,11 +26,13 @@
     "Radio Koszalin",
     "Radio Kraków",
     "Radio Lublin",
+    "Radio Luz",
+    "Radio Maryja",
     "Radio UWM FM",
     "Radio Łódź"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-30T06:40:02.756967+00:00",
+  "published_at": "2026-12-30T06:45:25.523054+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -210,21 +212,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6279,
+      "archive_count": 6280,
       "display_name": "Radio Lublin",
       "public_name": "Radio Lublin",
       "slug": "radiolublin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6187,
+      "archive_count": 6188,
       "display_name": "Radio Luz",
       "public_name": "Radio Luz",
       "slug": "radioluz",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6107,
+      "archive_count": 6108,
       "display_name": "Radio Maryja",
       "public_name": "Radio Maryja",
       "slug": "radiomaryja",
@@ -308,7 +310,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6283,
+      "archive_count": 6284,
       "display_name": "Radio Łódź",
       "public_name": "Radio Łódź",
       "slug": "radiolodz",
