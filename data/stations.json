@@ -1,18 +1,19 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-30T17:58:54.065840+00:00",
+  "generated_at": "2026-12-30T18:03:23.227067+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-30T16:00:00+00:00",
   "latest_archive_hour_stations": [
     "Program 2",
     "Program 3",
     "Polskie Radio 24",
+    "Radio 357",
     "Radio Afera",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-30T17:58:54.065840+00:00",
+  "published_at": "2026-12-30T18:03:23.227067+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -45,7 +46,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6332,
+      "archive_count": 6333,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
@@ -87,7 +88,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6340,
+      "archive_count": 6341,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
