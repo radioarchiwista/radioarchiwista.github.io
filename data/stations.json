@@ -1,17 +1,18 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-30T21:33:10.194083+00:00",
+  "generated_at": "2026-12-30T21:51:31.561219+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-30T20:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Program 2",
     "Program 3",
-    "Polskie Radio 24",
-    "Polskie Radio Dzieciom"
+    "Radio 357",
+    "Polskie Radio Dzieciom",
+    "Radio Akadera",
+    "Radio Białystok"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-30T21:33:10.194083+00:00",
+  "published_at": "2026-12-30T21:51:31.561219+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -23,21 +24,21 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6354,
+      "archive_count": 6353,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46786,
+      "archive_count": 46787,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6380,
+      "archive_count": 6379,
       "display_name": "Polskie Radio 24",
       "public_name": "Polskie Radio 24",
       "slug": "pr24",
@@ -86,7 +87,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6344,
+      "archive_count": 6345,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
