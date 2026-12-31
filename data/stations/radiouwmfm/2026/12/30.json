@@ -423,8 +423,8 @@
       "local_started_at": "2026-12-30T23:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "published_at": "2026-12-31T01:37:48.382146+00:00",
-      "published_local_label": "2026-12-31 02:37 czasu polskiego",
+      "published_at": "2026-12-31T02:13:09.947179+00:00",
+      "published_local_label": "2026-12-31 03:13 czasu polskiego",
       "remote_filename": "ra48y11epcc792se_2026-12-30T22-00-00Z.mp3",
       "station_slug": "radiouwmfm",
       "status": "published",
@@ -702,7 +702,7 @@
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "error",
       "completeness_ratio": 0.9999,
       "day": 30,
       "hour": 14,
@@ -714,14 +714,14 @@
       "local_timezone_label": "czasu polskiego",
       "month": 12,
       "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "state": "failed",
+      "status_label": "Nie udało się przygotować nagrania",
       "utc_label": "2026-12-30 13:00 UTC",
       "utc_started_at": "2026-12-30T13:00:00+00:00",
       "year": 2026
     },
     {
-      "archive_status": "ready",
+      "archive_status": "error",
       "completeness_ratio": 1.0,
       "day": 30,
       "hour": 15,
@@ -733,8 +733,8 @@
       "local_timezone_label": "czasu polskiego",
       "month": 12,
       "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "state": "failed",
+      "status_label": "Nie udało się przygotować nagrania",
       "utc_label": "2026-12-30 14:00 UTC",
       "utc_started_at": "2026-12-30T14:00:00+00:00",
       "year": 2026
