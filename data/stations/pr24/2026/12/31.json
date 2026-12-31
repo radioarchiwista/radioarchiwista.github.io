@@ -239,30 +239,6 @@
       "utc_label": "2026-12-31 08:00 UTC",
       "utc_started_at": "2026-12-31T08:00:00+00:00",
       "year": 2026
-    },
-    {
-      "archive_item_identifier": "pr24-2026-12-31",
-      "audio_url": "https://archive.org/download/pr24-2026-12-31/pr24_2026-12-31T09-00-00Z.mp3",
-      "completeness_ratio": 1.0,
-      "day": 31,
-      "download_url": "https://archive.org/download/pr24-2026-12-31/pr24_2026-12-31T09-00-00Z.mp3",
-      "duration_seconds": 3598.536,
-      "hour": 10,
-      "hourly_archive_id": 307002,
-      "local_date_label": "31.12.2026",
-      "local_hour_label": "10:00",
-      "local_label": "2026-12-31 10:00 czasu polskiego",
-      "local_started_at": "2026-12-31T10:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 12,
-      "published_at": "2026-12-31T10:21:07.282053+00:00",
-      "published_local_label": "2026-12-31 11:21 czasu polskiego",
-      "remote_filename": "pr24_2026-12-31T09-00-00Z.mp3",
-      "station_slug": "pr24",
-      "status": "published",
-      "utc_label": "2026-12-31 09:00 UTC",
-      "utc_started_at": "2026-12-31T09:00:00+00:00",
-      "year": 2026
     }
   ],
   "day": 31,
@@ -458,7 +434,7 @@
       "year": 2026
     },
     {
-      "archive_status": "published",
+      "archive_status": "ready",
       "completeness_ratio": 1.0,
       "day": 31,
       "hour": 10,
@@ -469,9 +445,9 @@
       "local_started_at": "2026-12-31T10:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-31 09:00 UTC",
       "utc_started_at": "2026-12-31T09:00:00+00:00",
       "year": 2026
