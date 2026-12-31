@@ -1,18 +1,17 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-31T15:48:35.564339+00:00",
+  "generated_at": "2026-12-31T16:03:00.938288+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-31T14:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Program 3",
-    "Radio 357",
-    "Radio Akadera",
     "Radio Białystok",
-    "Radio Centrum Rzeszów"
+    "Radio Gdańsk Regiony",
+    "Radio Gorzów",
+    "Radio Index"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-31T15:48:35.564339+00:00",
+  "published_at": "2026-12-31T16:03:00.938288+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -31,7 +30,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46805,
+      "archive_count": 46804,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
@@ -101,7 +100,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6298,
+      "archive_count": 6299,
       "display_name": "Radio Białystok",
       "public_name": "Radio Białystok",
       "slug": "radiobialystok",
@@ -115,7 +114,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6204,
+      "archive_count": 6205,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
@@ -129,7 +128,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6329,
+      "archive_count": 6330,
       "display_name": "Radio Gdańsk",
       "public_name": "Radio Gdańsk",
       "slug": "radiogdansk",
