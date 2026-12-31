@@ -1,26 +1,29 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-31T10:10:14.977050+00:00",
+  "generated_at": "2026-12-31T10:21:07.282053+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-31T09:00:00+00:00",
   "latest_archive_hour_stations": [
+    "Program 1",
+    "Program 2",
+    "Polskie Radio 24",
     "Polskie Radio Dzieciom"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-31T10:10:14.977050+00:00",
+  "published_at": "2026-12-31T10:21:07.282053+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6366,
+      "archive_count": 6367,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6366,
+      "archive_count": 6367,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
@@ -90,7 +93,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6341,
+      "archive_count": 6342,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
@@ -104,7 +107,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6333,
+      "archive_count": 6334,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
@@ -195,7 +198,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6192,
+      "archive_count": 6191,
       "display_name": "Radio Luz",
       "public_name": "Radio Luz",
       "slug": "radioluz",
