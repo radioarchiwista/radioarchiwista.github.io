@@ -1,53 +1,50 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-31T18:02:22.552510+00:00",
+  "generated_at": "2026-12-31T18:46:03.401562+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2026-12-31T16:00:00+00:00",
+  "latest_archive_hour_started_at": "2026-12-31T17:00:00+00:00",
   "latest_archive_hour_stations": [
     "Program 3",
-    "Polskie Radio 24",
     "Radio 357",
-    "Radio Afera",
     "Radio Akadera",
-    "Radio Białystok",
     "Radio Centrum Lublin"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-31T18:02:22.552510+00:00",
+  "published_at": "2026-12-31T18:46:03.401562+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6374,
+      "archive_count": 6375,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6373,
+      "archive_count": 6374,
       "display_name": "Program 2",
       "public_name": "Polskie Radio Program 2",
       "slug": "pr2",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46807,
+      "archive_count": 46808,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6400,
+      "archive_count": 6401,
       "display_name": "Polskie Radio 24",
       "public_name": "Polskie Radio 24",
       "slug": "pr24",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6352,
+      "archive_count": 6353,
       "display_name": "Radio 357",
       "public_name": "Radio 357",
       "slug": "radio357",
@@ -117,7 +114,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6207,
+      "archive_count": 6206,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
@@ -138,7 +135,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3807,
+      "archive_count": 3806,
       "display_name": "Radio Gdańsk Regiony",
       "public_name": "Radio Gdańsk Regiony",
       "slug": "radiogdanskregiony",
