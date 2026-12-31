@@ -1,19 +1,21 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2026-12-31T05:11:56.114940+00:00",
+  "generated_at": "2026-12-31T05:24:55.216097+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2026-12-31T04:00:00+00:00",
   "latest_archive_hour_stations": [
+    "Program 1",
+    "Program 2",
     "Polskie Radio Dzieciom"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2026-12-31T05:11:56.114940+00:00",
+  "published_at": "2026-12-31T05:24:55.216097+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
     {
-      "archive_count": 6362,
+      "archive_count": 6363,
       "display_name": "Program 1",
       "public_name": "Polskie Radio Program 1",
       "slug": "pr1",
@@ -167,7 +169,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6220,
+      "archive_count": 6219,
       "display_name": "Radio Kielce",
       "public_name": "Radio Kielce",
       "slug": "radiokielce",
@@ -195,7 +197,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6193,
+      "archive_count": 6192,
       "display_name": "Radio Luz",
       "public_name": "Radio Luz",
       "slug": "radioluz",
