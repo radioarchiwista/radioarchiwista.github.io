@@ -95,30 +95,6 @@
       "utc_label": "2026-12-31 11:00 UTC",
       "utc_started_at": "2026-12-31T11:00:00+00:00",
       "year": 2026
-    },
-    {
-      "archive_item_identifier": "radiogorzow-2026-12-31",
-      "audio_url": "https://archive.org/download/radiogorzow-2026-12-31/radiogorzow_2026-12-31T14-00-00Z.mp3",
-      "completeness_ratio": 0.9805,
-      "day": 31,
-      "download_url": "https://archive.org/download/radiogorzow-2026-12-31/radiogorzow_2026-12-31T14-00-00Z.mp3",
-      "duration_seconds": 3591.696,
-      "hour": 15,
-      "hourly_archive_id": 307223,
-      "local_date_label": "31.12.2026",
-      "local_hour_label": "15:00",
-      "local_label": "2026-12-31 15:00 czasu polskiego",
-      "local_started_at": "2026-12-31T15:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 12,
-      "published_at": "2026-12-31T16:11:58.266290+00:00",
-      "published_local_label": "2026-12-31 17:11 czasu polskiego",
-      "remote_filename": "radiogorzow_2026-12-31T14-00-00Z.mp3",
-      "station_slug": "radiogorzow",
-      "status": "published",
-      "utc_label": "2026-12-31 14:00 UTC",
-      "utc_started_at": "2026-12-31T14:00:00+00:00",
-      "year": 2026
     }
   ],
   "day": 31,
@@ -409,7 +385,7 @@
       "year": 2026
     },
     {
-      "archive_status": "published",
+      "archive_status": "ready",
       "completeness_ratio": 0.9805,
       "day": 31,
       "hour": 15,
@@ -420,9 +396,9 @@
       "local_started_at": "2026-12-31T15:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 12,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2026-12-31 14:00 UTC",
       "utc_started_at": "2026-12-31T14:00:00+00:00",
       "year": 2026
