@@ -1,22 +1,14 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2027-01-01T11:03:33.629011+00:00",
+  "generated_at": "2027-01-01T11:08:29.041685+00:00",
   "latest_archive_hour_expected_station_count": 43,
-  "latest_archive_hour_started_at": "2027-01-01T09:00:00+00:00",
+  "latest_archive_hour_started_at": "2027-01-01T10:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Radio 357",
-    "Radio Afera",
-    "Radio Akadera",
-    "Radio Białystok",
-    "Radio Centrum Lublin",
-    "Radio Index",
-    "Radio Kampus",
-    "Radio Katowice",
-    "Radio UWM FM"
+    "Polskie Radio Dzieciom"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2027-01-01T11:03:33.629011+00:00",
+  "published_at": "2027-01-01T11:08:29.041685+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -84,7 +76,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3886,
+      "archive_count": 3887,
       "display_name": "Polskie Radio Dzieciom",
       "public_name": "Polskie Radio Dzieciom",
       "slug": "polskieradiodzieciom",
@@ -140,7 +132,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3814,
+      "archive_count": 3813,
       "display_name": "Radio Gdańsk Regiony",
       "public_name": "Radio Gdańsk Regiony",
       "slug": "radiogdanskregiony",
@@ -154,7 +146,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6257,
+      "archive_count": 6256,
       "display_name": "Radio Index",
       "public_name": "Radio Index",
       "slug": "radioindex",
