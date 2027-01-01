@@ -1,19 +1,20 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2027-01-01T11:44:01.597180+00:00",
+  "generated_at": "2027-01-01T12:01:07.593063+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2027-01-01T10:00:00+00:00",
   "latest_archive_hour_stations": [
     "Program 1",
-    "Program 3",
+    "Program 2",
     "Polskie Radio 24",
     "Polskie Radio Dzieciom",
-    "Radio Centrum Lublin",
+    "Radio Gorzów",
+    "Radio Index",
     "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2027-01-01T11:44:01.597180+00:00",
+  "published_at": "2027-01-01T12:01:07.593063+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -32,7 +33,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46822,
+      "archive_count": 46821,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
@@ -88,7 +89,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6374,
+      "archive_count": 6373,
       "display_name": "Radio Afera",
       "public_name": "Radio Afera",
       "slug": "afera",
@@ -116,7 +117,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6216,
+      "archive_count": 6217,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
@@ -130,14 +131,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6341,
+      "archive_count": 6342,
       "display_name": "Radio Gdańsk",
       "public_name": "Radio Gdańsk",
       "slug": "radiogdansk",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3814,
+      "archive_count": 3815,
       "display_name": "Radio Gdańsk Regiony",
       "public_name": "Radio Gdańsk Regiony",
       "slug": "radiogdanskregiony",
