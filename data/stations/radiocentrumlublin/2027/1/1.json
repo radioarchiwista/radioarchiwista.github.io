@@ -455,30 +455,6 @@
       "utc_label": "2027-01-01 18:00 UTC",
       "utc_started_at": "2027-01-01T18:00:00+00:00",
       "year": 2027
-    },
-    {
-      "archive_item_identifier": "radiocentrumlublin-2027-01-01",
-      "audio_url": "https://archive.org/download/radiocentrumlublin-2027-01-01/radiocentrumlublin_2027-01-01T19-00-00Z.mp3",
-      "completeness_ratio": 1.0,
-      "day": 1,
-      "download_url": "https://archive.org/download/radiocentrumlublin-2027-01-01/radiocentrumlublin_2027-01-01T19-00-00Z.mp3",
-      "duration_seconds": 3600.353,
-      "hour": 20,
-      "hourly_archive_id": 308466,
-      "local_date_label": "01.01.2027",
-      "local_hour_label": "20:00",
-      "local_label": "2027-01-01 20:00 czasu polskiego",
-      "local_started_at": "2027-01-01T20:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 1,
-      "published_at": "2027-01-01T20:44:32.799336+00:00",
-      "published_local_label": "2027-01-01 21:44 czasu polskiego",
-      "remote_filename": "radiocentrumlublin_2027-01-01T19-00-00Z.mp3",
-      "station_slug": "radiocentrumlublin",
-      "status": "published",
-      "utc_label": "2027-01-01 19:00 UTC",
-      "utc_started_at": "2027-01-01T19:00:00+00:00",
-      "year": 2027
     }
   ],
   "day": 1,
@@ -864,7 +840,7 @@
       "year": 2027
     },
     {
-      "archive_status": "published",
+      "archive_status": "ready",
       "completeness_ratio": 1.0,
       "day": 1,
       "hour": 20,
@@ -875,9 +851,9 @@
       "local_started_at": "2027-01-01T20:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 1,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2027-01-01 19:00 UTC",
       "utc_started_at": "2027-01-01T19:00:00+00:00",
       "year": 2027
