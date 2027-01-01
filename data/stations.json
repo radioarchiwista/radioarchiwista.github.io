@@ -1,16 +1,21 @@
 {
   "catalog_version": 2,
   "day_catalog_path_template": "./data/stations/{slug}/{year}/{month}/{day}.json",
-  "generated_at": "2027-01-01T10:39:27.727280+00:00",
+  "generated_at": "2027-01-01T10:58:35.658199+00:00",
   "latest_archive_hour_expected_station_count": 43,
   "latest_archive_hour_started_at": "2027-01-01T09:00:00+00:00",
   "latest_archive_hour_stations": [
-    "Program 3",
+    "Radio 357",
+    "Radio Afera",
+    "Radio Akadera",
     "Radio Białystok",
-    "Radio Centrum Lublin"
+    "Radio Centrum Lublin",
+    "Radio Gorzów",
+    "Radio Index",
+    "Radio UWM FM"
   ],
   "month_index_path_template": "./data/stations/{slug}/{year}/{month}/index.json",
-  "published_at": "2027-01-01T10:39:27.727280+00:00",
+  "published_at": "2027-01-01T10:58:35.658199+00:00",
   "station_count": 43,
   "station_index_path_template": "./data/stations/{slug}/index.json",
   "stations": [
@@ -29,7 +34,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 46822,
+      "archive_count": 46821,
       "display_name": "Program 3",
       "public_name": "Polskie Radio Program 3",
       "slug": "pr3",
@@ -92,7 +97,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6359,
+      "archive_count": 6360,
       "display_name": "Radio Akadera",
       "public_name": "Radio Akadera",
       "slug": "radioakadera",
@@ -106,14 +111,14 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6350,
+      "archive_count": 6351,
       "display_name": "Radio Centrum Lublin",
       "public_name": "Radio Centrum Lublin",
       "slug": "radiocentrumlublin",
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 6215,
+      "archive_count": 6216,
       "display_name": "Radio Centrum Rzeszów",
       "public_name": "Radio Centrum Rzeszów",
       "slug": "radiocentrumrzeszow",
@@ -134,7 +139,7 @@
       "timezone": "Europe/Warsaw"
     },
     {
-      "archive_count": 3814,
+      "archive_count": 3815,
       "display_name": "Radio Gdańsk Regiony",
       "public_name": "Radio Gdańsk Regiony",
       "slug": "radiogdanskregiony",
