@@ -215,30 +215,6 @@
       "utc_label": "2027-01-01 07:00 UTC",
       "utc_started_at": "2027-01-01T07:00:00+00:00",
       "year": 2027
-    },
-    {
-      "archive_item_identifier": "afera-2027-01-01",
-      "audio_url": "https://archive.org/download/afera-2027-01-01/afera_2027-01-01T08-00-00Z.mp3",
-      "completeness_ratio": 0.9999,
-      "day": 1,
-      "download_url": "https://archive.org/download/afera-2027-01-01/afera_2027-01-01T08-00-00Z.mp3",
-      "duration_seconds": 3596.931,
-      "hour": 9,
-      "hourly_archive_id": 307989,
-      "local_date_label": "01.01.2027",
-      "local_hour_label": "09:00",
-      "local_label": "2027-01-01 09:00 czasu polskiego",
-      "local_started_at": "2027-01-01T09:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 1,
-      "published_at": "2027-01-01T09:31:21.698167+00:00",
-      "published_local_label": "2027-01-01 10:31 czasu polskiego",
-      "remote_filename": "afera_2027-01-01T08-00-00Z.mp3",
-      "station_slug": "afera",
-      "status": "published",
-      "utc_label": "2027-01-01 08:00 UTC",
-      "utc_started_at": "2027-01-01T08:00:00+00:00",
-      "year": 2027
     }
   ],
   "day": 1,
@@ -415,7 +391,7 @@
       "year": 2027
     },
     {
-      "archive_status": "published",
+      "archive_status": "ready",
       "completeness_ratio": 0.9999,
       "day": 1,
       "hour": 9,
@@ -426,9 +402,9 @@
       "local_started_at": "2027-01-01T09:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 1,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2027-01-01 08:00 UTC",
       "utc_started_at": "2027-01-01T08:00:00+00:00",
       "year": 2027
