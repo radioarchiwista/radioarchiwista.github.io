@@ -47,6 +47,30 @@
       "utc_label": "2027-01-01 03:00 UTC",
       "utc_started_at": "2027-01-01T03:00:00+00:00",
       "year": 2027
+    },
+    {
+      "archive_item_identifier": "radiocentrumrzeszow-2027-01-01",
+      "audio_url": "https://archive.org/download/radiocentrumrzeszow-2027-01-01/radiocentrumrzeszow_2027-01-01T04-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 1,
+      "download_url": "https://archive.org/download/radiocentrumrzeszow-2027-01-01/radiocentrumrzeszow_2027-01-01T04-00-00Z.mp3",
+      "duration_seconds": 3599.987,
+      "hour": 5,
+      "hourly_archive_id": 307822,
+      "local_date_label": "01.01.2027",
+      "local_hour_label": "05:00",
+      "local_label": "2027-01-01 05:00 czasu polskiego",
+      "local_started_at": "2027-01-01T05:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 1,
+      "published_at": "2027-01-01T05:42:28.700146+00:00",
+      "published_local_label": "2027-01-01 06:42 czasu polskiego",
+      "remote_filename": "radiocentrumrzeszow_2027-01-01T04-00-00Z.mp3",
+      "station_slug": "radiocentrumrzeszow",
+      "status": "published",
+      "utc_label": "2027-01-01 04:00 UTC",
+      "utc_started_at": "2027-01-01T04:00:00+00:00",
+      "year": 2027
     }
   ],
   "day": 1,
@@ -147,7 +171,7 @@
       "year": 2027
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 1,
       "hour": 5,
@@ -158,9 +182,9 @@
       "local_started_at": "2027-01-01T05:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 1,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2027-01-01 04:00 UTC",
       "utc_started_at": "2027-01-01T04:00:00+00:00",
       "year": 2027
