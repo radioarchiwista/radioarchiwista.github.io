@@ -239,30 +239,6 @@
       "utc_label": "2027-01-01 08:00 UTC",
       "utc_started_at": "2027-01-01T08:00:00+00:00",
       "year": 2027
-    },
-    {
-      "archive_item_identifier": "pr24-2027-01-01",
-      "audio_url": "https://archive.org/download/pr24-2027-01-01/pr24_2027-01-01T09-00-00Z.mp3",
-      "completeness_ratio": 1.0,
-      "day": 1,
-      "download_url": "https://archive.org/download/pr24-2027-01-01/pr24_2027-01-01T09-00-00Z.mp3",
-      "duration_seconds": 3600.456,
-      "hour": 10,
-      "hourly_archive_id": 308030,
-      "local_date_label": "01.01.2027",
-      "local_hour_label": "10:00",
-      "local_label": "2027-01-01 10:00 czasu polskiego",
-      "local_started_at": "2027-01-01T10:00:00+01:00",
-      "local_timezone_label": "czasu polskiego",
-      "month": 1,
-      "published_at": "2027-01-01T10:16:19.187771+00:00",
-      "published_local_label": "2027-01-01 11:16 czasu polskiego",
-      "remote_filename": "pr24_2027-01-01T09-00-00Z.mp3",
-      "station_slug": "pr24",
-      "status": "published",
-      "utc_label": "2027-01-01 09:00 UTC",
-      "utc_started_at": "2027-01-01T09:00:00+00:00",
-      "year": 2027
     }
   ],
   "day": 1,
@@ -458,7 +434,7 @@
       "year": 2027
     },
     {
-      "archive_status": "published",
+      "archive_status": "ready",
       "completeness_ratio": 1.0,
       "day": 1,
       "hour": 10,
@@ -469,9 +445,9 @@
       "local_started_at": "2027-01-01T10:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 1,
-      "playable": true,
-      "state": "available",
-      "status_label": null,
+      "playable": false,
+      "state": "publishing",
+      "status_label": "Czeka w kolejce do publikacji",
       "utc_label": "2027-01-01 09:00 UTC",
       "utc_started_at": "2027-01-01T09:00:00+00:00",
       "year": 2027
