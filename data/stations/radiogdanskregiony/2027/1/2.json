@@ -1,6 +1,30 @@
 {
   "archives": [
     {
+      "archive_item_identifier": "radiogdanskregiony-2027-01-01",
+      "audio_url": "https://archive.org/download/radiogdanskregiony-2027-01-01/radiogdanskregiony_2027-01-01T23-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 2,
+      "download_url": "https://archive.org/download/radiogdanskregiony-2027-01-01/radiogdanskregiony_2027-01-01T23-00-00Z.mp3",
+      "duration_seconds": 3599.83,
+      "hour": 0,
+      "hourly_archive_id": 308641,
+      "local_date_label": "02.01.2027",
+      "local_hour_label": "00:00",
+      "local_label": "2027-01-02 00:00 czasu polskiego",
+      "local_started_at": "2027-01-02T00:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 1,
+      "published_at": "2027-01-02T00:55:38.271890+00:00",
+      "published_local_label": "2027-01-02 01:55 czasu polskiego",
+      "remote_filename": "radiogdanskregiony_2027-01-01T23-00-00Z.mp3",
+      "station_slug": "radiogdanskregiony",
+      "status": "published",
+      "utc_label": "2027-01-01 23:00 UTC",
+      "utc_started_at": "2027-01-01T23:00:00+00:00",
+      "year": 2027
+    },
+    {
       "archive_item_identifier": "radiogdanskregiony-2027-01-02",
       "audio_url": "https://archive.org/download/radiogdanskregiony-2027-01-02/radiogdanskregiony_2027-01-02T01-00-00Z.mp3",
       "completeness_ratio": 1.0,
@@ -100,7 +124,7 @@
   "day": 2,
   "hour_slots": [
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 2,
       "hour": 0,
@@ -111,9 +135,9 @@
       "local_started_at": "2027-01-02T00:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 1,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2027-01-01 23:00 UTC",
       "utc_started_at": "2027-01-01T23:00:00+00:00",
       "year": 2027
