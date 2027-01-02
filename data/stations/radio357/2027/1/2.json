@@ -167,6 +167,30 @@
       "utc_label": "2027-01-02 06:00 UTC",
       "utc_started_at": "2027-01-02T06:00:00+00:00",
       "year": 2027
+    },
+    {
+      "archive_item_identifier": "radio357-2027-01-02",
+      "audio_url": "https://archive.org/download/radio357-2027-01-02/radio357_2027-01-02T07-00-00Z.mp3",
+      "completeness_ratio": 1.0,
+      "day": 2,
+      "download_url": "https://archive.org/download/radio357-2027-01-02/radio357_2027-01-02T07-00-00Z.mp3",
+      "duration_seconds": 3600.144,
+      "hour": 8,
+      "hourly_archive_id": 308979,
+      "local_date_label": "02.01.2027",
+      "local_hour_label": "08:00",
+      "local_label": "2027-01-02 08:00 czasu polskiego",
+      "local_started_at": "2027-01-02T08:00:00+01:00",
+      "local_timezone_label": "czasu polskiego",
+      "month": 1,
+      "published_at": "2027-01-02T08:29:24.744799+00:00",
+      "published_local_label": "2027-01-02 09:29 czasu polskiego",
+      "remote_filename": "radio357_2027-01-02T07-00-00Z.mp3",
+      "station_slug": "radio357",
+      "status": "published",
+      "utc_label": "2027-01-02 07:00 UTC",
+      "utc_started_at": "2027-01-02T07:00:00+00:00",
+      "year": 2027
     }
   ],
   "day": 2,
@@ -324,7 +348,7 @@
       "year": 2027
     },
     {
-      "archive_status": "ready",
+      "archive_status": "published",
       "completeness_ratio": 1.0,
       "day": 2,
       "hour": 8,
@@ -335,9 +359,9 @@
       "local_started_at": "2027-01-02T08:00:00+01:00",
       "local_timezone_label": "czasu polskiego",
       "month": 1,
-      "playable": false,
-      "state": "publishing",
-      "status_label": "Czeka w kolejce do publikacji",
+      "playable": true,
+      "state": "available",
+      "status_label": null,
       "utc_label": "2027-01-02 07:00 UTC",
       "utc_started_at": "2027-01-02T07:00:00+00:00",
       "year": 2027
